@@ -1,9 +1,10 @@
 # Public candidate qualification
 
-Status: licensing candidate `f0020c29240c1083232bba98210457ddd43afb41`
-completed the mandatory public gates. This documentation revision is the
-publication candidate and is requalified independently before publication.
-Qualification is not transferred automatically from earlier revisions.
+Status: publication-candidate revision
+`4394dbe13a173fa92f6f7df1e3a7eb8ab04c2ac4` completed the mandatory public
+gates. This documentation revision records those results and is requalified
+independently before publication. Qualification is not transferred
+automatically from earlier revisions.
 
 Original `v1.0.0` qualification is not transferred to this modified public
 source tree. Earlier public-candidate results for
@@ -20,9 +21,9 @@ source tree. Earlier public-candidate results for
 - Production signing disabled
 - Binary publication disabled
 
-## Licensing candidate results
+## Publication-candidate results
 
-Revision: `f0020c29240c1083232bba98210457ddd43afb41`
+Revision: `4394dbe13a173fa92f6f7df1e3a7eb8ab04c2ac4`
 
 | Check | Result |
 |---|---|
@@ -47,10 +48,12 @@ Revision: `f0020c29240c1083232bba98210457ddd43afb41`
 | Debian 12 DEB lifecycle | PASSED |
 | Public-history inspection | PASSED |
 
-## Unsigned reproducibility of the licensing candidate
+## Unsigned reproducibility of the publication candidate
 
-These hashes belong to `f0020c29240c1083232bba98210457ddd43afb41`. They are
-not automatically applied to later documentation revisions.
+These hashes belong to `4394dbe13a173fa92f6f7df1e3a7eb8ab04c2ac4`. The
+deterministic source archive does not include `docs/qualification/`, so later
+qualification-record edits do not by themselves change these package hashes.
+The publication revision is still requalified as an exact Git source tree.
 
 | Artifact | Status | SHA-256 |
 |---|---|---|
@@ -59,9 +62,15 @@ not automatically applied to later documentation revisions.
 | SRPM | MATCH | `b67932817c7ee70f2d408037371882d9b196328e453daecea19e7cd9276d2daf` |
 | DEB | MATCH | `ae67b3ca9312f31e526be2226e7613d557722fc82d36a23518f10b436ca084f7` |
 
-## Publication requalification
+## Licensing candidate
 
-The publication commit that records this file is requalified against the same
-mandatory gates before the public source tag is created. Exact publication
-hashes are recorded in the signed public tag annotation after that
-requalification.
+Revision `f0020c29240c1083232bba98210457ddd43afb41` previously passed the same
+mandatory gates. Those results are historical for the Apache-2.0 licensing
+tree and are not transferred onto later documentation revisions.
+
+## Final publication revision
+
+The commit that records this file is the final publication candidate. It is
+requalified against the same mandatory gates before the public source tag is
+created. Exact publication-revision hashes are recorded in the signed public
+tag annotation after that requalification.

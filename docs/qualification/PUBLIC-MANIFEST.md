@@ -15,6 +15,7 @@ history was not copied.
 | Public record revision | `975d6cfb65cf5a801a85d3723afb6cc090b3d481` |
 | Public documentation revision | `b6a5dd599b8fd7bd4e1e3369c24dccc2e04ab5ca` |
 | Licensing candidate revision | `f0020c29240c1083232bba98210457ddd43afb41` |
+| Publication-candidate revision | `4394dbe13a173fa92f6f7df1e3a7eb8ab04c2ac4` |
 
 ## Material differences
 
