@@ -106,8 +106,7 @@ sanitized public evidence, recorded:
 
 This public candidate is a modified source tree. Original `v1.0.0`
 qualification is not transferred automatically. Public-candidate
-qualification results are recorded in `docs/qualification/PUBLIC-CANDIDATE.md`
-after independent execution against this exact tree.
+qualification results are recorded in `docs/qualification/PUBLIC-CANDIDATE.md`.
 
 Evidence under `qualification/` is a labeled public representation of the
 original engineering records. Original logs remain private.
