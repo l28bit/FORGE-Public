@@ -1,0 +1,4 @@
+{"suite":"container-matrix","name":"ubuntu-24.04","status":"PASSED","detail":"docker.io/library/ubuntu:24.04"}
+{"suite":"container-matrix","name":"debian-12","status":"PASSED","detail":"docker.io/library/debian:12"}
+{"suite":"container-matrix","name":"fedora-43","status":"PASSED","detail":"docker.io/library/fedora:43"}
+{"suite":"container-matrix","name":"rocky-9","status":"PASSED","detail":"docker.io/library/rockylinux:9"}

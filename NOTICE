@@ -1,0 +1,25 @@
+FORGE
+Copyright 2026 Christopher Jones
+
+This product is an independent engineering portfolio.
+
+The currently declared application license for this public candidate is the
+MIT License in LICENSE. Apache License 2.0 is prepared in LICENSE.Apache-2.0
+as the proposed application license, contingent on verified ownership and
+explicit approval by Christopher Jones. Until that approval, packaging
+metadata continues to declare MIT.
+
+The original reference kernel module under demo/kmod/ and the related
+forge-refmod packaging files remain licensed under GPL-2.0-only.
+
+Previous MIT grants:
+Copies of FORGE that were received under the MIT License remain available
+under that MIT grant. Applying Apache-2.0 to this public tree does not
+revoke those earlier MIT grants.
+
+Third-party build and test tools, including RPM, Debian packaging tools,
+Nix/nixpkgs, GitHub Actions, and scanner tools, are not vendored here.
+Their licenses apply to those external components, not to FORGE source.
+
+This public tree is not NVIDIA employment work product. NVIDIA does not
+sponsor or endorse FORGE.

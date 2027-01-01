@@ -1,0 +1,17 @@
+image: <independent-qualification-workspace>/images/Rocky-9-GenericCloud-Base.latest.x86_64.qcow2
+file format: qcow2
+virtual size: 10 GiB (10737418240 bytes)
+disk size: 619 MiB
+cluster_size: 65536
+Format specific information:
+    compat: 1.1
+    compression type: zlib
+    lazy refcounts: false
+    refcount bits: 16
+    corrupt: false
+    extended l2: false
+Child node '/file':
+    filename: <independent-qualification-workspace>/images/Rocky-9-GenericCloud-Base.latest.x86_64.qcow2
+    protocol type: file
+    file length: 619 MiB (649199616 bytes)
+    disk size: 619 MiB

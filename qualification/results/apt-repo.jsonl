@@ -1,0 +1,6 @@
+{"suite": "apt-repo", "name": "repo-install", "status": "PASSED", "detail": "installed 1.0.0-1 from local APT repo", "ts": 1798740822}
+{"suite": "apt-repo", "name": "repo-upgrade", "status": "PASSED", "detail": "upgraded to 1.1.0-1 from local APT repo", "ts": 1798740825}
+{"suite": "apt-repo", "name": "signed-metadata", "status": "PASSED", "detail": "InRelease verified", "ts": 1798740825}
+{"suite": "apt-repo", "name": "invalid-signature", "status": "PASSED", "detail": "tampered InRelease rejected", "ts": 1798740825}
+{"suite": "apt-repo", "name": "untrusted-repo", "status": "PASSED", "detail": "APT reported missing/untrusted signature", "ts": 1798740825}
+{"suite": "apt-repo", "name": "suite-complete", "status": "PASSED", "detail": "apt repo tests finished", "ts": 1798740827}

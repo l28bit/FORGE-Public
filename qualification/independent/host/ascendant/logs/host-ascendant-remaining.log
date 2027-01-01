@@ -1,0 +1,50 @@
+=== ASCENDANT remaining 2026-12-31T21:10:29Z ===
+PASSED unit-tests: 6/6
+PASSED rpm-build: unsigned RPM rebuild with SOURCE_DATE_EPOCH
+PASSED deb-build: unsigned DEB rebuild with SOURCE_DATE_EPOCH
+PASSED test-keys: qualification key present
+PASSED sign-artifacts: signed rebuilt artifacts
+PASSED reproducibility: unsigned rebuild comparison executed; see reproducibility logs and JSON
+PASSED lintian: lintian executed; see lintian.log
+PASSED rpmlint: rpmlint executed after importing the qualification key
+PASSED rpm-repo-build: signed RPM repo
+FAILED fedora-repo-fault: see fedora-repo-fault.log
+=== ASCENDANT resume 2026-12-31T21:13:42Z ===
+PASSED lintian: lintian executed after rebuild; see deb-rebuild-lintian.log
+dist/rpm/forge-ref-1.0.0-1.noarch.rpm:
+    Header V4 RSA/SHA256 Signature, key ID cb2005bf: NOKEY
+    Header SHA256 digest: OK
+    Header SHA1 digest: OK
+    Payload SHA256 digest: OK
+    MD5 digest: OK
+=== ASCENDANT resume2 2026-12-31T21:14:46Z ===
+error: can't create transaction lock on /var/lib/rpm/.rpm.lock (Permission denied)
+error: keys/forge-test-public.asc: key 1 import failed.
+=== ASCENDANT resume3 2026-12-31T21:15:06Z ===
+PASSED rpm-header-signature: RPM header signature present
+FAILED fedora-repo-fault: see fedora-repo-fault.log
+=== ASCENDANT resume3 2026-12-31T21:15:43Z ===
+PASSED rpm-header-signature: RPM header signature present
+FAILED fedora-repo-fault: see fedora-repo-fault.log
+=== ASCENDANT resume3 2026-12-31T21:16:07Z ===
+PASSED rpm-header-signature: RPM header signature present
+PASSED fedora-repo-fault: gpgcheck repo tests and expanded RPM faults
+FAILED ubuntu-repo-fault: see ubuntu-repo-fault.log
+=== ASCENDANT resume3 2026-12-31T21:16:56Z ===
+PASSED rpm-header-signature: RPM header signature present
+PASSED fedora-repo-fault: gpgcheck repo tests and expanded RPM faults
+PASSED ubuntu-repo-fault: APT repo tests and expanded DEB faults
+FAILED trust-architecture: see trust-architecture.log
+=== ASCENDANT resume4 2026-12-31T21:18:46Z ===
+FAILED trust-architecture: see trust-architecture.log
+=== ASCENDANT resume4 2026-12-31T21:19:11Z ===
+FAILED trust-architecture: see trust-architecture.log
+=== ASCENDANT resume4 2026-12-31T21:19:32Z ===
+PASSED trust-architecture: disposable trust architecture validation
+qemu-kvm: warning: Machine type 'pc-i440fx-rhel7.6.0' is deprecated: machines from the previous RHEL major release are subject to deletion in the next RHEL major release
+Warning: Permanently added '[127.0.0.1]:22225' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:22225' (ED25519) to the list of known hosts.
+PASSED kmod-demo: reference kernel module built, loaded, DKMS-installed, and removed in disposable Ubuntu VM
+BLOCKED native-arm64: The independent qualification host is x86_64; native ARM64 hardware is unavailable
+PASSED suite-complete: ASCENDANT remaining qualification finished
+ASCENDANT_REMAINING_OK

@@ -1,0 +1,74 @@
+{
+  "results": [
+    {
+      "source": {
+        "path": "<local-qualification-workspace>/qualification/work/osv-custom-lockfile.json",
+        "type": "lockfile"
+      },
+      "packages": [
+        {
+          "package": {
+            "name": "NixOS/nixpkgs",
+            "version": "",
+            "ecosystem": "GIT",
+            "commit": "50ab793786d9de88ee30ec4e4c24fb4236fc2674"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/checkout",
+            "version": "",
+            "ecosystem": "GIT",
+            "commit": "11bd71901bbe5b1630ceea73d27597364c9af683"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/checkout",
+            "version": "",
+            "ecosystem": "GIT",
+            "commit": "3d3c42e5aac5ba805825da76410c181273ba90b1"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/checkout",
+            "version": "4.2.2",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/checkout@4.2.2"
+          }
+        },
+        {
+          "package": {
+            "name": "actions/checkout",
+            "version": "7.0.1",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/actions/checkout@7.0.1"
+          }
+        },
+        {
+          "package": {
+            "name": "cachix/install-nix-action",
+            "version": "",
+            "ecosystem": "GIT",
+            "commit": "3dc140bfc76c49fbd4dd958429132e3746bcb086"
+          }
+        },
+        {
+          "package": {
+            "name": "cachix/install-nix-action",
+            "version": "31",
+            "ecosystem": "GitHub Actions",
+            "purl": "pkg:github/cachix/install-nix-action@31"
+          }
+        }
+      ]
+    }
+  ],
+  "experimental_config": {
+    "licenses": {
+      "summary": false,
+      "allowlist": null
+    }
+  }
+}

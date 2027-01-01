@@ -1,0 +1,27 @@
+name: forge-release
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm_publish:
+        description: "Publishing remains blocked unless Christopher explicitly approves."
+        required: true
+        default: "no"
+
+permissions:
+  contents: read
+
+jobs:
+  assemble:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Refuse publish
+        env:
+          CONFIRM_PUBLISH: ${{ github.event.inputs.confirm_publish }}
+        run: |
+          echo "Release publishing is disabled."
+          echo "Requested confirm_publish=${CONFIRM_PUBLISH}"
+          exit 1

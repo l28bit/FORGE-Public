@@ -1,0 +1,31 @@
+{
+  "recorded_at": "2026-12-31T22:24:52Z",
+  "source_date_epoch": 1700000000,
+  "unsigned": true,
+  "note": "These hashes are unsigned build outputs. Cryptographic signing mutates package bytes and is reported separately.",
+  "results": [
+    {
+      "format": "source-archive",
+      "status": "MATCH",
+      "build_a": "d110bc923d530c2246b52bbd50c5b0b70a5cb6453d54290ecb1a27f9a2befd59",
+      "build_b": "d110bc923d530c2246b52bbd50c5b0b70a5cb6453d54290ecb1a27f9a2befd59"
+    },
+    {
+      "format": "rpm-binary",
+      "status": "MATCH",
+      "build_a": "d9d4d58a4a5a9489675be1f1a7458a9f7f2ad0b40dab54cd93b290c30635b94f",
+      "build_b": "d9d4d58a4a5a9489675be1f1a7458a9f7f2ad0b40dab54cd93b290c30635b94f"
+    },
+    {
+      "format": "rpm-source",
+      "status": "MATCH",
+      "build_a": "76163861e04a60d80a9b4996aef694901653de42faa94570df9d288b03ecc009",
+      "build_b": "76163861e04a60d80a9b4996aef694901653de42faa94570df9d288b03ecc009"
+    },
+    {
+      "format": "deb",
+      "status": "SKIPPED",
+      "reason": "toolchain not available on this host"
+    }
+  ]
+}

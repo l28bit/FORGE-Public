@@ -1,0 +1,6 @@
+gpg: keybox '/var/tmp/forge-qualification-gnupg/pubring.kbx' created
+gpg: /var/tmp/forge-qualification-gnupg/trustdb.gpg: trustdb created
+gpg: key 76EF0F8F97BE49E0 marked as ultimately trusted
+gpg: directory '/var/tmp/forge-qualification-gnupg/openpgp-revocs.d' created
+gpg: revocation certificate stored as '/var/tmp/forge-qualification-gnupg/openpgp-revocs.d/43B7AA644BC33E8A942A27C676EF0F8F97BE49E0.rev'
+[forge] generated ephemeral test signing key in <independent-qualification-workspace>/src/keys

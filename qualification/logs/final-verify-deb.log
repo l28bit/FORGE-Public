@@ -1,0 +1,167 @@
+=== deb final verification 2026-12-31T18:13:35Z ===
+Linux f3b611f55f7a 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+gpg: keybox '/var/tmp/forge-qualification-gnupg/pubring.kbx' created
+gpg: /var/tmp/forge-qualification-gnupg/trustdb.gpg: trustdb created
+gpg: key C20921DBF437A61C: public key "FORGE Qualification Test Key <forge-qualification@localhost>" imported
+gpg: Total number processed: 1
+gpg:               imported: 1
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/work/config/config.ini \
+	PYTHONPATH=/work/src python3 src/bin/forge-ref version
+1.0.0
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/work/config/config.ini \
+	PYTHONPATH=/work/src python3 src/bin/forge-ref validate
+VALID: /work/config/config.ini
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/work/config/config.ini \
+	PYTHONPATH=/work/src python3 src/bin/forge-ref health
+{
+  "application": "forge-ref",
+  "checks": [
+    {
+      "detail": "1.0.0",
+      "name": "version_present",
+      "ok": true
+    },
+    {
+      "detail": "/work/config/config.ini",
+      "name": "config_valid",
+      "ok": true
+    },
+    {
+      "detail": "/work/src/bin/forge-ref",
+      "name": "cli_present",
+      "ok": true
+    }
+  ],
+  "config_sha256": "7192e6f40b1dcd7cec48054799600c2a02768d10527102edb111f9ac5053452c",
+  "environment": "qualification",
+  "schema": 1,
+  "status": "healthy",
+  "version": "1.0.0"
+}
+PYTHONPATH=/work/src python3 tests/unit/run_unit_tests.py
+INVALID: missing required keys: health_token, log_level
+PASS test_version_matches_version_file
+1.0.0
+PASS test_cli_version
+VALID: /work/config/config.ini
+PASS test_validate_ok
+PASS test_health_is_deterministic
+PASS test_invalid_config
+usage: forge-ref [-h] [--version] [--config CONFIG]
+                 {version,validate,health,self-test,show-config} ...
+
+FORGE reference application for Linux packaging qualification.
+
+positional arguments:
+  {version,validate,health,self-test,show-config}
+    version             print the application version
+    validate            validate configuration
+    health              run deterministic health checks
+    self-test           alias for health
+    show-config         print validated configuration as JSON
+
+options:
+  -h, --help            show this help message and exit
+  --version             print version and exit
+  --config CONFIG       configuration file path (default: /etc/forge-
+                        ref/config.ini)
+PASS test_missing_command_is_usage_error
+6 passed, 0 failed, 6 total
+Selecting previously unselected package forge-ref.
+(Reading database ... 24289 files and directories currently installed.)
+Preparing to unpack .../deb/forge-ref_1.0.0-1_all.deb ...
+Unpacking forge-ref (1.0.0-1) ...
+Setting up forge-ref (1.0.0-1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+PASSED clean-install: installed /work/dist/deb/forge-ref_1.0.0-1_all.deb
+PASSED cli-version: 1.0.0
+VALID: /etc/forge-ref/config.ini
+PASSED config-validate: config accepted
+PASSED cli-health: healthy
+PASSED file-ownership: root:root 755
+PASSED config-permissions: root:root 644
+(Reading database ... 24306 files and directories currently installed.)
+Preparing to unpack .../deb/forge-ref_1.1.0-1_all.deb ...
+Unpacking forge-ref (1.1.0-1) over (1.0.0-1) ...
+Setting up forge-ref (1.1.0-1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+PASSED upgrade: 1.0.0 -> 1.1.0
+PASSED config-preservation: conffile kept local edit
+(Reading database ... 24306 files and directories currently installed.)
+Preparing to unpack .../deb/forge-ref_1.1.0-1_all.deb ...
+Unpacking forge-ref (1.1.0-1) over (1.1.0-1) ...
+Setting up forge-ref (1.1.0-1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+PASSED repeated-install: reinstall succeeded
+dpkg: warning: downgrading forge-ref from 1.1.0-1 to 1.0.0-1
+(Reading database ... 24306 files and directories currently installed.)
+Preparing to unpack .../deb/forge-ref_1.0.0-1_all.deb ...
+Unpacking forge-ref (1.0.0-1) over (1.1.0-1) ...
+Setting up forge-ref (1.0.0-1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+PASSED downgrade: 1.1.0 -> 1.0.0
+PASSED corrupted-package: truncated DEB rejected
+(Reading database ... 24306 files and directories currently installed.)
+Removing forge-ref (1.1.0-1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+PASSED remove: package removed
+(Reading database ... 24294 files and directories currently installed.)
+Purging configuration files for forge-ref (1.1.0-1) ...
+PASSED purge: config purged
+PASSED unrelated-files: sentinel preserved
+PASSED dpkg-integrity: dpkg --audit clean
+PASSED suite-complete: deb lifecycle finished
+Get:1 file:/work/repos/apt stable InRelease [2192 B]
+Get:1 file:/work/repos/apt stable InRelease [2192 B]
+Get:2 file:/work/repos/apt stable/main all Packages [879 B]
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  forge-ref
+0 upgraded, 1 newly installed, 0 to remove and 2 not upgraded.
+Need to get 0 B/7266 B of archives.
+After this operation, 36.9 kB of additional disk space will be used.
+Get:1 file:/work/repos/apt stable/main all forge-ref all 1.0.0-1 [7266 B]
+Selecting previously unselected package forge-ref.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 24289 files and directories currently installed.)
+Preparing to unpack .../forge-ref_1.0.0-1_all.deb ...
+Unpacking forge-ref (1.0.0-1) ...
+Setting up forge-ref (1.0.0-1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+PASSED repo-install: installed 1.0.0-1 from local APT repo
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages will be upgraded:
+  forge-ref
+1 upgraded, 0 newly installed, 0 to remove and 2 not upgraded.
+Need to get 0 B/7260 B of archives.
+After this operation, 0 B of additional disk space will be used.
+Get:1 file:/work/repos/apt stable/main all forge-ref all 1.1.0-1 [7260 B]
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 24306 files and directories currently installed.)
+Preparing to unpack .../forge-ref_1.1.0-1_all.deb ...
+Unpacking forge-ref (1.1.0-1) over (1.0.0-1) ...
+Setting up forge-ref (1.1.0-1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+PASSED repo-upgrade: upgraded to 1.1.0-1 from local APT repo
+gpg: Signature made Wed Dec 30 19:44:20 2026 UTC
+gpg:                using RSA key BF10B7B525065D8AFA20CD6DC20921DBF437A61C
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [unknown]
+gpg: WARNING: The key's User ID is not certified with a trusted signature!
+gpg:          There is no indication that the signature belongs to the owner.
+Primary key fingerprint: BF10 B7B5 2506 5D8A FA20  CD6D C209 21DB F437 A61C
+PASSED signed-metadata: InRelease verified
+PASSED invalid-signature: tampered InRelease rejected
+PASSED untrusted-repo: APT reported missing/untrusted signature
+PASSED suite-complete: apt repo tests finished
+PASSED state-before-upgrade-fault: 1.0.0-1
+PASSED upgrade-failure-handling: state remained 1.0.0-1
+dpkg: warning: downgrading forge-ref from 1.1.0-1 to 1.0.0-1
+PASSED rollback: restored 1.0.0
+PASSED missing-dependency: resolution failed as expected
+PASSED suite-complete: fault recovery finished for deb
+running with root privileges is not recommended!
+DEB_FINAL_OK

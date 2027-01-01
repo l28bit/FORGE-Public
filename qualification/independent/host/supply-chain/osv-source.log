@@ -1,0 +1,5 @@
+Warning: --output has been deprecated in favor of --output-file
+Scanning dir <independent-qualification-workspace>/src
+Starting filesystem walk for root: /
+Scanned <independent-qualification-workspace>/src/qualification/results/osv-scanner-custom.json file and found 7 packages
+End status: 41 dirs visited, 159 inodes visited, 1 Extract calls, 4.010548ms elapsed, 4.010713ms wall time

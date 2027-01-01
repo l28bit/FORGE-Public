@@ -1,0 +1,28 @@
+{"suite": "ascendant", "name": "unit-tests", "status": "PASSED", "detail": "6/6", "ts": 1798751429}
+{"suite": "ascendant", "name": "rpm-build", "status": "PASSED", "detail": "unsigned RPM rebuild with SOURCE_DATE_EPOCH", "ts": 1798751430}
+{"suite": "ascendant", "name": "deb-build", "status": "PASSED", "detail": "unsigned DEB rebuild with SOURCE_DATE_EPOCH", "ts": 1798751460}
+{"suite": "ascendant", "name": "test-keys", "status": "PASSED", "detail": "qualification key present", "ts": 1798751461}
+{"suite": "ascendant", "name": "sign-artifacts", "status": "PASSED", "detail": "signed rebuilt artifacts", "ts": 1798751462}
+{"suite": "ascendant", "name": "reproducibility", "status": "PASSED", "detail": "unsigned rebuild comparison executed; see reproducibility logs and JSON", "ts": 1798751487}
+{"suite": "ascendant", "name": "lintian", "status": "PASSED", "detail": "lintian executed; see lintian.log", "ts": 1798751510}
+{"suite": "ascendant", "name": "rpmlint", "status": "PASSED", "detail": "rpmlint executed after importing the qualification key", "ts": 1798751541}
+{"suite": "ascendant", "name": "rpm-repo-build", "status": "PASSED", "detail": "signed RPM repo", "ts": 1798751541}
+{"suite": "ascendant", "name": "fedora-repo-fault", "status": "FAILED", "detail": "see fedora-repo-fault.log", "ts": 1798751554}
+{"suite": "ascendant", "name": "lintian", "status": "PASSED", "detail": "lintian executed after rebuild; see deb-rebuild-lintian.log", "ts": 1798751660}
+{"suite": "ascendant", "name": "rpm-header-signature", "status": "PASSED", "detail": "RPM header signature present", "ts": 1798751706}
+{"suite": "ascendant", "name": "fedora-repo-fault", "status": "FAILED", "detail": "see fedora-repo-fault.log", "ts": 1798751730}
+{"suite": "ascendant", "name": "rpm-header-signature", "status": "PASSED", "detail": "RPM header signature present", "ts": 1798751743}
+{"suite": "ascendant", "name": "fedora-repo-fault", "status": "FAILED", "detail": "see fedora-repo-fault.log", "ts": 1798751756}
+{"suite": "ascendant", "name": "rpm-header-signature", "status": "PASSED", "detail": "RPM header signature present", "ts": 1798751767}
+{"suite": "ascendant", "name": "fedora-repo-fault", "status": "PASSED", "detail": "gpgcheck repo tests and expanded RPM faults", "ts": 1798751782}
+{"suite": "ascendant", "name": "ubuntu-repo-fault", "status": "FAILED", "detail": "see ubuntu-repo-fault.log", "ts": 1798751800}
+{"suite": "ascendant", "name": "rpm-header-signature", "status": "PASSED", "detail": "RPM header signature present", "ts": 1798751817}
+{"suite": "ascendant", "name": "fedora-repo-fault", "status": "PASSED", "detail": "gpgcheck repo tests and expanded RPM faults", "ts": 1798751831}
+{"suite": "ascendant", "name": "ubuntu-repo-fault", "status": "PASSED", "detail": "APT repo tests and expanded DEB faults", "ts": 1798751854}
+{"suite": "ascendant", "name": "trust-architecture", "status": "FAILED", "detail": "see trust-architecture.log", "ts": 1798751855}
+{"suite": "ascendant", "name": "trust-architecture", "status": "FAILED", "detail": "see trust-architecture.log", "ts": 1798751927}
+{"suite": "ascendant", "name": "trust-architecture", "status": "FAILED", "detail": "see trust-architecture.log", "ts": 1798751952}
+{"suite": "ascendant", "name": "trust-architecture", "status": "PASSED", "detail": "disposable trust architecture validation", "ts": 1798751973}
+{"suite": "ascendant", "name": "kmod-demo", "status": "PASSED", "detail": "reference kernel module built, loaded, DKMS-installed, and removed in disposable Ubuntu VM", "ts": 1798752018}
+{"suite": "ascendant", "name": "native-arm64", "status": "BLOCKED", "detail": "The independent qualification host is x86_64; native ARM64 hardware is unavailable", "ts": 1798752018}
+{"suite": "ascendant", "name": "suite-complete", "status": "PASSED", "detail": "ASCENDANT remaining qualification finished", "ts": 1798752018}

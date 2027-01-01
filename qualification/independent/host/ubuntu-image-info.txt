@@ -1,0 +1,17 @@
+image: <independent-qualification-workspace>/images/noble-server-cloudimg-amd64.img
+file format: qcow2
+virtual size: 3.5 GiB (3758096384 bytes)
+disk size: 580 MiB
+cluster_size: 65536
+Format specific information:
+    compat: 1.1
+    compression type: zlib
+    lazy refcounts: false
+    refcount bits: 16
+    corrupt: false
+    extended l2: false
+Child node '/file':
+    filename: <independent-qualification-workspace>/images/noble-server-cloudimg-amd64.img
+    protocol type: file
+    file length: 580 MiB (607831552 bytes)
+    disk size: 580 MiB

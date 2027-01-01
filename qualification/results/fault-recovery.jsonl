@@ -1,0 +1,10 @@
+{"suite": "fault-recovery", "name": "state-before-upgrade-fault", "status": "PASSED", "detail": "forge-ref-1.0.0-1.noarch", "ts": 1798740589}
+{"suite": "fault-recovery", "name": "upgrade-failure-handling", "status": "PASSED", "detail": "state remained forge-ref-1.0.0-1.noarch", "ts": 1798740589}
+{"suite": "fault-recovery", "name": "rollback", "status": "PASSED", "detail": "restored 1.0.0", "ts": 1798740590}
+{"suite": "fault-recovery", "name": "missing-dependency", "status": "PASSED", "detail": "resolution failed as expected", "ts": 1798740592}
+{"suite": "fault-recovery", "name": "suite-complete", "status": "PASSED", "detail": "fault recovery finished for rpm", "ts": 1798740592}
+{"suite": "fault-recovery", "name": "state-before-upgrade-fault", "status": "PASSED", "detail": "1.0.0-1", "ts": 1798740827}
+{"suite": "fault-recovery", "name": "upgrade-failure-handling", "status": "PASSED", "detail": "state remained 1.0.0-1", "ts": 1798740827}
+{"suite": "fault-recovery", "name": "rollback", "status": "PASSED", "detail": "restored 1.0.0", "ts": 1798740828}
+{"suite": "fault-recovery", "name": "missing-dependency", "status": "PASSED", "detail": "resolution failed as expected", "ts": 1798740828}
+{"suite": "fault-recovery", "name": "suite-complete", "status": "PASSED", "detail": "fault recovery finished for deb", "ts": 1798740828}

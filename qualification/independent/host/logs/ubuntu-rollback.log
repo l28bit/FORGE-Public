@@ -1,0 +1,7 @@
+debconf: delaying package configuration, since apt-utils is not installed
+PASSED state-before-upgrade-fault: 1.0.0-1
+PASSED upgrade-failure-handling: state remained 1.0.0-1
+dpkg: warning: downgrading forge-ref from 1.1.0-1 to 1.0.0-1
+PASSED rollback: restored 1.0.0
+PASSED missing-dependency: resolution failed as expected
+PASSED suite-complete: fault recovery finished for deb

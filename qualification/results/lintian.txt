@@ -1,0 +1,4 @@
+FORGE lintian scan
+timestamp=2026-12-31T18:13:48Z
+W: forge-ref: initial-upload-closes-no-bugs [usr/share/doc/forge-ref/changelog.Debian.gz:1]
+W: forge-ref: initial-upload-closes-no-bugs [usr/share/doc/forge-ref/changelog.Debian.gz:1]

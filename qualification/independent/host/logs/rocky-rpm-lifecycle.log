@@ -1,0 +1,49 @@
+Trying to pull docker.io/library/rockylinux:9...
+Getting image source signatures
+Copying blob sha256:a6e1651b435264b3cde088b0ae30b2d73098fbaad50eb3a57468bb48d32c57a7
+Copying config sha256:f45094cec3aa6ffef37fa57933a48739291a924a436ea6262cbca4310e7f5a4d
+Writing manifest to image destination
+warning: /work/dist/rpm/forge-ref-1.0.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID 97be49e0: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.0.0-1                     ########################################
+PASSED clean-install: installed /work/dist/rpm/forge-ref-1.0.0-1.noarch.rpm
+PASSED cli-version: 1.0.0
+VALID: /etc/forge-ref/config.ini
+PASSED config-validate: config accepted
+PASSED cli-health: healthy
+PASSED file-ownership: root:root 755
+PASSED config-permissions: root:root 644
+warning: /work/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID 97be49e0: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.1.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.0.0-1                     ########################################
+PASSED upgrade: 1.0.0 -> 1.1.0
+PASSED config-preservation: noreplace kept local edit
+warning: /work/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID 97be49e0: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.1.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.1.0-1                     ########################################
+PASSED repeated-install: replacepkgs succeeded
+warning: /work/dist/rpm/forge-ref-1.0.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID 97be49e0: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.0.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.1.0-1                     ########################################
+PASSED downgrade: 1.1.0 -> 1.0.0
+warning: /work/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID 97be49e0: NOKEY
+PASSED corrupted-package: corrupted RPM rejected
+warning: /etc/forge-ref/config.ini saved as /etc/forge-ref/config.ini.rpmsave
+PASSED remove: binary removed
+PASSED unrelated-files: sentinel preserved
+PASSED rpmdb-integrity: rpm database query succeeded
+PASSED suite-complete: rpm lifecycle finished

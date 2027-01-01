@@ -1,0 +1,42 @@
+=== exact commit qualification 2026-12-31T21:35:18Z ===
+Cloning into '<independent-qualification-workspace>/src-32f3582'...
+Note: switching to '32f35823d6fdf0e2189f63443dba7f73c76e2d16'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+PASSED source-revision: 32f35823d6fdf0e2189f63443dba7f73c76e2d16
+PASSED unit-tests: 7/7
+PASSED rpm-build: built 1.0.0 and 1.1.0 RPMs
+PASSED deb-build-lintian: DEB build and lintian executed
+PASSED lintian: no lintian errors
+PASSED reproducibility-rpm: unsigned RPM/source comparison matched
+PASSED reproducibility-deb: unsigned DEB comparison matched
+PASSED test-keys: qualification key present
+PASSED sign-artifacts: signed artifacts
+PASSED rpmmacros-preserved: existing ~/.rpmmacros unchanged
+PASSED sign-missing-deb-dir: signing succeeded without dist/deb
+PASSED detached-signatures: 9 good signatures including SHA256SUMS
+PASSED rpmlint: rpmlint executed
+PASSED rpm-repo-build: signed RPM repo
+PASSED fedora-suite: RPM lifecycle, repo, gpgcheck, rollback, expanded faults
+PASSED ubuntu-suite: DEB lifecycle, APT repo, rollback, expanded faults
+PASSED rocky-lifecycle: Rocky RPM lifecycle
+PASSED debian-lifecycle: Debian DEB lifecycle
+PASSED trust-architecture: disposable trust architecture validation
+PASSED nix-x86_64: flake check/build/runtime
+BLOCKED native-arm64: The independent qualification host is x86_64; native ARM64 hardware is unavailable
+PASSED suite-complete: exact-commit qualification finished for 32f35823d6fdf0e2189f63443dba7f73c76e2d16
+EXACT_COMMIT_OK

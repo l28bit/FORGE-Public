@@ -1,0 +1,5 @@
+Linux forge-fedora 6.17.1-300.fc43.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Oct  6 15:37:21 UTC 2025 x86_64 GNU/Linux
+NAME="Fedora Linux"
+VERSION="43 (Cloud Edition)"
+RELEASE_TYPE=stable
+ID=fedora

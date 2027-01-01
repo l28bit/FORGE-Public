@@ -1,0 +1,2 @@
+NIX_PATH_A=/nix/store/zgcmk8i74xiixwjsgqxqkrz8g47fzzmm-forge-ref-1.0.0
+NIX_PATH_B=/nix/store/zgcmk8i74xiixwjsgqxqkrz8g47fzzmm-forge-ref-1.0.0

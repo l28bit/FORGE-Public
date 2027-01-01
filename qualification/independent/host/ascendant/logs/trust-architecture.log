@@ -1,0 +1,38 @@
+gpg: keybox '/var/tmp/forge-trust-architecture/gnupg/pubring.kbx' created
+gpg: /var/tmp/forge-trust-architecture/gnupg/trustdb.gpg: trustdb created
+gpg: key F2370EF98BFAEB76 marked as ultimately trusted
+gpg: directory '/var/tmp/forge-trust-architecture/gnupg/openpgp-revocs.d' created
+gpg: revocation certificate stored as '/var/tmp/forge-trust-architecture/gnupg/openpgp-revocs.d/A4312B1B7F5FD3584E8A8EDFF2370EF98BFAEB76.rev'
+PASSED disposable-key: generated disposable trust-architecture test key with 7-day expiry
+gpg: Signature made Thu Dec 31 15:19:33 2026 CST
+gpg:                using RSA key A4312B1B7F5FD3584E8A8EDFF2370EF98BFAEB76
+gpg:                issuer "forge-trust-test@localhost"
+gpg: checking the trustdb
+gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
+gpg: next trustdb check due at 2027-01-07
+gpg: Good signature from "FORGE Disposable Trust Architecture Key <forge-trust-test@localhost>" [ultimate]
+PASSED artifact-verify: detached signature verified
+gpg: keybox '/var/tmp/forge-trust-architecture/client-gnupg/pubring.kbx' created
+gpg: /var/tmp/forge-trust-architecture/client-gnupg/trustdb.gpg: trustdb created
+gpg: key F2370EF98BFAEB76: public key "FORGE Disposable Trust Architecture Key <forge-trust-test@localhost>" imported
+gpg: Total number processed: 1
+gpg:               imported: 1
+gpg: Signature made Thu Dec 31 15:19:33 2026 CST
+gpg:                using RSA key A4312B1B7F5FD3584E8A8EDFF2370EF98BFAEB76
+gpg:                issuer "forge-trust-test@localhost"
+gpg: Good signature from "FORGE Disposable Trust Architecture Key <forge-trust-test@localhost>" [unknown]
+gpg: WARNING: The key's User ID is not certified with a trusted signature!
+gpg:          There is no indication that the signature belongs to the owner.
+Primary key fingerprint: A431 2B1B 7F5F D358 4E8A  8EDF F237 0EF9 8BFA EB76
+PASSED public-key-distribution: client keyring verified with exported public key
+PASSED scoped-trust: verification failed without the signing public key
+gpg: key F2370EF98BFAEB76: "FORGE Disposable Trust Architecture Key <forge-trust-test@localhost>" revocation certificate imported
+gpg: Total number processed: 1
+gpg:    new key revocations: 1
+gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
+gpg: next trustdb check due at 2027-01-07
+PASSED revocation-import: revocation certificate imported; post-revocation verification policy recorded separately
+PASSED production-signing-disabled: release workflow still refuses publication
+PASSED suite-complete: trust architecture validation finished with disposable keys

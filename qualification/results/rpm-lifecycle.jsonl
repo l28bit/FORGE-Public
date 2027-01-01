@@ -1,0 +1,15 @@
+{"suite": "rpm-lifecycle", "name": "clean-install", "status": "PASSED", "detail": "installed <local-qualification-workspace>/dist/rpm/forge-ref-1.0.0-1.noarch.rpm", "ts": 1798740577}
+{"suite": "rpm-lifecycle", "name": "cli-version", "status": "PASSED", "detail": "1.0.0", "ts": 1798740577}
+{"suite": "rpm-lifecycle", "name": "config-validate", "status": "PASSED", "detail": "config accepted", "ts": 1798740577}
+{"suite": "rpm-lifecycle", "name": "cli-health", "status": "PASSED", "detail": "healthy", "ts": 1798740577}
+{"suite": "rpm-lifecycle", "name": "file-ownership", "status": "PASSED", "detail": "root:root 755", "ts": 1798740577}
+{"suite": "rpm-lifecycle", "name": "config-permissions", "status": "PASSED", "detail": "root:root 644", "ts": 1798740577}
+{"suite": "rpm-lifecycle", "name": "upgrade", "status": "PASSED", "detail": "1.0.0 -> 1.1.0", "ts": 1798740578}
+{"suite": "rpm-lifecycle", "name": "config-preservation", "status": "PASSED", "detail": "noreplace kept local edit", "ts": 1798740578}
+{"suite": "rpm-lifecycle", "name": "repeated-install", "status": "PASSED", "detail": "replacepkgs succeeded", "ts": 1798740579}
+{"suite": "rpm-lifecycle", "name": "downgrade", "status": "PASSED", "detail": "1.1.0 -> 1.0.0", "ts": 1798740579}
+{"suite": "rpm-lifecycle", "name": "corrupted-package", "status": "PASSED", "detail": "corrupted RPM rejected", "ts": 1798740580}
+{"suite": "rpm-lifecycle", "name": "remove", "status": "PASSED", "detail": "binary removed", "ts": 1798740580}
+{"suite": "rpm-lifecycle", "name": "unrelated-files", "status": "PASSED", "detail": "sentinel preserved", "ts": 1798740580}
+{"suite": "rpm-lifecycle", "name": "rpmdb-integrity", "status": "PASSED", "detail": "rpm database query succeeded", "ts": 1798740581}
+{"suite": "rpm-lifecycle", "name": "suite-complete", "status": "PASSED", "detail": "rpm lifecycle finished", "ts": 1798740581}

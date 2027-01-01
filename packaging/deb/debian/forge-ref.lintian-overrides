@@ -1,0 +1,4 @@
+# forge-ref is an independent packaging portfolio package. It is not uploaded
+# to the Debian archive, so the initial changelog cannot close a Debian bug.
+# No Debian bug number is claimed.
+forge-ref: initial-upload-closes-no-bugs

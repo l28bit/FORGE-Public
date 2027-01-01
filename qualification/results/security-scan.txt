@@ -1,0 +1,22 @@
+FORGE security scan
+timestamp=2026-12-31T18:09:52Z
+PASSED no tracked private keys
+PASSED shell strict mode
+PASSED stdlib-only runtime imports
+============================ rpmlint session starts ============================
+rpmlint: 2.8.0
+configuration:
+    /usr/lib/python3.14/site-packages/rpmlint/configdefaults.toml
+    /etc/xdg/rpmlint/fedora-spdx-licenses.toml
+    /etc/xdg/rpmlint/fedora.toml
+    /etc/xdg/rpmlint/scoring.toml
+    /etc/xdg/rpmlint/users-groups.toml
+    /etc/xdg/rpmlint/warn-on-functions.toml
+checks: 32, packages: 2
+
+ 2 packages and 0 specfiles checked; 0 errors, 0 warnings, 8 filtered, 0 badness; has taken 0.1 s 
+SKIPPED lintian not installed
+online vulnerability databases: recorded separately in qualification/results/vuln-scan.json
+OSV-Scanner 2.8.1 / OSV.dev / 2026-12-30T23:01:00Z: 7 scanned identifiers, 0 known vulnerabilities
+limitations: flake.lock, RPM spec, and Debian control are not native OSV-Scanner inputs; full nixpkgs closure and exact distro package versions were not scanned
+2026-12-31 re-run: no tracked private keys, shell strict mode, stdlib-only imports, rpmlint 0 errors 0 warnings

@@ -1,0 +1,24 @@
+{"suite": "host-independent", "name": "host-inventory", "status": "PASSED", "detail": "Rocky Linux x86_64 inventory recorded", "ts": 1798750739}
+{"suite": "host-independent", "name": "unit-tests", "status": "PASSED", "detail": "6/6", "ts": 1798750739}
+{"suite": "host-independent", "name": "rpm-build", "status": "PASSED", "detail": "built 1.0.0 and 1.1.0 RPMs", "ts": 1798750740}
+{"suite": "host-independent", "name": "test-keys", "status": "PASSED", "detail": "ephemeral qualification key generated", "ts": 1798750741}
+{"suite": "host-independent", "name": "deb-build", "status": "PASSED", "detail": "built 1.0.0 and 1.1.0 DEBs in Ubuntu 24.04", "ts": 1798750767}
+{"suite": "host-independent", "name": "sign-artifacts", "status": "PASSED", "detail": "detached signatures and checksums written", "ts": 1798750767}
+{"suite": "host-independent", "name": "detached-signatures", "status": "PASSED", "detail": "8/8", "ts": 1798750767}
+{"suite": "host-independent", "name": "rocky-rpm-lifecycle", "status": "PASSED", "detail": "container lifecycle", "ts": 1798750782}
+{"suite": "host-independent", "name": "fedora-rpm-lifecycle", "status": "PASSED", "detail": "container lifecycle", "ts": 1798750797}
+{"suite": "host-independent", "name": "ubuntu-deb-lifecycle", "status": "PASSED", "detail": "container lifecycle", "ts": 1798750807}
+{"suite": "host-independent", "name": "debian-deb-lifecycle", "status": "PASSED", "detail": "container lifecycle", "ts": 1798750817}
+{"suite": "host-independent", "name": "rpm-repo-build", "status": "PASSED", "detail": "createrepo_c metadata", "ts": 1798750817}
+{"suite": "host-independent", "name": "apt-repo-build", "status": "FAILED", "detail": "APT repo build failed", "ts": 1798750824}
+{"suite": "host-independent", "name": "apt-repo-build", "status": "PASSED", "detail": "apt-ftparchive metadata", "ts": 1798750850}
+{"suite": "host-independent", "name": "fedora-rpm-repo", "status": "PASSED", "detail": "local RPM repo install/upgrade", "ts": 1798750863}
+{"suite": "host-independent", "name": "ubuntu-apt-repo", "status": "FAILED", "detail": "see ubuntu-apt-repo.log", "ts": 1798750878}
+{"suite": "host-independent", "name": "ubuntu-apt-repo", "status": "PASSED", "detail": "local APT repo install/upgrade", "ts": 1798750912}
+{"suite": "host-independent", "name": "fedora-rollback", "status": "PASSED", "detail": "RPM rollback", "ts": 1798750934}
+{"suite": "host-independent", "name": "ubuntu-rollback", "status": "PASSED", "detail": "DEB rollback", "ts": 1798750944}
+{"suite": "host-independent", "name": "lintian", "status": "PASSED", "detail": "lintian executed in Ubuntu 24.04; see lintian.log", "ts": 1798750967}
+{"suite": "host-independent", "name": "rpmlint", "status": "FAILED", "detail": "see rpmlint.log", "ts": 1798750993}
+{"suite": "host-independent", "name": "rpmlint", "status": "PASSED", "detail": "rpmlint executed in Fedora 43 after importing the qualification public key", "ts": 1798751035}
+{"suite": "host-independent", "name": "nix-x86_64", "status": "PASSED", "detail": "flake check/build/runtime", "ts": 1798751066}
+{"suite": "host-independent", "name": "suite-complete", "status": "PASSED", "detail": "Host independent container qualification finished", "ts": 1798751066}

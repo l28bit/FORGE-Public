@@ -1,0 +1,7 @@
+{"suite": "trust-architecture", "name": "disposable-key", "status": "PASSED", "detail": "generated disposable trust-architecture test key with 7-day expiry", "ts": 1798751973}
+{"suite": "trust-architecture", "name": "artifact-verify", "status": "PASSED", "detail": "detached signature verified", "ts": 1798751973}
+{"suite": "trust-architecture", "name": "public-key-distribution", "status": "PASSED", "detail": "client keyring verified with exported public key", "ts": 1798751973}
+{"suite": "trust-architecture", "name": "scoped-trust", "status": "PASSED", "detail": "verification failed without the signing public key", "ts": 1798751973}
+{"suite": "trust-architecture", "name": "revocation-import", "status": "PASSED", "detail": "revocation certificate imported; post-revocation verification policy recorded separately", "ts": 1798751973}
+{"suite": "trust-architecture", "name": "production-signing-disabled", "status": "PASSED", "detail": "release workflow still refuses publication", "ts": 1798751973}
+{"suite": "trust-architecture", "name": "suite-complete", "status": "PASSED", "detail": "trust architecture validation finished with disposable keys", "ts": 1798751973}

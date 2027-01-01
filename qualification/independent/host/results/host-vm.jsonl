@@ -1,0 +1,10 @@
+{"suite": "host-vm", "name": "rocky-vm-ssh", "status": "PASSED", "detail": "cloud-init SSH ready", "ts": 1798751125}
+{"suite": "host-vm", "name": "ubuntu-vm-ssh", "status": "PASSED", "detail": "cloud-init SSH ready", "ts": 1798751126}
+{"suite": "host-vm", "name": "rocky-vm-lifecycle", "status": "PASSED", "detail": "full RPM lifecycle in disposable Rocky VM", "ts": 1798751144}
+{"suite": "host-vm", "name": "ubuntu-vm-lifecycle", "status": "PASSED", "detail": "full DEB lifecycle in disposable Ubuntu VM", "ts": 1798751162}
+{"suite": "host-vm", "name": "suite-complete", "status": "PASSED", "detail": "the independent qualification host disposable VM qualification finished", "ts": 1798751162}
+{"suite": "host-vm", "name": "fedora-vm-ssh", "status": "PASSED", "detail": "cloud-init SSH ready", "ts": 1798751255}
+{"suite": "host-vm", "name": "debian-vm-ssh", "status": "PASSED", "detail": "cloud-init SSH ready", "ts": 1798751256}
+{"suite": "host-vm", "name": "fedora-vm-lifecycle", "status": "PASSED", "detail": "full RPM lifecycle in disposable Fedora VM", "ts": 1798751270}
+{"suite": "host-vm", "name": "debian-vm-lifecycle", "status": "PASSED", "detail": "full DEB lifecycle in disposable Debian VM", "ts": 1798751305}
+{"suite": "host-vm", "name": "suite-complete-fd", "status": "PASSED", "detail": "the independent qualification host Fedora and Debian disposable VM qualification finished", "ts": 1798751305}

@@ -1,0 +1,4 @@
+timestamp=2026-12-31T21:05:08Z
+syft=Application:   syft Version:       1.58.0 BuildDate:     2026-12-16T19:32:41Z GitCommit:     0849d9ac0695f61ecbfa508ae7371db90d35ddea GitDescription: v1.58.0 Platform:      linux/amd64 GoVersion:     go1.27.5 Compiler:      gc SchemaVersion: 16.1.13 
+grype=Application:         grype Version:             0.124.0 BuildDate:           2026-12-17T13:49:00Z GitCommit:           f28c64817b91de352e6ecc6e90303b644c627b70 GitDescription:      v0.124.0 Platform:            linux/amd64 GoVersion:           go1.27.5 Compiler:            gc Syft Version:        v1.58.0 Supported DB Schema: 6 
+osv=osv-scanner version: 2.8.1 osv-scalibr version: 0.5.4 commit: 1ee9155198d8701459969e99cf07c9520a7f2111 built at: 2026-12-22T04:23:26Z 

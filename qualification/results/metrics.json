@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-12-31T18:20:00Z",
+  "unit_tests_passed": 6,
+  "unit_tests_failed": 0,
+  "qualification_result_rows": 67,
+  "named_assertions_excluding_suite_complete": 60,
+  "suite_complete_markers": 7,
+  "failed_rows": 0,
+  "skipped_rows": 0,
+  "blocked_rows": 0,
+  "container_matrix_distributions": 4,
+  "package_formats": 3,
+  "architectures_qualified": 2,
+  "signed_release_artifacts": 8,
+  "detached_signatures_verified": 8,
+  "application_versions": 2,
+  "vulnerability_identifiers_scanned": 7,
+  "known_vulnerabilities_in_scanned_identifiers": 0,
+  "notes": [
+    "aarch64-linux Nix qualification used QEMU user-mode emulation, not native ARM64 hardware.",
+    "Binary artifacts are retained locally under dist/ and are gitignored."
+  ]
+}

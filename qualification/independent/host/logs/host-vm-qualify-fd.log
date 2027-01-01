@@ -1,0 +1,61 @@
+=== the independent qualification host Fedora/Debian VM qualification 2026-12-31T21:07:16Z ===
+image: <independent-qualification-workspace>/images/Fedora-Cloud-Base-Generic-43-1.6.x86_64.qcow2
+file format: qcow2
+virtual size: 5 GiB (5368709120 bytes)
+disk size: 556 MiB
+cluster_size: 65536
+Format specific information:
+    compat: 1.1
+    compression type: zlib
+    lazy refcounts: false
+    refcount bits: 16
+    corrupt: false
+    extended l2: false
+Child node '/file':
+    filename: <independent-qualification-workspace>/images/Fedora-Cloud-Base-Generic-43-1.6.x86_64.qcow2
+    protocol type: file
+    file length: 556 MiB (583335936 bytes)
+    disk size: 556 MiB
+image: <independent-qualification-workspace>/images/debian-12-genericcloud-amd64.qcow2
+file format: qcow2
+virtual size: 3 GiB (3221225472 bytes)
+disk size: 332 MiB
+cluster_size: 65536
+Format specific information:
+    compat: 1.1
+    compression type: zlib
+    lazy refcounts: false
+    refcount bits: 16
+    corrupt: false
+    extended l2: false
+Child node '/file':
+    filename: <independent-qualification-workspace>/images/debian-12-genericcloud-amd64.qcow2
+    protocol type: file
+    file length: 332 MiB (348323840 bytes)
+    disk size: 332 MiB
+846574c8a97cd2d8dc1f231062d73107cc85cbbbda56335e264a46e3a6c8ab2f  <independent-qualification-workspace>/images/Fedora-Cloud-Base-Generic-43-1.6.x86_64.qcow2
+6e94df2c1b3c5c20699813b15dd73710fcca8ee2648887c13e371abaf907ed28  <independent-qualification-workspace>/images/debian-12-genericcloud-amd64.qcow2
+qemu-kvm: warning: Machine type 'pc-i440fx-rhel7.6.0' is deprecated: machines from the previous RHEL major release are subject to deletion in the next RHEL major release
+qemu-kvm: warning: Machine type 'pc-i440fx-rhel7.6.0' is deprecated: machines from the previous RHEL major release are subject to deletion in the next RHEL major release
+PASSED fedora-vm-ssh: cloud-init SSH ready
+PASSED debian-vm-ssh: cloud-init SSH ready
+Warning: Permanently added '[127.0.0.1]:22223' (ED25519) to the list of known hosts.
+Linux forge-fedora 6.17.1-300.fc43.x86_64 #1 SMP PREEMPT_DYNAMIC Mon Oct  6 15:37:21 UTC 2025 x86_64 GNU/Linux
+NAME="Fedora Linux"
+VERSION="43 (Cloud Edition)"
+RELEASE_TYPE=stable
+ID=fedora
+Warning: Permanently added '[127.0.0.1]:22224' (ED25519) to the list of known hosts.
+Linux forge-debian 6.1.0-60-cloud-amd64 #1 SMP PREEMPT_DYNAMIC Debian 6.1.196-1 (2026-12-29) x86_64 GNU/Linux
+PRETTY_NAME="Debian GNU/Linux 12 (bookworm)"
+NAME="Debian GNU/Linux"
+VERSION_ID="12"
+VERSION="12 (bookworm)"
+Warning: Permanently added '[127.0.0.1]:22223' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:22223' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:22224' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:22224' (ED25519) to the list of known hosts.
+PASSED fedora-vm-lifecycle: full RPM lifecycle in disposable Fedora VM
+PASSED debian-vm-lifecycle: full DEB lifecycle in disposable Debian VM
+PASSED suite-complete-fd: the independent qualification host Fedora and Debian disposable VM qualification finished
+HOST_VM_FD_OK

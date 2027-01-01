@@ -1,0 +1,117 @@
+debconf: delaying package configuration, since apt-utils is not installed
+[forge] APT repository ready at /work/repos/apt
+Selecting previously unselected package forge-ref.
+(Reading database ... 15782 files and directories currently installed.)
+Preparing to unpack .../deb/forge-ref_1.0.0-1_all.deb ...
+Unpacking forge-ref (1.0.0-1) ...
+Setting up forge-ref (1.0.0-1) ...
+PASSED clean-install: installed /work/dist/deb/forge-ref_1.0.0-1_all.deb
+PASSED cli-version: 1.0.0
+VALID: /etc/forge-ref/config.ini
+PASSED config-validate: config accepted
+PASSED cli-health: healthy
+PASSED file-ownership: root:root 755
+PASSED config-permissions: root:root 644
+(Reading database ... 15800 files and directories currently installed.)
+Preparing to unpack .../deb/forge-ref_1.1.0-1_all.deb ...
+Unpacking forge-ref (1.1.0-1) over (1.0.0-1) ...
+Setting up forge-ref (1.1.0-1) ...
+PASSED upgrade: 1.0.0 -> 1.1.0
+PASSED config-preservation: conffile kept local edit
+(Reading database ... 15800 files and directories currently installed.)
+Preparing to unpack .../deb/forge-ref_1.1.0-1_all.deb ...
+Unpacking forge-ref (1.1.0-1) over (1.1.0-1) ...
+Setting up forge-ref (1.1.0-1) ...
+PASSED repeated-install: reinstall succeeded
+dpkg: warning: downgrading forge-ref from 1.1.0-1 to 1.0.0-1
+(Reading database ... 15800 files and directories currently installed.)
+Preparing to unpack .../deb/forge-ref_1.0.0-1_all.deb ...
+Unpacking forge-ref (1.0.0-1) over (1.1.0-1) ...
+Setting up forge-ref (1.0.0-1) ...
+PASSED downgrade: 1.1.0 -> 1.0.0
+PASSED corrupted-package: truncated DEB rejected
+(Reading database ... 15800 files and directories currently installed.)
+Removing forge-ref (1.1.0-1) ...
+PASSED remove: package removed
+(Reading database ... 15787 files and directories currently installed.)
+Purging configuration files for forge-ref (1.1.0-1) ...
+PASSED purge: config purged
+PASSED unrelated-files: sentinel preserved
+PASSED dpkg-integrity: dpkg --audit clean
+PASSED suite-complete: deb lifecycle finished
+Get:1 file:/work/repos/apt stable InRelease [2192 B]
+Get:1 file:/work/repos/apt stable InRelease [2192 B]
+Get:2 file:/work/repos/apt stable/main all Packages [874 B]
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following NEW packages will be installed:
+  forge-ref
+0 upgraded, 1 newly installed, 0 to remove and 2 not upgraded.
+Need to get 0 B/9006 B of archives.
+After this operation, 41.0 kB of additional disk space will be used.
+Get:1 file:/work/repos/apt stable/main all forge-ref all 1.0.0-1 [9006 B]
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+dpkg-preconfigure: unable to re-open stdin: 
+Selecting previously unselected package forge-ref.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15782 files and directories currently installed.)
+Preparing to unpack .../forge-ref_1.0.0-1_all.deb ...
+Unpacking forge-ref (1.0.0-1) ...
+Setting up forge-ref (1.0.0-1) ...
+PASSED repo-install: installed 1.0.0-1 from local APT repo
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages will be upgraded:
+  forge-ref
+1 upgraded, 0 newly installed, 0 to remove and 2 not upgraded.
+Need to get 0 B/9006 B of archives.
+After this operation, 0 B of additional disk space will be used.
+Get:1 file:/work/repos/apt stable/main all forge-ref all 1.1.0-1 [9006 B]
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+dpkg-preconfigure: unable to re-open stdin: 
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 15800 files and directories currently installed.)
+Preparing to unpack .../forge-ref_1.1.0-1_all.deb ...
+Unpacking forge-ref (1.1.0-1) over (1.0.0-1) ...
+Setting up forge-ref (1.1.0-1) ...
+PASSED repo-upgrade: upgraded to 1.1.0-1 from local APT repo
+gpg: key 563353A6CB2005BF: "FORGE Qualification Test Key <forge-qualification@localhost>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+gpg: Signature made Thu Dec 31 22:26:26 2026 UTC
+gpg:                using RSA key 29784449FD7AF142A8BC565B563353A6CB2005BF
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [unknown]
+gpg: WARNING: The key's User ID is not certified with a trusted signature!
+gpg:          There is no indication that the signature belongs to the owner.
+Primary key fingerprint: 2978 4449 FD7A F142 A8BC  565B 5633 53A6 CB20 05BF
+PASSED signed-metadata: InRelease verified
+PASSED invalid-signature: tampered InRelease rejected
+PASSED untrusted-repo: APT reported missing/untrusted signature
+PASSED suite-complete: apt repo tests finished
+PASSED state-before-upgrade-fault: 1.0.0-1
+PASSED upgrade-failure-handling: state remained 1.0.0-1
+dpkg: warning: downgrading forge-ref from 1.1.0-1 to 1.0.0-1
+PASSED rollback: restored 1.0.0
+PASSED missing-dependency: resolution failed as expected
+PASSED suite-complete: fault recovery finished for deb
+PASSED invalid-configuration: invalid configuration rejected
+PASSED configuration-recovery: restored valid configuration
+PASSED unavailable-repository: missing APT repository failed as expected
+PASSED unsupported-architecture: arm64 DEB rejected on non-arm64 host
+PASSED insufficient-disk: DEB install failed on a 64K filesystem
+PASSED interrupted-installation: package left in install ok unpacked
+dpkg: warning: downgrading forge-ref from 1.1.0-1 to 1.0.0-1
+PASSED recovery-previous-version: restored 1.0.0 after interrupted unpack
+PASSED suite-complete: expanded fault tests finished for deb

@@ -1,0 +1,215 @@
+=== fedora final verification 2026-12-31T18:09:34Z ===
+Linux qualification-workstation 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=<local-qualification-workspace>/config/config.ini \
+	PYTHONPATH=<local-qualification-workspace>/src python3 src/bin/forge-ref version
+1.0.0
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=<local-qualification-workspace>/config/config.ini \
+	PYTHONPATH=<local-qualification-workspace>/src python3 src/bin/forge-ref validate
+VALID: <local-qualification-workspace>/config/config.ini
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=<local-qualification-workspace>/config/config.ini \
+	PYTHONPATH=<local-qualification-workspace>/src python3 src/bin/forge-ref health
+{
+  "application": "forge-ref",
+  "checks": [
+    {
+      "detail": "1.0.0",
+      "name": "version_present",
+      "ok": true
+    },
+    {
+      "detail": "<local-qualification-workspace>/config/config.ini",
+      "name": "config_valid",
+      "ok": true
+    },
+    {
+      "detail": "<local-qualification-workspace>/src/bin/forge-ref",
+      "name": "cli_present",
+      "ok": true
+    }
+  ],
+  "config_sha256": "7192e6f40b1dcd7cec48054799600c2a02768d10527102edb111f9ac5053452c",
+  "environment": "qualification",
+  "schema": 1,
+  "status": "healthy",
+  "version": "1.0.0"
+}
+PYTHONPATH=<local-qualification-workspace>/src python3 tests/unit/run_unit_tests.py
+INVALID: missing required keys: health_token, log_level
+PASS test_version_matches_version_file
+1.0.0
+PASS test_cli_version
+VALID: <local-qualification-workspace>/config/config.ini
+PASS test_validate_ok
+PASS test_health_is_deterministic
+PASS test_invalid_config
+usage: forge-ref [-h] [--version] [--config CONFIG]
+                 {version,validate,health,self-test,show-config} ...
+
+FORGE reference application for Linux packaging qualification.
+
+positional arguments:
+  {version,validate,health,self-test,show-config}
+    version             print the application version
+    validate            validate configuration
+    health              run deterministic health checks
+    self-test           alias for health
+    show-config         print validated configuration as JSON
+
+options:
+  -h, --help            show this help message and exit
+  --version             print version and exit
+  --config CONFIG       configuration file path (default: /etc/forge-
+                        ref/config.ini)
+PASS test_missing_command_is_usage_error
+6 passed, 0 failed, 6 total
+=== artifact hashes ===
+1c34a010adac148d7176dc30d4cff7327678ceefde2ad84ddd105897d140bb37  dist/rpm/forge-ref-1.0.0-1.noarch.rpm
+f7573fccc0b923810ff056c751910df007d75118884f8a95714b12df066201db  dist/rpm/forge-ref-1.0.0-1.src.rpm
+948db0a2b8d8ed6e156c119515dbd89bbdf366d49418b15019f8592c5e7932c8  dist/rpm/forge-ref-1.1.0-1.noarch.rpm
+8576d2294477b8476fc22895661a9d57ff6a0cf87cb469cbedc737ec81993a3a  dist/rpm/forge-ref-1.1.0-1.src.rpm
+add2c8c0885c51e3b198b7d174127e4c187876cc472f654c6c60e69efa31b113  dist/deb/forge-ref_1.0.0-1_all.deb
+adab342f2199398b2526cad6373bd240113df60753cc722a679aa912879c12eb  dist/deb/forge-ref_1.1.0-1_all.deb
+64141c93a3f89fdec51d395bd7f09b7e23af9e48419cc8d3fb7da69b2b076285  dist/sources/forge-ref-1.0.0.tar.gz
+dc60e65f4e3ebdd208fd335ed5715f634ac850d86ab5001ee852a7efd92e3a53  dist/sources/forge-ref-1.1.0.tar.gz
+forge-ref_1.0.0-1_all.deb: OK
+forge-ref_1.1.0-1_all.deb: OK
+forge-ref-1.0.0-1.noarch.rpm: OK
+forge-ref-1.0.0-1.src.rpm: OK
+forge-ref-1.1.0-1.noarch.rpm: OK
+forge-ref-1.1.0-1.src.rpm: OK
+forge-ref-1.0.0.tar.gz: OK
+forge-ref-1.1.0.tar.gz: OK
+=== detached signatures ===
+OK dist/rpm/forge-ref-1.0.0-1.noarch.rpm
+OK dist/rpm/forge-ref-1.0.0-1.src.rpm
+OK dist/rpm/forge-ref-1.1.0-1.noarch.rpm
+OK dist/rpm/forge-ref-1.1.0-1.src.rpm
+OK dist/deb/forge-ref_1.0.0-1_all.deb
+OK dist/deb/forge-ref_1.1.0-1_all.deb
+OK dist/sources/forge-ref-1.0.0.tar.gz
+OK dist/sources/forge-ref-1.1.0.tar.gz
+=== rpm header signatures ===
+dist/rpm/forge-ref-1.0.0-1.noarch.rpm:
+    Header OpenPGP V4 RSA/SHA512 signature, key fingerprint: bf10b7b525065d8afa20cd6dc20921dbf437a61c: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+dist/rpm/forge-ref-1.1.0-1.noarch.rpm:
+    Header OpenPGP V4 RSA/SHA512 signature, key fingerprint: bf10b7b525065d8afa20cd6dc20921dbf437a61c: OK
+    Header SHA256 digest: OK
+    Payload SHA256 digest: OK
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.0.0-1                     ########################################
+PASSED clean-install: installed <local-qualification-workspace>/dist/rpm/forge-ref-1.0.0-1.noarch.rpm
+PASSED cli-version: 1.0.0
+VALID: /etc/forge-ref/config.ini
+PASSED config-validate: config accepted
+PASSED cli-health: healthy
+PASSED file-ownership: root:root 755
+PASSED config-permissions: root:root 644
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.1.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.0.0-1                     ########################################
+PASSED upgrade: 1.0.0 -> 1.1.0
+PASSED config-preservation: noreplace kept local edit
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.1.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.1.0-1                     ########################################
+PASSED repeated-install: replacepkgs succeeded
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.0.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.1.0-1                     ########################################
+PASSED downgrade: 1.1.0 -> 1.0.0
+PASSED corrupted-package: corrupted RPM rejected
+warning: /etc/forge-ref/config.ini saved as /etc/forge-ref/config.ini.rpmsave
+PASSED remove: binary removed
+PASSED unrelated-files: sentinel preserved
+PASSED rpmdb-integrity: rpm database query succeeded
+PASSED suite-complete: rpm lifecycle finished
+Updating and loading repositories:
+ FORGE Qualification                    100% |   1.3 MiB/s |   1.3 KiB |  00m00s
+Repositories loaded.
+Package    Arch   Version Repository               Size
+Installing:
+ forge-ref noarch 1.0.0-1 forge-qualification  12.9 KiB
+
+Transaction Summary:
+ Installing:         1 package
+
+Total size of inbound packages is 15 KiB. Need to download 15 KiB.
+After this operation, 13 KiB extra will be used (install 13 KiB, remove 0 B).
+[1/1] forge-ref-0:1.0.0-1.noarch        100% | 613.9 KiB/s |  14.7 KiB |  00m00s
+--------------------------------------------------------------------------------
+[1/1] Total                             100% | 368.3 KiB/s |  14.7 KiB |  00m00s
+Running transaction
+[1/3] Verify package files              100% |   0.0   B/s |   1.0   B |  00m00s
+[2/3] Prepare transaction               100% |   5.0   B/s |   1.0   B |  00m00s
+[3/3] Installing forge-ref-0:1.0.0-1.no 100% |  40.7 KiB/s |  15.5 KiB |  00m00s
+Warning: skipped OpenPGP checks for 1 package from repository: forge-qualification
+Complete!
+PASSED repo-install: installed 1.0.0 from local repo
+Updating and loading repositories:
+Repositories loaded.
+Package                Arch   Version Repository               Size
+Upgrading:
+ forge-ref             noarch 1.1.0-1 forge-qualification  12.9 KiB
+   replacing forge-ref noarch 1.0.0-1 forge-qualification  12.9 KiB
+
+Transaction Summary:
+ Upgrading:          1 package
+ Replacing:          1 package
+
+Total size of inbound packages is 15 KiB. Need to download 15 KiB.
+After this operation, 0 B extra will be used (install 13 KiB, remove 13 KiB).
+[1/1] forge-ref-0:1.1.0-1.noarch        100% | 614.0 KiB/s |  14.7 KiB |  00m00s
+--------------------------------------------------------------------------------
+[1/1] Total                             100% | 433.4 KiB/s |  14.7 KiB |  00m00s
+Running transaction
+[1/4] Verify package files              100% |   0.0   B/s |   1.0   B |  00m00s
+[2/4] Prepare transaction               100% |   0.0   B/s |   2.0   B |  00m03s
+[3/4] Upgrading forge-ref-0:1.1.0-1.noa 100% | 645.8 KiB/s |  15.5 KiB |  00m00s
+[4/4] Removing forge-ref-0:1.0.0-1.noar 100% |  57.0   B/s |  17.0   B |  00m00s
+Warning: skipped OpenPGP checks for 1 package from repository: forge-qualification
+Complete!
+PASSED repo-upgrade: upgraded to 1.1.0 from local repo
+gpg: WARNING: unsafe ownership on homedir '/var/tmp/forge-qualification-gnupg'
+gpg: Signature made Wed 30 Dec 2026 01:44:35 PM CST
+gpg:                using RSA key BF10B7B525065D8AFA20CD6DC20921DBF437A61C
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [unknown]
+gpg: WARNING: The key's User ID is not certified with a trusted signature!
+gpg:          There is no indication that the signature belongs to the owner.
+Primary key fingerprint: BF10 B7B5 2506 5D8A FA20  CD6D C209 21DB F437 A61C
+PASSED signed-metadata: repomd.xml signature verified
+PASSED invalid-signature: tampered metadata signature rejected
+After this operation, 13 KiB will be freed (install 0 B, remove 13 KiB).
+Running transaction
+[1/2] Prepare transaction               100% |   6.0   B/s |   1.0   B |  00m00s
+[2/2] Removing forge-ref-0:1.1.0-1.noar 100% |  46.0   B/s |  17.0   B |  00m00s
+Complete!
+PASSED suite-complete: rpm repo tests finished
+PASSED state-before-upgrade-fault: forge-ref-1.0.0-1.noarch
+PASSED upgrade-failure-handling: state remained forge-ref-1.0.0-1.noarch
+PASSED rollback: restored 1.0.0
+PASSED missing-dependency: resolution failed as expected
+PASSED suite-complete: fault recovery finished for rpm
+FORGE security scan
+timestamp=2026-12-31T18:09:52Z
+PASSED no tracked private keys
+PASSED shell strict mode
+PASSED stdlib-only runtime imports
+SKIPPED lintian not installed
+online vulnerability databases: not executed by this offline script
+see qualification/results/vuln-scan.json for the separately recorded OSV scan
+[forge] wrote <local-qualification-workspace>/qualification/results/security-scan.txt
+FEDORA_FINAL_OK

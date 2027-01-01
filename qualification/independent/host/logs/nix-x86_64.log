@@ -1,0 +1,258 @@
+Trying to pull docker.io/nixos/nix:latest...
+Getting image source signatures
+Copying blob sha256:9da1368b71790316c2383440217ec6445cb522b8242084f11736625dc404e65a
+Copying blob sha256:76a8c63003badaf736470f0dba54e7aaeb229e09339404d81e16104eaba18193
+Copying blob sha256:87becfaa401706973fdaa534ae7b6368c4c7c5ab216c6e2b8526d2579e59d693
+Copying blob sha256:b0a530c7c29cf0f75eda17ad7445c97992003d668fbcf7c7e7c1e84026f8c97b
+Copying blob sha256:6a26dfcde3727b0ac5d35cdceda6a2eef9fa94271e63e7f696272488f63c8954
+Copying blob sha256:f26da53bd564aa000129366f9a117a3f45fb2bef82246fb3a355e7f3df4720e1
+Copying blob sha256:278233702d1d2f41aa2259f8cb00a1115edb9256969c7d592d4ebac2d3e2bef3
+Copying blob sha256:2135afec69f212f68c3c23f65f9cfc97af8a1b92031fb63c2b3e67e96dc9de12
+Copying blob sha256:dd721c9b8e3c0afdf2685d0f0ee4317d3126ffdcc1cbcfed4e6ee6ff44a3221a
+Copying blob sha256:9e0ed4b38e17a5672f492c73ee09e802759276fb17c64d2c20f536e4ed6b0d62
+Copying blob sha256:3d836b127698762ed1ac318ee41d23a49b215913e907ac2068d9471da3fb7077
+Copying blob sha256:ce23ad7d2aaa37769d45e94ef7a71ebca924c1928caa6992b844f305401979ba
+Copying blob sha256:391fa958c21adda78bf194e2fc87c7d96128be6212d6f8452f630dc91064496d
+Copying blob sha256:95f9a927666d89061f52349d5df637db5b576f98f41e90c05e464667a5087e61
+Copying blob sha256:b069279aa6354710975f4ed0f090501418ee4b11e04f488edb0c4eee8b340c54
+Copying blob sha256:d7f6471ed234ee8df3ac8a95eafb7cdabf5626c632b77685bd0bc68eaa6d0783
+Copying blob sha256:b811d2de5870d3b3a230d57b8c202dc2cc59891bd8a5de831f855d0f0987a36d
+Copying blob sha256:ce0f73087e35124f0da5de3ea81a9de2a55a20e5ec1803768130c59bd4d1bc88
+Copying blob sha256:985d5fd6aa8256c84d9e527aa8e68ca939f7ab126e573d5358d945d024c781db
+Copying blob sha256:010388445f740784849f017281ebbfcf4bd6ff00d1c93109e9b28cbac6719bc8
+Copying blob sha256:36be6ab680b0a2d7b43c089d34cd10d1cd21591d36286a057e61f374f0ce0da1
+Copying blob sha256:7196f71b7e93780794cac3e2d4c1b22b215716f94be0f0f7fb562289c8b26b45
+Copying blob sha256:86c719a3b5b0aad74ea722209834da5fe8a42f3cde6b6648a5b57f492b8199dd
+Copying blob sha256:98e59a1399f583726cee1fccb47fb3f3efce76759ef4fbc234dc86c8e1a11d00
+Copying blob sha256:10dc186486fb0614979348d11a2b27cad79cc9bee17f7d0556b3911d0ad09d69
+Copying blob sha256:7c7936ef8b14bcd8563c806945c7ceba1173512a6150edf458e632e600cc6f30
+Copying blob sha256:3d1e1d11a21e5a2c6e0a6e7a4ebbc59392225575b7c711f6b5ead38921f5356c
+Copying blob sha256:8a8a2dc1ccbf5ec7f49f3fee4ef9da64ebd0c2ec7412ec245d802a8ca8d3acf0
+Copying blob sha256:6f101909c0801317665cde506de55d12cd6b3f9e0f32fb7f3a070672604983a1
+Copying blob sha256:470d9cf0dd34a35bfd9b8c83e3ee5facb4d7a023d33b372e4d180b97a70c4415
+Copying blob sha256:5e3c70c6219e0ad9f6203e2581550c5e5024348719ce443f796c5cd1dcae99ae
+Copying blob sha256:661423bb936f00f6a8f07e01f51540d0a947720dee0917c6fdb3a3f9624a85a1
+Copying blob sha256:2520da16c847209276050512411a599c3323a38780735800c71c96b5f3efe219
+Copying blob sha256:9f8e3fa3902384cf21edf4f63357f8870e4029d32a79fba555a44df2a82e1a58
+Copying blob sha256:725bb052badc8e6779ab5d68c619f039d2c55885916b1508244a17c252484579
+Copying blob sha256:3af59f02b1adbd432ae2662c29db0f8f763c732ce152f919f53051248a3a3e12
+Copying blob sha256:c64d25e09de590adedd786a8e045036bca809da6f99e89936b509b19a92b0cf1
+Copying blob sha256:564f8e1aeeb60e91978cd217dcedb7d71068625e70d0e529ad497f2b15512d35
+Copying blob sha256:da6ad8f4d0bbd9bc9682f921f1737eebfc35cff687b11f56dd334bddc4f56347
+Copying blob sha256:441a871f7bc31105abcc9a5171e25bfc11d3ccf81237cf3fa25f68deb66b4a12
+Copying blob sha256:b6d9ebc2502253b86057d330eb06bb2a373c69c142520e5aed537c068410a77c
+Copying blob sha256:ac19fc2cb061113002d98884dee2535d9e91dec9ec39a5e258b880f4761189ec
+Copying blob sha256:12ff0e99c26b64c6d3016d475cf6d99f4f917e857e55333b167b1137d15bbf7e
+Copying blob sha256:40f9ebefb074e2df06bacd587ea5cdd8144027b46d6e07a3969bc83b1d5e02ba
+Copying blob sha256:175cb8f04653d41e86db6796eb0ca732c675163e408abc0343d9c7e634ec6980
+Copying blob sha256:a61c77fa1cb64c9b1fffcd8370c54d641ca9751bcc303854e0287f8d9c8aa7da
+Copying blob sha256:227f4119025281946f487af07f05089296d63c26f4e6eaaa3f2f86d8fc891d20
+Copying blob sha256:99ff125e25372eb950b6c6518b65f5896f990184dd415250b1cc24aeb4bd938e
+Copying blob sha256:779ecbc7e18f45f4a5c2e28a86a0adea5025ec552f160adfa6f877fae10e9004
+Copying blob sha256:5bb061cdb1baa22cdf326ba79812c68e48188f32bed129817f3a98e6452d5124
+Copying blob sha256:8b48c63dbe04fc84bd8d86be6ced455e0cb8c03b1d9097633a07fa06ba45dbbe
+Copying blob sha256:967363ae5b95b5b2b2ff4ddd72fed0bc2226f32221c489f855b19a026363c121
+Copying blob sha256:42fb9046007a25e0abd31796d0d48e6006d3557f515b17e4714b927f5e67f411
+Copying blob sha256:4caf82e7d00092301ccf482a604b6bf6b8a1a3d9835f54c86c20e4326c018765
+Copying blob sha256:39333b7aba391c689df92e059555ba38981dcc090bcedb421052d1cf662d8f40
+Copying blob sha256:eb5dbac0edc5515d161d466c135a9d9cd76a95115ffc628018356ea2f08be4c4
+Copying blob sha256:01b4736cca425593ea2d456afb544d0d3af45f3a51934ce6a2c8e3815b3db164
+Copying blob sha256:8d02ea8cafc558570539a643c108087b32122546716b873fd8730093562f296b
+Copying blob sha256:f1760a4fe556b103f4ced264db2baa3eb1895567b77520aa5ea62ea5c1111648
+Copying blob sha256:ec3d18a3d6cac4719c0934dfe6259044f4b4fa266ddb58f25c8727764b235d1e
+Copying blob sha256:8a7194027a785ffc730ba4284dc6af49cd09d35d9770e2401ba6aac285de50f2
+Copying blob sha256:675704722686f9c184c41efb64adc63e47f591fd1e455bd362b656fabcb38fe3
+Copying blob sha256:b392369d75efe7c86397a13e829bb80bf7939228281b647fe093192c399b8a93
+Copying blob sha256:f18f26ca5371cc7d9a70759bf5c5ac7f95537025c155a11de817d96189033c2b
+Copying blob sha256:a580ca72412d770f6b50804e56af3cc2880afc6ed79f7b3b40571b09441ca1f5
+Copying blob sha256:1cc3ca0745b90897373ff08f083334a9bdcd589045a984e8e40225380bc77614
+Copying blob sha256:198a68898b34f8235c48f91772125f629d6d7ee7507d668c17de03427de8a0f3
+Copying blob sha256:e167bf792528e95a5badbb7a4485c78e8079df3192059614388a6934f5f3fe3c
+Copying blob sha256:daadd0211e129556a20130d6c3ee4c7f15905e58090c3a48e31ce6ecbc65a04b
+Copying config sha256:9da8148e56d81375583fafb555e400c0a2b8bb5e6f1b861d9a8102de6bcf46c6
+Writing manifest to image destination
+evaluating flake...
+checking flake output 'packages'...
+copying path '/nix/store/lc5bxq4vsgpjjc7i9phdm8s0bxjz0drm-source' from 'https://cache.nixos.org'...
+checking derivation packages.x86_64-linux.default...
+derivation evaluated to /nix/store/69x2zm748ngcf68bms9s9v874hrq6fdx-forge-ref-1.0.0.drv
+checking flake output 'checks'...
+checking derivation checks.x86_64-linux.package...
+derivation evaluated to /nix/store/69x2zm748ngcf68bms9s9v874hrq6fdx-forge-ref-1.0.0.drv
+checking derivation checks.x86_64-linux.unit...
+derivation evaluated to /nix/store/bd2jyyxg44515dh5nr3rqazqpzmdm3al-forge-ref-unit-1.0.0.drv
+checking flake output 'devShells'...
+checking derivation devShells.x86_64-linux.default...
+derivation evaluated to /nix/store/946q57kfxcb6s8hfs1aaafn06rrwjkqh-nix-shell.drv
+running 2 flake checks...
+copying path '/nix/store/wy0ak10aphfdh13nnm5k7ww6aidsxzi0-die-hook' from 'https://cache.nixos.org'...
+copying path '/nix/store/n4gd4rqkr0p2rkdhklvbx1rnx78m6dkj-mailcap-2.1.54' from 'https://cache.nixos.org'...
+copying path '/nix/store/v87awkhzf3nr7nc5i4gg77xzqv4bqjy3-tzdata-2025b' from 'https://cache.nixos.org'...
+copying path '/nix/store/mkhhjfg2isjbfx87dz191bzpnwx1bbr9-gcc-13.3.0-libgcc' from 'https://cache.nixos.org'...
+copying path '/nix/store/zszv0wwyyb5pqfibp9avrmgs4lfphkmn-gnu-config-2024-01-01' from 'https://cache.nixos.org'...
+copying path '/nix/store/y4d9iir0yqmrcswaqfi368d8m1rkv14s-xgcc-13.3.0-libgcc' from 'https://cache.nixos.org'...
+copying path '/nix/store/2745pvn6cv32yn9gp2rlqiqhqgs01pb5-libunistring-1.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/64683f927q2mhyrwn0z34zysjq0j2gqh-update-autotools-gnu-config-scripts-hook' from 'https://cache.nixos.org'...
+copying path '/nix/store/c47b963idja6h1d8n91pf28v2jcq96kp-libidn2-2.3.7' from 'https://cache.nixos.org'...
+copying path '/nix/store/5m9amsvvh2z8sl7jrnc87hzy21glw6k1-glibc-2.40-66' from 'https://cache.nixos.org'...
+copying path '/nix/store/kg3qpx6z28js0ycsssgnp7awxcjyv1c6-attr-2.5.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/mjhcjikhxps97mq5z54j4gjjfzgmsir5-bash-5.2p37' from 'https://cache.nixos.org'...
+copying path '/nix/store/vrqss3954zk1c52mda3xf1rv7wc5ygba-bzip2-1.0.8' from 'https://cache.nixos.org'...
+copying path '/nix/store/5jg0hm7av93fr9a0z14g49ryhpwbxbr6-ed-1.20.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/h08i7wrlqmd48lnaimaz28pny9i8vmr8-expat-2.7.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/qff8m2rgg6i9m9hqlqszqkx7n2pzfjmc-gawk-5.3.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/hh698a2nnpqr47lh52n26wi8fiah3hid-gcc-13.3.0-lib' from 'https://cache.nixos.org'...
+copying path '/nix/store/jn8gi3mbjm6b2khxcbm3vf2c1h5wpv17-gdbm-1.24-lib' from 'https://cache.nixos.org'...
+copying path '/nix/store/0xx06whymh7q41z839xvign6pblmb1x0-gnumake-4.4.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/nw2lnn0jwp2w5xmwr93h2a99dz4d2n7w-gnused-4.9' from 'https://cache.nixos.org'...
+copying path '/nix/store/fm7yigp87wq0p58x92iynwscdmspzkrb-libffi-3.4.6' from 'https://cache.nixos.org'...
+copying path '/nix/store/c25k325zh2b9g8s68b7ixbjfh3a916cb-mpdecimal-4.0.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/iissy6zslzyb85rzjgq4waag9dixvv6s-libxcrypt-4.4.36' from 'https://cache.nixos.org'...
+copying path '/nix/store/5fyihpawb075p85ya1xb5ss9s2w0jrbk-pcre2-10.44' from 'https://cache.nixos.org'...
+copying path '/nix/store/cn67k729khgnd9i1j7gbyh6lpzz11ci5-ncurses-6.4.20221231' from 'https://cache.nixos.org'...
+copying path '/nix/store/qzn96phpnb6c56mlqa1424hfgf5hp67s-openssl-3.3.3' from 'https://cache.nixos.org'...
+copying path '/nix/store/b6mjyiadysqlh7nps52faznnqmp32604-zlib-1.3.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/izpczxh0wcm3ra6z0073zf9j0mv2wfl4-xz-5.6.3' from 'https://cache.nixos.org'...
+copying path '/nix/store/1nj6700bliaw60cnk6acj91w75k08892-patch-2.7.6' from 'https://cache.nixos.org'...
+copying path '/nix/store/b5m28ldipl5wlhzh92jlcl1r1qph3a7k-acl-2.3.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/zv0zrxfzd1mmm2frnynvqra9aqjnjl33-bzip2-1.0.8-bin' from 'https://cache.nixos.org'...
+copying path '/nix/store/2jamrqz6pl1bsswv4fm3jsr7v1dal64z-gzip-1.13' from 'https://cache.nixos.org'...
+copying path '/nix/store/nmlyrgn3klrc349b24k8yascjy62687p-make-shell-wrapper-hook' from 'https://cache.nixos.org'...
+copying path '/nix/store/nnskpiqakc1kxpbrr9lbdcqj9jflk03m-gnugrep-3.11' from 'https://cache.nixos.org'...
+copying path '/nix/store/plpc13r351l9bn13c03yvzd4q9kr5rcy-file-5.45' from 'https://cache.nixos.org'...
+copying path '/nix/store/v9smapvfv1z340qs3p7xbw6zb6zplfcf-sqlite-3.46.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/gvpbq82xln2cm1wz2gr0isyxvispqmcg-gnutar-1.35' from 'https://cache.nixos.org'...
+copying path '/nix/store/livin0fi0bzqnw9fqyx8acwbd4z4qrp9-xz-5.6.3-bin' from 'https://cache.nixos.org'...
+copying path '/nix/store/6r9c4fhs945br8y1nmcy3xrnnm2dj00n-gmp-with-cxx-6.3.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/4wyd0nnxzknglw4j5pw7xr7giw3fpb0k-patchelf-0.15.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/vb3dx18nky7cq63br7x2mi86isli529w-readline-8.2p13' from 'https://cache.nixos.org'...
+copying path '/nix/store/f8bb29v1w8mhkkxc15xan6mxvbkcbg3s-coreutils-9.5' from 'https://cache.nixos.org'...
+copying path '/nix/store/dksjvr69ckglyw1k2ss1qgshhcix73p8-python3-3.12.8' from 'https://cache.nixos.org'...
+copying path '/nix/store/hzq8xr58wgsdjwk7f1q8dirhzhpxiigp-diffutils-3.10' from 'https://cache.nixos.org'...
+copying path '/nix/store/0lgw02xh80qnvbrhwjjvw0vp6384sgjs-findutils-4.10.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/4mmdi8a6znw6qkf2gayg0iqig708pc3b-stdenv-linux' from 'https://cache.nixos.org'...
+building '/nix/store/69x2zm748ngcf68bms9s9v874hrq6fdx-forge-ref-1.0.0.drv'...
+forge-ref> Running phase: unpackPhase
+forge-ref> unpacking source archive /nix/store/62amaiphnywn5n6p4vvm1mpk56dfkx9s-source
+forge-ref> source root is source
+forge-ref> Running phase: patchPhase
+forge-ref> Running phase: updateAutotoolsGnuConfigScriptsPhase
+forge-ref> Running phase: configurePhase
+forge-ref> no configure script, doing nothing
+forge-ref> Running phase: installPhase
+forge-ref> install -d /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/bin
+forge-ref> install -d /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/forge-ref/lib/forge_ref
+forge-ref> install -d /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/forge-ref
+forge-ref> install -d /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/man/man1
+forge-ref> install -d /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/etc/forge-ref
+forge-ref> install -m 0755 src/bin/forge-ref /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/bin/forge-ref
+forge-ref> install -m 0644 src/forge_ref/__init__.py /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/__init__.py
+forge-ref> install -m 0644 src/forge_ref/cli.py /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/cli.py
+forge-ref> install -m 0644 src/forge_ref/config.py /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/config.py
+forge-ref> install -m 0644 src/forge_ref/health.py /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/health.py
+forge-ref> install -m 0644 src/forge_ref/version.py /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/version.py
+forge-ref> install -m 0644 VERSION /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/forge-ref/VERSION
+forge-ref> install -m 0644 man/forge-ref.1 /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/man/man1/forge-ref.1
+forge-ref> install -m 0644 config/config.ini /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/etc/forge-ref/config.ini
+forge-ref> Running phase: fixupPhase
+forge-ref> shrinking RPATHs of ELF executables and libraries in /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0
+forge-ref> checking for references to /nix/var/nix/builds/nix-2-3250625942/ in /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0...
+forge-ref> gzipping man pages under /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/share/man/
+forge-ref> patching script interpreter paths in /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0
+building '/nix/store/bd2jyyxg44515dh5nr3rqazqpzmdm3al-forge-ref-unit-1.0.0.drv'...
+forge-ref-unit> Running phase: unpackPhase
+forge-ref-unit> unpacking source archive /nix/store/62amaiphnywn5n6p4vvm1mpk56dfkx9s-source
+forge-ref-unit> source root is source
+forge-ref-unit> Running phase: patchPhase
+forge-ref-unit> Running phase: updateAutotoolsGnuConfigScriptsPhase
+forge-ref-unit> Running phase: configurePhase
+forge-ref-unit> no configure script, doing nothing
+forge-ref-unit> Running phase: buildPhase
+forge-ref-unit> PASS test_version_matches_version_file
+forge-ref-unit> 1.0.0
+forge-ref-unit> PASS test_cli_version
+forge-ref-unit> VALID: /nix/var/nix/builds/nix-2-3250625943/source/config/config.ini
+forge-ref-unit> PASS test_validate_ok
+forge-ref-unit> PASS test_health_is_deterministic
+forge-ref-unit> INVALID: missing required keys: health_token, log_level
+forge-ref-unit> PASS test_invalid_config
+forge-ref-unit> usage: forge-ref [-h] [--version] [--config CONFIG]
+forge-ref-unit>                  {version,validate,health,self-test,show-config} ...
+forge-ref-unit> 
+forge-ref-unit> FORGE reference application for Linux packaging qualification.
+forge-ref-unit> 
+forge-ref-unit> positional arguments:
+forge-ref-unit>   {version,validate,health,self-test,show-config}
+forge-ref-unit>     version             print the application version
+forge-ref-unit>     validate            validate configuration
+forge-ref-unit>     health              run deterministic health checks
+forge-ref-unit>     self-test           alias for health
+forge-ref-unit>     show-config         print validated configuration as JSON
+forge-ref-unit> 
+forge-ref-unit> options:
+forge-ref-unit>   -h, --help            show this help message and exit
+forge-ref-unit>   --version             print version and exit
+forge-ref-unit>   --config CONFIG       configuration file path (default: /etc/forge-
+forge-ref-unit>                         ref/config.ini)
+forge-ref-unit> PASS test_missing_command_is_usage_error
+forge-ref-unit> 6 passed, 0 failed, 6 total
+forge-ref-unit> {
+forge-ref-unit>   "application": "forge-ref",
+forge-ref-unit>   "checks": [
+forge-ref-unit>     {
+forge-ref-unit>       "detail": "1.0.0",
+forge-ref-unit>       "name": "version_present",
+forge-ref-unit>       "ok": true
+forge-ref-unit>     },
+forge-ref-unit>     {
+forge-ref-unit>       "detail": "config/config.ini",
+forge-ref-unit>       "name": "config_valid",
+forge-ref-unit>       "ok": true
+forge-ref-unit>     },
+forge-ref-unit>     {
+forge-ref-unit>       "detail": "/nix/var/nix/builds/nix-2-3250625943/source/src/bin/forge-ref",
+forge-ref-unit>       "name": "cli_present",
+forge-ref-unit>       "ok": true
+forge-ref-unit>     }
+forge-ref-unit>   ],
+forge-ref-unit>   "config_sha256": "463e135a7cfd56d82b4661caaaf6adc4015df3244948a00c200370f122da99f2",
+forge-ref-unit>   "environment": "qualification",
+forge-ref-unit>   "schema": 1,
+forge-ref-unit>   "status": "healthy",
+forge-ref-unit>   "version": "1.0.0"
+forge-ref-unit> }
+forge-ref-unit> Running phase: installPhase
+forge-ref-unit> Running phase: fixupPhase
+forge-ref-unit> shrinking RPATHs of ELF executables and libraries in /nix/store/pdwbqi22j32rvnvlvh4zsdxhdkpjyhac-forge-ref-unit-1.0.0
+forge-ref-unit> checking for references to /nix/var/nix/builds/nix-2-3250625943/ in /nix/store/pdwbqi22j32rvnvlvh4zsdxhdkpjyhac-forge-ref-unit-1.0.0...
+forge-ref-unit> patching script interpreter paths in /nix/store/pdwbqi22j32rvnvlvh4zsdxhdkpjyhac-forge-ref-unit-1.0.0
+all checks passed!
+warning: The check omitted these incompatible systems: aarch64-linux
+Use '--all-systems' to check all.
+1.0.0
+VALID: /nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/etc/forge-ref/config.ini
+{
+  "application": "forge-ref",
+  "checks": [
+    {
+      "detail": "1.0.0",
+      "name": "version_present",
+      "ok": true
+    },
+    {
+      "detail": "/nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/etc/forge-ref/config.ini",
+      "name": "config_valid",
+      "ok": true
+    },
+    {
+      "detail": "/nix/store/nd651m9sb0kczx4rbwwir4rnskifaq0m-forge-ref-1.0.0/bin/.forge-ref-wrapped",
+      "name": "cli_present",
+      "ok": true
+    }
+  ],
+  "config_sha256": "463e135a7cfd56d82b4661caaaf6adc4015df3244948a00c200370f122da99f2",
+  "environment": "qualification",
+  "schema": 1,
+  "status": "healthy",
+  "version": "1.0.0"
+}

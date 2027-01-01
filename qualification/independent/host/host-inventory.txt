@@ -1,0 +1,8 @@
+hostname=qualification-host
+os=Rocky Linux 9.9
+arch=x86_64
+kvm=present
+qemu_kvm=present
+podman=present
+rpmbuild=present
+note=Public representation of the original independent-host inventory. Capacity, usernames, and private paths are omitted.

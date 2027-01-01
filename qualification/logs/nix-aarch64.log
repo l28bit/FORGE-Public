@@ -1,0 +1,204 @@
+---
+pid: 42948
+cwd: "<local-qualification-workspace>"
+command: "podman run --rm --arch arm64 -v <local-qualification-workspace>:/work -w /work docker.io/nixos/nix:latest bash /work/qualification/work/nix-aarch64.sh"
+title: "Retry aarch64 Nix build with sandbox disabled"
+status: succeeded
+started_at: 2026-12-30T23:10:17.954Z
+running_for_ms: 119983   
+---
+uname=aarch64
+nix=nix (Nix) 2.36.1
+evaluating flake...
+checking flake output 'packages'...
+copying path '/nix/store/lc5bxq4vsgpjjc7i9phdm8s0bxjz0drm-source' from 'https://cache.nixos.org'...
+checking derivation packages.aarch64-linux.default...
+derivation evaluated to /nix/store/hnrrq223xz5ls0zrnryvjkc5hjm58w9g-forge-ref-1.0.0.drv
+checking flake output 'checks'...
+checking derivation checks.aarch64-linux.package...
+derivation evaluated to /nix/store/hnrrq223xz5ls0zrnryvjkc5hjm58w9g-forge-ref-1.0.0.drv
+checking derivation checks.aarch64-linux.unit...
+derivation evaluated to /nix/store/8x6rq3qmxagcgxmcgfayn7yp06b7qzh9-forge-ref-unit-1.0.0.drv
+checking flake output 'devShells'...
+checking derivation devShells.aarch64-linux.default...
+derivation evaluated to /nix/store/xp7ab3mrzfgla1qnyhs4pcx632bh48gl-nix-shell.drv
+running 2 flake checks...
+copying path '/nix/store/amshi12njyf3cd1jvb7nbybv9k8has3f-die-hook' from 'https://cache.nixos.org'...
+copying path '/nix/store/nd3rs4v8y9q9l7mw2ywbnrqmr27ivxzk-mailcap-2.1.54' from 'https://cache.nixos.org'...
+copying path '/nix/store/c2snrq8dy8iawvg9pvfc8dxvfjnyqf4i-tzdata-2025b' from 'https://cache.nixos.org'...
+copying path '/nix/store/50j7i5dsy9ykyz9xx91j8rcywlsjcm3x-gcc-13.3.0-libgcc' from 'https://cache.nixos.org'...
+copying path '/nix/store/vbnqb5pkivpma4hhwndvlbkbigls8z7b-gnu-config-2024-01-01' from 'https://cache.nixos.org'...
+copying path '/nix/store/pkn8yc868lnbh1lg2ysyi5gsqmasf59l-xgcc-13.3.0-libgcc' from 'https://cache.nixos.org'...
+copying path '/nix/store/5app4bdyi6k0n38cq5g1yl09vbdlj407-libunistring-1.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/ahcwvixh0bfgmhi3lazyc682gip22k4g-update-autotools-gnu-config-scripts-hook' from 'https://cache.nixos.org'...
+copying path '/nix/store/lsw6r8l77a6n1spz7zxf3cnchkv1qj26-libidn2-2.3.7' from 'https://cache.nixos.org'...
+copying path '/nix/store/1i8majcp529x3c54gindgs92aqi4d59y-glibc-2.40-66' from 'https://cache.nixos.org'...
+copying path '/nix/store/9fz3d8hj5rjx2sgl4hnv4c3miimz7l78-attr-2.5.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/5mggl63y9gccnmhxhsdfdd9j4j4dgcsz-bash-5.2p37' from 'https://cache.nixos.org'...
+copying path '/nix/store/88d37j1v3jb7w9w52dvc2khlq4y2gk6c-bzip2-1.0.8' from 'https://cache.nixos.org'...
+copying path '/nix/store/89449knsj62c8r7fc6amknfvids9jmda-ed-1.20.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/1xllgqwamc1habjgcq68w9f77ip8fdpl-expat-2.7.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/dwzj1axj7zig9r6chca3cpdjnq269lf2-gawk-5.3.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/ii8nf18c1d5mp7n01ffzizyjldf9ins3-gcc-13.3.0-lib' from 'https://cache.nixos.org'...
+copying path '/nix/store/a6hhh2pg6mvn08a57292p5p5nmndnhlb-gdbm-1.24-lib' from 'https://cache.nixos.org'...
+copying path '/nix/store/1blr2ags8r45ga1340xr8sl30biqznv1-gnumake-4.4.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/d87c9vszz4sm9wxsawqvbbdj94g2pviq-gnused-4.9' from 'https://cache.nixos.org'...
+copying path '/nix/store/grm41dn5gg0l3ibvwz8a33ax1ajjq1yc-libffi-3.4.6' from 'https://cache.nixos.org'...
+copying path '/nix/store/d7srswkg0r6487vbznrpw3382n0rhf0f-libxcrypt-4.4.36' from 'https://cache.nixos.org'...
+copying path '/nix/store/r625vghynlgpni3sir5av4ssmbicckkr-mpdecimal-4.0.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/a41b9pbck07lql17b55mn6vg48pq8lkm-ncurses-6.4.20221231' from 'https://cache.nixos.org'...
+copying path '/nix/store/p3sqfmfpnfbd85igcs4n0czznllmdr05-openssl-3.3.3' from 'https://cache.nixos.org'...
+copying path '/nix/store/05zwpx2rnb9n44chh3dz9r6bap5csdnr-pcre2-10.44' from 'https://cache.nixos.org'...
+copying path '/nix/store/lnj7j7jvx31hy0jfnzrbgg2lhzimwfk4-xz-5.6.3' from 'https://cache.nixos.org'...
+copying path '/nix/store/xwjm6q2cygjimcsp6c4rafnkqrx31ly5-zlib-1.3.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/z3cibx0pyfs7a1p64i1b0if83g13vmcf-bzip2-1.0.8-bin' from 'https://cache.nixos.org'...
+copying path '/nix/store/h65na00pdrr6q0j2qgaczjrgr1a9sc6q-patch-2.7.6' from 'https://cache.nixos.org'...
+copying path '/nix/store/cncsr2xcga8c7yyk55rbknxxcznjkzhk-acl-2.3.2' from 'https://cache.nixos.org'...
+copying path '/nix/store/rv3bccs0ffxafjsryja14883797da6f7-file-5.45' from 'https://cache.nixos.org'...
+copying path '/nix/store/wln34aiyg4g2pv2949p4pcybpx7ay0ha-sqlite-3.46.1' from 'https://cache.nixos.org'...
+copying path '/nix/store/bhlnc0v7lzaaj4k399w8hzx4rbs49swa-gnutar-1.35' from 'https://cache.nixos.org'...
+copying path '/nix/store/5np6zdqikaj6chcxjm8bwsgwwb7jwiai-gzip-1.13' from 'https://cache.nixos.org'...
+copying path '/nix/store/frbcy23fn82d5j94nif9h6jjw6qw5q7g-make-shell-wrapper-hook' from 'https://cache.nixos.org'...
+copying path '/nix/store/8g81x3sxfy8wpr81y2c7ygksdbw527yi-xz-5.6.3-bin' from 'https://cache.nixos.org'...
+copying path '/nix/store/5zq9hbnpn1mql1z9n4r1qlvchkn2kr13-gnugrep-3.11' from 'https://cache.nixos.org'...
+copying path '/nix/store/zs40l5ayff6rxqh48pxzshmgqvcdks1s-readline-8.2p13' from 'https://cache.nixos.org'...
+copying path '/nix/store/l9yr62xd5lxfl5mkc7j2kg3f6gfsxh4s-gmp-with-cxx-6.3.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/4sr81y94fp7501qn6pg4jaw84kaim350-patchelf-0.15.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/rakmmnpmqbwyydlla9j3shk48m1l45vy-coreutils-9.5' from 'https://cache.nixos.org'...
+copying path '/nix/store/8k0kbbh3inva9fwhjmkrb7ci78a8gy2z-python3-3.12.8' from 'https://cache.nixos.org'...
+copying path '/nix/store/nyylzr7czxns38y0i0wjhz6bd19y0spv-diffutils-3.10' from 'https://cache.nixos.org'...
+copying path '/nix/store/56s1zap5a1y56q8bjjrcr235hanhzbhv-findutils-4.10.0' from 'https://cache.nixos.org'...
+copying path '/nix/store/rx19klriy1cmqc0p6vcsylf72w602imq-stdenv-linux' from 'https://cache.nixos.org'...
+building '/nix/store/hnrrq223xz5ls0zrnryvjkc5hjm58w9g-forge-ref-1.0.0.drv'...
+forge-ref> Running phase: unpackPhase
+forge-ref> unpacking source archive /nix/store/k0nyj2ik3r2bcvmjdg61766dqkvbkskd-source
+forge-ref> source root is source
+forge-ref> Running phase: patchPhase
+forge-ref> Running phase: updateAutotoolsGnuConfigScriptsPhase
+forge-ref> Running phase: configurePhase
+forge-ref> no configure script, doing nothing
+forge-ref> Running phase: installPhase
+forge-ref> install -d /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/bin
+forge-ref> install -d /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/forge-ref/lib/forge_ref
+forge-ref> install -d /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/forge-ref
+forge-ref> install -d /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/man/man1
+forge-ref> install -d /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/etc/forge-ref
+forge-ref> install -m 0755 src/bin/forge-ref /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/bin/forge-ref
+forge-ref> install -m 0644 src/forge_ref/__init__.py /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/__init__.py
+forge-ref> install -m 0644 src/forge_ref/cli.py /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/cli.py
+forge-ref> install -m 0644 src/forge_ref/config.py /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/config.py
+forge-ref> install -m 0644 src/forge_ref/health.py /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/health.py
+forge-ref> install -m 0644 src/forge_ref/version.py /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/forge-ref/lib/forge_ref/version.py
+forge-ref> install -m 0644 VERSION /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/forge-ref/VERSION
+forge-ref> install -m 0644 man/forge-ref.1 /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/man/man1/forge-ref.1
+forge-ref> install -m 0644 config/config.ini /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/etc/forge-ref/config.ini
+forge-ref> Running phase: fixupPhase
+forge-ref> shrinking RPATHs of ELF executables and libraries in /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0
+forge-ref> checking for references to /nix/var/nix/builds/nix-41-2765098323/ in /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0...
+forge-ref> gzipping man pages under /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/share/man/
+forge-ref> patching script interpreter paths in /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0
+building '/nix/store/8x6rq3qmxagcgxmcgfayn7yp06b7qzh9-forge-ref-unit-1.0.0.drv'...
+forge-ref-unit> Running phase: unpackPhase
+forge-ref-unit> unpacking source archive /nix/store/k0nyj2ik3r2bcvmjdg61766dqkvbkskd-source
+forge-ref-unit> source root is source
+forge-ref-unit> Running phase: patchPhase
+forge-ref-unit> Running phase: updateAutotoolsGnuConfigScriptsPhase
+forge-ref-unit> Running phase: configurePhase
+forge-ref-unit> no configure script, doing nothing
+forge-ref-unit> Running phase: buildPhase
+forge-ref-unit> PASS test_version_matches_version_file
+forge-ref-unit> 1.0.0
+forge-ref-unit> PASS test_cli_version
+forge-ref-unit> VALID: /nix/var/nix/builds/nix-41-2765098324/source/config/config.ini
+forge-ref-unit> PASS test_validate_ok
+forge-ref-unit> PASS test_health_is_deterministic
+forge-ref-unit> INVALID: missing required keys: health_token, log_level
+forge-ref-unit> PASS test_invalid_config
+forge-ref-unit> usage: forge-ref [-h] [--version] [--config CONFIG]
+forge-ref-unit>                  {version,validate,health,self-test,show-config} ...
+forge-ref-unit> 
+forge-ref-unit> FORGE reference application for Linux packaging qualification.
+forge-ref-unit> 
+forge-ref-unit> positional arguments:
+forge-ref-unit>   {version,validate,health,self-test,show-config}
+forge-ref-unit>     version             print the application version
+forge-ref-unit>     validate            validate configuration
+forge-ref-unit>     health              run deterministic health checks
+forge-ref-unit>     self-test           alias for health
+forge-ref-unit>     show-config         print validated configuration as JSON
+forge-ref-unit> 
+forge-ref-unit> options:
+forge-ref-unit>   -h, --help            show this help message and exit
+forge-ref-unit>   --version             print version and exit
+forge-ref-unit>   --config CONFIG       configuration file path (default: /etc/forge-
+forge-ref-unit>                         ref/config.ini)
+forge-ref-unit> PASS test_missing_command_is_usage_error
+forge-ref-unit> 6 passed, 0 failed, 6 total
+forge-ref-unit> {
+forge-ref-unit>   "application": "forge-ref",
+forge-ref-unit>   "checks": [
+forge-ref-unit>     {
+forge-ref-unit>       "detail": "1.0.0",
+forge-ref-unit>       "name": "version_present",
+forge-ref-unit>       "ok": true
+forge-ref-unit>     },
+forge-ref-unit>     {
+forge-ref-unit>       "detail": "config/config.ini",
+forge-ref-unit>       "name": "config_valid",
+forge-ref-unit>       "ok": true
+forge-ref-unit>     },
+forge-ref-unit>     {
+forge-ref-unit>       "detail": "/nix/var/nix/builds/nix-41-2765098324/source/src/bin/forge-ref",
+forge-ref-unit>       "name": "cli_present",
+forge-ref-unit>       "ok": true
+forge-ref-unit>     }
+forge-ref-unit>   ],
+forge-ref-unit>   "config_sha256": "7192e6f40b1dcd7cec48054799600c2a02768d10527102edb111f9ac5053452c",
+forge-ref-unit>   "environment": "qualification",
+forge-ref-unit>   "schema": 1,
+forge-ref-unit>   "status": "healthy",
+forge-ref-unit>   "version": "1.0.0"
+forge-ref-unit> }
+forge-ref-unit> Running phase: installPhase
+forge-ref-unit> Running phase: fixupPhase
+forge-ref-unit> shrinking RPATHs of ELF executables and libraries in /nix/store/f33x3absqnq93i2a7z604pmhx4qfbfmk-forge-ref-unit-1.0.0
+forge-ref-unit> checking for references to /nix/var/nix/builds/nix-41-2765098324/ in /nix/store/f33x3absqnq93i2a7z604pmhx4qfbfmk-forge-ref-unit-1.0.0...
+forge-ref-unit> patching script interpreter paths in /nix/store/f33x3absqnq93i2a7z604pmhx4qfbfmk-forge-ref-unit-1.0.0
+all checks passed!
+warning: The check omitted these incompatible systems: x86_64-linux
+Use '--all-systems' to check all.
+built-system=aarch64-linux
+1.0.0
+VALID: /nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/etc/forge-ref/config.ini
+{
+  "application": "forge-ref",
+  "checks": [
+    {
+      "detail": "1.0.0",
+      "name": "version_present",
+      "ok": true
+    },
+    {
+      "detail": "/nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/etc/forge-ref/config.ini",
+      "name": "config_valid",
+      "ok": true
+    },
+    {
+      "detail": "/nix/store/g6dsvb315azw5lbq05bxdzb3zk04s84z-forge-ref-1.0.0/bin/.forge-ref-wrapped",
+      "name": "cli_present",
+      "ok": true
+    }
+  ],
+  "config_sha256": "7192e6f40b1dcd7cec48054799600c2a02768d10527102edb111f9ac5053452c",
+  "environment": "qualification",
+  "schema": 1,
+  "status": "healthy",
+  "version": "1.0.0"
+}
+NIX_AARCH64_OK
+
+---
+exit_code: 0
+elapsed_ms: 119983
+ended_at: 2026-12-30T23:12:17.937Z
+---

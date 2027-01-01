@@ -1,0 +1,161 @@
+{
+  "recorded_at": "2026-12-31T21:40:00Z",
+  "runs": [
+    {
+      "id": 52845754297,
+      "head_sha": "da63462aba4faf96bb48b2cf20205f05a64a254f",
+      "event": "push",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/52845754297",
+      "jobs": {
+        "static-analysis": "success",
+        "rpm-build": "success",
+        "deb-build": "success",
+        "nix": "success",
+        "release-assembly": "success"
+      },
+      "annotation": "Node.js 20 deprecation warning for actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683"
+    },
+    {
+      "id": 52845779810,
+      "head_sha": "da63462aba4faf96bb48b2cf20205f05a64a254f",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/52845779810",
+      "jobs": {
+        "static-analysis": "success",
+        "rpm-build": "success",
+        "deb-build": "success",
+        "nix": "success",
+        "release-assembly": "skipped"
+      },
+      "annotation": "Node.js 20 deprecation warning for actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683"
+    },
+    {
+      "id": 53015657673,
+      "head_sha": "e2ac02217a8246315a0afaf3b0b048ae6da95424",
+      "event": "push",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53015657673",
+      "jobs": {
+        "static-analysis": "success",
+        "rpm-build": "success",
+        "deb-build": "success",
+        "nix": "success",
+        "release-assembly": "success"
+      },
+      "checkout_pin": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "node20_warning": false
+    },
+    {
+      "id": 53015664464,
+      "head_sha": "e2ac02217a8246315a0afaf3b0b048ae6da95424",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53015664464",
+      "jobs": {
+        "static-analysis": "success",
+        "rpm-build": "success",
+        "deb-build": "success",
+        "nix": "success",
+        "release-assembly": "skipped"
+      },
+      "checkout_pin": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "node20_warning": false
+    },
+    {
+      "id": 53016037402,
+      "head_sha": "0432c52ffadf8ca54da96992d7db7fc9b6e6daa0",
+      "event": "push",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53016037402"
+    },
+    {
+      "id": 53016043761,
+      "head_sha": "0432c52ffadf8ca54da96992d7db7fc9b6e6daa0",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53016043761"
+    },
+    {
+      "id": 53040756349,
+      "head_sha": "066c58dd12bc77e66115d8895b3e5fe3b35aa945",
+      "event": "push",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53040756349"
+    },
+    {
+      "id": 53040764045,
+      "head_sha": "066c58dd12bc77e66115d8895b3e5fe3b35aa945",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53040764045"
+    },
+    {
+      "id": 53041535427,
+      "head_sha": "eab5a7152924caee7960b2a9faed37e7d28725a9",
+      "event": "push",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53041535427"
+    },
+    {
+      "id": 53041542962,
+      "head_sha": "eab5a7152924caee7960b2a9faed37e7d28725a9",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53041542962"
+    },
+    {
+      "id": 53042041052,
+      "head_sha": "32f35823d6fdf0e2189f63443dba7f73c76e2d16",
+      "event": "push",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53042041052"
+    },
+    {
+      "id": 53042047297,
+      "head_sha": "32f35823d6fdf0e2189f63443dba7f73c76e2d16",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53042047297"
+    },
+    {
+      "id": 53042908878,
+      "head_sha": "a205cdd1bcac3c29c1e105c265e20cec5856e5a9",
+      "event": "push",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53042908878"
+    },
+    {
+      "id": 53042913612,
+      "head_sha": "a205cdd1bcac3c29c1e105c265e20cec5856e5a9",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53042913612"
+    },
+    {
+      "id": 53048035851,
+      "head_sha": "7152618eccaaa643919e41b59f5180c46f782731",
+      "event": "push",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53048035851"
+    },
+    {
+      "id": 53048042112,
+      "head_sha": "7152618eccaaa643919e41b59f5180c46f782731",
+      "event": "pull_request",
+      "conclusion": "success",
+      "url": "https://github.com/l28bit/FORGE/actions/runs/53048042112"
+    }
+  ],
+  "checkout_pin_update": {
+    "from": "actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+    "from_runtime": "node20",
+    "to": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
+    "to_version": "v7.0.1",
+    "to_runtime": "node24",
+    "pinning": "full commit SHA retained",
+    "warning_cleared_in_actions": true,
+    "verified_on_sha": "e2ac02217a8246315a0afaf3b0b048ae6da95424"
+  }
+}

@@ -1,0 +1,62 @@
+#!/usr/bin/make -f
+# Offline/bootstrap rules used when debhelper is unavailable.
+# Produces a Policy-compliant binary package via debian/forge-ref staging.
+
+export PYTHONDONTWRITEBYTECODE=1
+export FORGE_REF_ALLOW_SOURCE=1
+
+PACKAGE=forge-ref
+DEST=debian/$(PACKAGE)
+
+%:
+	@:
+
+build:
+	make build PYTHON=python3
+
+clean:
+	make clean || true
+	rm -rf debian/$(PACKAGE) debian/.debhelper debian/files debian/*.substvars debian/*.debhelper
+
+binary: binary-indep
+
+binary-arch:
+	@:
+
+binary-indep: build
+	rm -rf $(DEST)
+	make install DESTDIR=$(DEST) PREFIX=/usr SYSCONFDIR=/etc/forge-ref
+	install -d -m 0755 $(DEST)/DEBIAN
+	chmod 0755 $(DEST)/DEBIAN
+	find $(DEST) -type d -exec chmod 0755 {} +
+	find $(DEST) -type f -exec chmod 0644 {} +
+	chmod 0755 $(DEST)/usr/bin/forge-ref
+	install -d $(DEST)/usr/share/doc/$(PACKAGE)
+	install -m 0644 README.md $(DEST)/usr/share/doc/$(PACKAGE)/README.md
+	install -m 0644 LICENSE $(DEST)/usr/share/doc/$(PACKAGE)/copyright
+	install -m 0644 debian/changelog $(DEST)/usr/share/doc/$(PACKAGE)/changelog.Debian
+	gzip -9n $(DEST)/usr/share/doc/$(PACKAGE)/changelog.Debian
+	printf '%s\n' '/etc/forge-ref/config.ini' > $(DEST)/DEBIAN/conffiles
+	install -m 0755 debian/postrm $(DEST)/DEBIAN/postrm
+	VERSION=$$(tr -d '[:space:]' < VERSION); \
+	INSTALLED_SIZE=$$(du -sk $(DEST) | cut -f1); \
+	printf '%s\n' \
+		"Package: $(PACKAGE)" \
+		"Version: $${VERSION}-1" \
+		"Architecture: all" \
+		"Maintainer: Christopher Jones <124682923+l28bit@users.noreply.github.com>" \
+		"Installed-Size: $${INSTALLED_SIZE}" \
+		"Depends: python3 (>= 3.9)" \
+		"Conflicts: forge-ref-legacy" \
+		"Provides: forge-ref-cli" \
+		"Section: utils" \
+		"Priority: optional" \
+		"Homepage: https://github.com/l28bit/FORGE" \
+		"Description: FORGE reference application for Linux packaging qualification" \
+		" forge-ref is a self-contained command-line reference application used to" \
+		" qualify DEB packaging, APT repository publication, upgrade, rollback, and" \
+		" signature verification workflows." \
+		> $(DEST)/DEBIAN/control
+	cd $(DEST) && find usr etc -type f -print0 | sort -z | xargs -0 md5sum > DEBIAN/md5sums
+	pkgver=$$(tr -d '[:space:]' < VERSION); \
+	dpkg-deb --root-owner-group --build $(DEST) ../$(PACKAGE)_$${pkgver}-1_all.deb

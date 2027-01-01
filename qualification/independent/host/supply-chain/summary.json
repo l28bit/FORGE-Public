@@ -1,0 +1,1902 @@
+{
+  "scanner_versions": "timestamp=2026-12-31T21:05:08Z\nsyft=Application:   syft Version:       1.58.0 BuildDate:     2026-12-16T19:32:41Z GitCommit:     0849d9ac0695f61ecbfa508ae7371db90d35ddea GitDescription: v1.58.0 Platform:      linux/amd64 GoVersion:     go1.27.5 Compiler:      gc SchemaVersion: 16.1.13 \ngrype=Application:         grype Version:             0.124.0 BuildDate:           2026-12-17T13:49:00Z GitCommit:           f28c64817b91de352e6ecc6e90303b644c627b70 GitDescription:      v0.124.0 Platform:            linux/amd64 GoVersion:           go1.27.5 Compiler:            gc Syft Version:        v1.58.0 Supported DB Schema: 6 \nosv=osv-scanner version: 2.8.1 osv-scalibr version: 0.5.4 commit: 1ee9155198d8701459969e99cf07c9520a7f2111 built at: 2026-12-22T04:23:26Z \n",
+  "runtime_inventory": {
+    "ubuntu": "dpkg-query: no packages found matching python3\nbash: line 1: python3: command not found\n",
+    "debian": "dpkg-query: no packages found matching python3\nbash: line 1: python3: command not found\n",
+    "fedora": "package python3 is not installed\nbash: line 1: python3: command not found\n",
+    "rocky": "python3-3.9.25-16.el9_9.x86_64\nPython 3.9.25\n"
+  },
+  "osv_source": {
+    "results": [],
+    "experimental_config": {
+      "licenses": {
+        "summary": false,
+        "allowlist": null
+      }
+    }
+  },
+  "osv_log": "Warning: --output has been deprecated in favor of --output-file\nScanning dir <independent-qualification-workspace>/src\nStarting filesystem walk for root: /\nScanned <independent-qualification-workspace>/src/qualification/results/osv-scanner-custom.json file and found 7 packages\nEnd status: 41 dirs visited, 159 inodes visited, 1 Extract calls, 4.010548ms elapsed, 4.010713ms wall time\n",
+  "grype": [
+    {
+      "file": "grype-deb.json",
+      "match_count": 0,
+      "severity": {},
+      "db_status": {
+        "schemaVersion": "v6.1.11",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-31T00:19:33Z_1798698045.tar.zst?checksum=sha256%3Ab41ba1ef1e14840b9effe6b19a09830d36cfec71e705c6604732294134f3f4c8",
+        "built": "2026-12-31T06:20:45Z",
+        "path": "<qualification-cache>/grype/db/6/vulnerability.db",
+        "valid": true
+      },
+      "findings_preview": [],
+      "finding_ids": []
+    },
+    {
+      "file": "grype-docker.io_library_debian_12.json",
+      "match_count": 199,
+      "severity": {
+        "Negligible": 68,
+        "High": 28,
+        "Critical": 4,
+        "Medium": 77,
+        "Low": 20,
+        "Unknown": 2
+      },
+      "db_status": {
+        "schemaVersion": "v6.1.11",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-31T00:19:33Z_1798698045.tar.zst?checksum=sha256%3Ab41ba1ef1e14840b9effe6b19a09830d36cfec71e705c6604732294134f3f4c8",
+        "built": "2026-12-31T06:20:45Z",
+        "path": "<qualification-cache>/grype/db/6/vulnerability.db",
+        "valid": true
+      },
+      "findings_preview": [
+        {
+          "id": "CVE-2011-3389",
+          "severity": "Negligible",
+          "package": "libgnutls30",
+          "version": "3.7.9-2+deb12u7",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2025-13151",
+          "severity": "High",
+          "package": "libtasn1-6",
+          "version": "4.19.0-2+deb12u1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-148636",
+          "severity": "High",
+          "package": "perl-base",
+          "version": "5.36.0-7+deb12u4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-151129",
+          "severity": "Critical",
+          "package": "perl-base",
+          "version": "5.36.0-7+deb12u4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-151128",
+          "severity": "Critical",
+          "package": "perl-base",
+          "version": "5.36.0-7+deb12u4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2023-50495",
+          "severity": "Medium",
+          "package": "libtinfo6",
+          "version": "6.4-4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2023-50495",
+          "severity": "Medium",
+          "package": "ncurses-base",
+          "version": "6.4-4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2023-50495",
+          "severity": "Medium",
+          "package": "ncurses-bin",
+          "version": "6.4-4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-5450",
+          "severity": "Critical",
+          "package": "libc-bin",
+          "version": "2.36-9+deb12u15",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-5450",
+          "severity": "Critical",
+          "package": "libc6",
+          "version": "2.36-9+deb12u15",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-41992",
+          "severity": "High",
+          "package": "gzip",
+          "version": "1.12-1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-95619",
+          "severity": "High",
+          "package": "gcc-12-base",
+          "version": "12.2.0-14+deb12u1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-95619",
+          "severity": "High",
+          "package": "libgcc-s1",
+          "version": "12.2.0-14+deb12u1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-95619",
+          "severity": "High",
+          "package": "libstdc++6",
+          "version": "12.2.0-14+deb12u1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-82560",
+          "severity": "High",
+          "package": "perl-base",
+          "version": "5.36.0-7+deb12u4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-9538",
+          "severity": "High",
+          "package": "perl-base",
+          "version": "5.36.0-7+deb12u4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2025-69720",
+          "severity": "High",
+          "package": "libtinfo6",
+          "version": "6.4-4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2025-69720",
+          "severity": "High",
+          "package": "ncurses-base",
+          "version": "6.4-4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2025-69720",
+          "severity": "High",
+          "package": "ncurses-bin",
+          "version": "6.4-4",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-114691",
+          "severity": "Medium",
+          "package": "gcc-12-base",
+          "version": "12.2.0-14+deb12u1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-114691",
+          "severity": "Medium",
+          "package": "libgcc-s1",
+          "version": "12.2.0-14+deb12u1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-114691",
+          "severity": "Medium",
+          "package": "libstdc++6",
+          "version": "12.2.0-14+deb12u1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-102010",
+          "severity": "High",
+          "package": "gcc-12-base",
+          "version": "12.2.0-14+deb12u1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-102010",
+          "severity": "High",
+          "package": "libgcc-s1",
+          "version": "12.2.0-14+deb12u1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-102010",
+          "severity": "High",
+          "package": "libstdc++6",
+          "version": "12.2.0-14+deb12u1",
+          "fix_versions": []
+        }
+      ],
+      "finding_ids": [
+        "CVE-2005-2541",
+        "CVE-2007-5686",
+        "CVE-2010-4756",
+        "CVE-2011-3374",
+        "CVE-2011-3389",
+        "CVE-2011-4116",
+        "CVE-2013-4392",
+        "CVE-2016-2781",
+        "CVE-2017-18018",
+        "CVE-2018-20796",
+        "CVE-2018-6829",
+        "CVE-2019-1010022",
+        "CVE-2019-1010023",
+        "CVE-2019-1010024",
+        "CVE-2019-1010025",
+        "CVE-2019-9192",
+        "CVE-2022-0563",
+        "CVE-2022-27943",
+        "CVE-2022-3219",
+        "CVE-2023-31437",
+        "CVE-2023-31438",
+        "CVE-2023-31439",
+        "CVE-2023-31486",
+        "CVE-2023-50495",
+        "CVE-2024-10041",
+        "CVE-2024-2236",
+        "CVE-2024-56433",
+        "CVE-2025-13151",
+        "CVE-2025-14104",
+        "CVE-2025-30258",
+        "CVE-2025-5278",
+        "CVE-2025-6141",
+        "CVE-2025-68972",
+        "CVE-2025-69720",
+        "CVE-2026-100290",
+        "CVE-2026-102010",
+        "CVE-2026-102473",
+        "CVE-2026-102474",
+        "CVE-2026-105712",
+        "CVE-2026-114690",
+        "CVE-2026-114691",
+        "CVE-2026-115456",
+        "CVE-2026-121757",
+        "CVE-2026-124024",
+        "CVE-2026-125709",
+        "CVE-2026-127039",
+        "CVE-2026-127040",
+        "CVE-2026-127231",
+        "CVE-2026-13757",
+        "CVE-2026-137898",
+        "CVE-2026-139841",
+        "CVE-2026-139842",
+        "CVE-2026-139843",
+        "CVE-2026-139845",
+        "CVE-2026-145112",
+        "CVE-2026-146837",
+        "CVE-2026-146838",
+        "CVE-2026-147836",
+        "CVE-2026-147837",
+        "CVE-2026-148636",
+        "CVE-2026-148716",
+        "CVE-2026-15059",
+        "CVE-2026-151128",
+        "CVE-2026-151129",
+        "CVE-2026-15534",
+        "CVE-2026-16742",
+        "CVE-2026-18374",
+        "CVE-2026-18477",
+        "CVE-2026-18508",
+        "CVE-2026-18938",
+        "CVE-2026-19499",
+        "CVE-2026-19542",
+        "CVE-2026-3184",
+        "CVE-2026-40558",
+        "CVE-2026-41991",
+        "CVE-2026-41992",
+        "CVE-2026-42250",
+        "CVE-2026-53910",
+        "CVE-2026-5435",
+        "CVE-2026-54369",
+        "CVE-2026-54370",
+        "CVE-2026-54371",
+        "CVE-2026-54411",
+        "CVE-2026-5450",
+        "CVE-2026-56391",
+        "CVE-2026-56392",
+        "CVE-2026-5704",
+        "CVE-2026-57062",
+        "CVE-2026-5928",
+        "CVE-2026-6238",
+        "CVE-2026-6368",
+        "CVE-2026-67693",
+        "CVE-2026-6791",
+        "CVE-2026-77117",
+        "CVE-2026-80489",
+        "CVE-2026-82560",
+        "CVE-2026-84243",
+        "CVE-2026-8674",
+        "CVE-2026-86805",
+        "CVE-2026-88647",
+        "CVE-2026-88648",
+        "CVE-2026-89092",
+        "CVE-2026-91094",
+        "CVE-2026-95184",
+        "CVE-2026-95210",
+        "CVE-2026-9538",
+        "CVE-2026-95619",
+        "CVE-2026-95818",
+        "CVE-2026-97399"
+      ]
+    },
+    {
+      "file": "grype-docker.io_library_fedora_43.json",
+      "match_count": 26,
+      "severity": {
+        "High": 13,
+        "Medium": 13
+      },
+      "db_status": {
+        "schemaVersion": "v6.1.11",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-31T00:19:33Z_1798698045.tar.zst?checksum=sha256%3Ab41ba1ef1e14840b9effe6b19a09830d36cfec71e705c6604732294134f3f4c8",
+        "built": "2026-12-31T06:20:45Z",
+        "path": "<qualification-cache>/grype/db/6/vulnerability.db",
+        "valid": true
+      },
+      "findings_preview": [
+        {
+          "id": "CVE-2026-119586",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.50.2-3.fc43",
+          "fix_versions": [
+            "0:3.50.2-4.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-119375",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.50.2-3.fc43",
+          "fix_versions": [
+            "0:3.50.2-4.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-119376",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.50.2-3.fc43",
+          "fix_versions": [
+            "0:3.50.2-4.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-119374",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.50.2-3.fc43",
+          "fix_versions": [
+            "0:3.50.2-4.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-119371",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.50.2-3.fc43",
+          "fix_versions": [
+            "0:3.50.2-4.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-119379",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.50.2-3.fc43",
+          "fix_versions": [
+            "0:3.50.2-4.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-119372",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.50.2-3.fc43",
+          "fix_versions": [
+            "0:3.50.2-4.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-92822",
+          "severity": "Medium",
+          "package": "libmodulemd",
+          "version": "2.15.3-1.fc43",
+          "fix_versions": [
+            "0:2.15.4-1.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-119377",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.50.2-3.fc43",
+          "fix_versions": [
+            "0:3.50.2-4.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-123177",
+          "severity": "High",
+          "package": "dnf5",
+          "version": "5.2.18.0-5.fc43",
+          "fix_versions": [
+            "0:5.2.18.0-7.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-123177",
+          "severity": "High",
+          "package": "dnf5-plugins",
+          "version": "5.2.18.0-5.fc43",
+          "fix_versions": [
+            "0:5.2.18.0-7.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-123177",
+          "severity": "High",
+          "package": "libdnf5",
+          "version": "5.2.18.0-5.fc43",
+          "fix_versions": [
+            "0:5.2.18.0-7.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-123177",
+          "severity": "High",
+          "package": "libdnf5-cli",
+          "version": "5.2.18.0-5.fc43",
+          "fix_versions": [
+            "0:5.2.18.0-7.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-92824",
+          "severity": "Medium",
+          "package": "libmodulemd",
+          "version": "2.15.3-1.fc43",
+          "fix_versions": [
+            "0:2.15.4-1.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-92823",
+          "severity": "Medium",
+          "package": "libmodulemd",
+          "version": "2.15.3-1.fc43",
+          "fix_versions": [
+            "0:2.15.4-1.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-50812",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.50.2-3.fc43",
+          "fix_versions": [
+            "0:3.50.2-4.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-111253",
+          "severity": "Medium",
+          "package": "dnf5",
+          "version": "5.2.18.0-5.fc43",
+          "fix_versions": [
+            "0:5.2.18.0-6.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-111253",
+          "severity": "Medium",
+          "package": "dnf5-plugins",
+          "version": "5.2.18.0-5.fc43",
+          "fix_versions": [
+            "0:5.2.18.0-6.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-111253",
+          "severity": "Medium",
+          "package": "libdnf5",
+          "version": "5.2.18.0-5.fc43",
+          "fix_versions": [
+            "0:5.2.18.0-6.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-111253",
+          "severity": "Medium",
+          "package": "libdnf5-cli",
+          "version": "5.2.18.0-5.fc43",
+          "fix_versions": [
+            "0:5.2.18.0-6.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-18938",
+          "severity": "Medium",
+          "package": "p11-kit",
+          "version": "0.26.5-1.fc43",
+          "fix_versions": [
+            "0:0.26.6-1.fc43"
+          ]
+        },
+        {
+          "id": "CVE-2026-18938",
+          "severity": "Medium",
+          "package": "p11-kit-trust",
+          "version": "0.26.5-1.fc43",
+          "fix_versions": [
+            "0:0.26.6-1.fc43"
+          ]
+        },
+        {
+          "id": "FEDORA-2026-3941b8db92",
+          "severity": "Medium",
+          "package": "tpm2-tss",
+          "version": "4.1.3-8.fc43",
+          "fix_versions": [
+            "0:4.1.5-1.fc43"
+          ]
+        },
+        {
+          "id": "FEDORA-2026-5d641a851f",
+          "severity": "Medium",
+          "package": "tpm2-tss",
+          "version": "4.1.3-8.fc43",
+          "fix_versions": [
+            "0:4.1.6-1.fc43"
+          ]
+        },
+        {
+          "id": "FEDORA-2026-dd35cb7da1",
+          "severity": "Medium",
+          "package": "tpm2-tss",
+          "version": "4.1.3-8.fc43",
+          "fix_versions": [
+            "0:4.1.7-1.fc43"
+          ]
+        }
+      ],
+      "finding_ids": [
+        "CVE-2026-111253",
+        "CVE-2026-119371",
+        "CVE-2026-119372",
+        "CVE-2026-119374",
+        "CVE-2026-119375",
+        "CVE-2026-119376",
+        "CVE-2026-119377",
+        "CVE-2026-119379",
+        "CVE-2026-119586",
+        "CVE-2026-123177",
+        "CVE-2026-18938",
+        "CVE-2026-50812",
+        "CVE-2026-92822",
+        "CVE-2026-92823",
+        "CVE-2026-92824",
+        "FEDORA-2026-3941b8db92",
+        "FEDORA-2026-5d641a851f",
+        "FEDORA-2026-b630871014",
+        "FEDORA-2026-dd35cb7da1"
+      ]
+    },
+    {
+      "file": "grype-docker.io_library_rockylinux_9.json",
+      "match_count": 729,
+      "severity": {
+        "Medium": 316,
+        "Low": 367,
+        "High": 42,
+        "Negligible": 4
+      },
+      "db_status": {
+        "schemaVersion": "v6.1.11",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-31T00:19:33Z_1798698045.tar.zst?checksum=sha256%3Ab41ba1ef1e14840b9effe6b19a09830d36cfec71e705c6604732294134f3f4c8",
+        "built": "2026-12-31T06:20:45Z",
+        "path": "<qualification-cache>/grype/db/6/vulnerability.db",
+        "valid": true
+      },
+      "findings_preview": [
+        {
+          "id": "CVE-2005-2541",
+          "severity": "Medium",
+          "package": "tar",
+          "version": "2:1.34-13.el9_8",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-1616",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-1619",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-119586",
+          "severity": "High",
+          "package": "sqlite-libs",
+          "version": "3.34.1-11.el9_8",
+          "fix_versions": [
+            "0:3.34.1-12.el9_9"
+          ]
+        },
+        {
+          "id": "CVE-2022-1720",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2021-4136",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2021-3973",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2021-4173",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2021-4187",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2024-11053",
+          "severity": "Low",
+          "package": "curl-minimal",
+          "version": "7.76.1-43.el9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2024-11053",
+          "severity": "Low",
+          "package": "libcurl-minimal",
+          "version": "7.76.1-43.el9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-3705",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-2125",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2021-3927",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-1620",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2021-4166",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-2124",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-2126",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-2182",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-2304",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-2042",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-160591",
+          "severity": "High",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-2284",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-2129",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2022-2285",
+          "severity": "Low",
+          "package": "vim-minimal",
+          "version": "2:8.2.2637-43.el9_9",
+          "fix_versions": []
+        }
+      ],
+      "finding_ids": [
+        "CVE-2005-2541",
+        "CVE-2013-4235",
+        "CVE-2021-20197",
+        "CVE-2021-32256",
+        "CVE-2021-3572",
+        "CVE-2021-3826",
+        "CVE-2021-3927",
+        "CVE-2021-3928",
+        "CVE-2021-3968",
+        "CVE-2021-3973",
+        "CVE-2021-3974",
+        "CVE-2021-4136",
+        "CVE-2021-4166",
+        "CVE-2021-4173",
+        "CVE-2021-4187",
+        "CVE-2021-45078",
+        "CVE-2021-46195",
+        "CVE-2022-0213",
+        "CVE-2022-0351",
+        "CVE-2022-1616",
+        "CVE-2022-1619",
+        "CVE-2022-1620",
+        "CVE-2022-1674",
+        "CVE-2022-1720",
+        "CVE-2022-1725",
+        "CVE-2022-2042",
+        "CVE-2022-2124",
+        "CVE-2022-2125",
+        "CVE-2022-2126",
+        "CVE-2022-2129",
+        "CVE-2022-2175",
+        "CVE-2022-2182",
+        "CVE-2022-2183",
+        "CVE-2022-2206",
+        "CVE-2022-2207",
+        "CVE-2022-2208",
+        "CVE-2022-2210",
+        "CVE-2022-2257",
+        "CVE-2022-2284",
+        "CVE-2022-2285",
+        "CVE-2022-2286",
+        "CVE-2022-2287",
+        "CVE-2022-2304",
+        "CVE-2022-2343",
+        "CVE-2022-2344",
+        "CVE-2022-2345",
+        "CVE-2022-2522",
+        "CVE-2022-27943",
+        "CVE-2022-2817",
+        "CVE-2022-2819",
+        "CVE-2022-2845",
+        "CVE-2022-2849",
+        "CVE-2022-2862",
+        "CVE-2022-2874",
+        "CVE-2022-2889",
+        "CVE-2022-2923",
+        "CVE-2022-2946",
+        "CVE-2022-2980",
+        "CVE-2022-2982",
+        "CVE-2022-3016",
+        "CVE-2022-3037",
+        "CVE-2022-3099",
+        "CVE-2022-3134",
+        "CVE-2022-3153",
+        "CVE-2022-3219",
+        "CVE-2022-3234",
+        "CVE-2022-3235",
+        "CVE-2022-3256",
+        "CVE-2022-3278",
+        "CVE-2022-3296",
+        "CVE-2022-3297",
+        "CVE-2022-3324",
+        "CVE-2022-3352",
+        "CVE-2022-3705",
+        "CVE-2022-38533",
+        "CVE-2022-41409",
+        "CVE-2022-4141",
+        "CVE-2022-4292",
+        "CVE-2022-4293",
+        "CVE-2022-44840",
+        "CVE-2022-47007",
+        "CVE-2022-47008",
+        "CVE-2022-47010",
+        "CVE-2022-47011",
+        "CVE-2023-0049",
+        "CVE-2023-0051",
+        "CVE-2023-0054",
+        "CVE-2023-0288",
+        "CVE-2023-0433",
+        "CVE-2023-0512",
+        "CVE-2023-1127",
+        "CVE-2023-1170",
+        "CVE-2023-1175",
+        "CVE-2023-1264",
+        "CVE-2023-1972",
+        "CVE-2023-2222",
+        "CVE-2023-2609",
+        "CVE-2023-2610",
+        "CVE-2023-30571",
+        "CVE-2023-32636",
+        "CVE-2023-39804",
+        "CVE-2023-4156",
+        "CVE-2023-45322",
+        "CVE-2023-45803",
+        "CVE-2023-46246",
+        "CVE-2023-4734",
+        "CVE-2023-4735",
+        "CVE-2023-4738",
+        "CVE-2023-4751",
+        "CVE-2023-4781",
+        "CVE-2023-48231",
+        "CVE-2023-48232",
+        "CVE-2023-48233",
+        "CVE-2023-48234",
+        "CVE-2023-48235",
+        "CVE-2023-48236",
+        "CVE-2023-48237",
+        "CVE-2023-48706",
+        "CVE-2023-50495",
+        "CVE-2023-5344",
+        "CVE-2023-5441",
+        "CVE-2023-5535",
+        "CVE-2024-0232",
+        "CVE-2024-11053",
+        "CVE-2024-22667",
+        "CVE-2024-25260",
+        "CVE-2024-29040",
+        "CVE-2024-41957",
+        "CVE-2024-41965",
+        "CVE-2024-41996",
+        "CVE-2024-43374",
+        "CVE-2024-43802",
+        "CVE-2024-45306",
+        "CVE-2024-47081",
+        "CVE-2024-47814",
+        "CVE-2024-57360",
+        "CVE-2024-9681",
+        "CVE-2025-11081",
+        "CVE-2025-11082",
+        "CVE-2025-11412",
+        "CVE-2025-11413",
+        "CVE-2025-11414",
+        "CVE-2025-11468",
+        "CVE-2025-11494",
+        "CVE-2025-11495",
+        "CVE-2025-1150",
+        "CVE-2025-1151",
+        "CVE-2025-1152",
+        "CVE-2025-1153",
+        "CVE-2025-11839",
+        "CVE-2025-11840",
+        "CVE-2025-1215",
+        "CVE-2025-12781",
+        "CVE-2025-13034",
+        "CVE-2025-13462",
+        "CVE-2025-1371",
+        "CVE-2025-1376",
+        "CVE-2025-1377",
+        "CVE-2025-13837",
+        "CVE-2025-14017",
+        "CVE-2025-14524",
+        "CVE-2025-15079",
+        "CVE-2025-15224",
+        "CVE-2025-15282",
+        "CVE-2025-1632",
+        "CVE-2025-1795",
+        "CVE-2025-22134",
+        "CVE-2025-24014",
+        "CVE-2025-26603",
+        "CVE-2025-27113",
+        "CVE-2025-29768",
+        "CVE-2025-30258",
+        "CVE-2025-3198",
+        "CVE-2025-3360",
+        "CVE-2025-4516",
+        "CVE-2025-50181",
+        "CVE-2025-50182",
+        "CVE-2025-5245",
+        "CVE-2025-5915",
+        "CVE-2025-5916",
+        "CVE-2025-5917",
+        "CVE-2025-5918",
+        "CVE-2025-60753",
+        "CVE-2025-64118",
+        "CVE-2025-66382",
+        "CVE-2025-66861",
+        "CVE-2025-66862",
+        "CVE-2025-66863",
+        "CVE-2025-66864",
+        "CVE-2025-66865",
+        "CVE-2025-66866",
+        "CVE-2025-68972",
+        "CVE-2025-69644",
+        "CVE-2025-69645",
+        "CVE-2025-69646",
+        "CVE-2025-69647",
+        "CVE-2025-69648",
+        "CVE-2025-69649",
+        "CVE-2025-69650",
+        "CVE-2025-69651",
+        "CVE-2025-69652",
+        "CVE-2025-7039",
+        "CVE-2025-70873",
+        "CVE-2025-7545",
+        "CVE-2025-9232",
+        "CVE-2026-0672",
+        "CVE-2026-0864",
+        "CVE-2026-0988",
+        "CVE-2026-0989",
+        "CVE-2026-0990",
+        "CVE-2026-0992",
+        "CVE-2026-100290",
+        "CVE-2026-103242",
+        "CVE-2026-105712",
+        "CVE-2026-107161",
+        "CVE-2026-107493",
+        "CVE-2026-107494",
+        "CVE-2026-107496",
+        "CVE-2026-111480",
+        "CVE-2026-111481",
+        "CVE-2026-111482",
+        "CVE-2026-111483",
+        "CVE-2026-111484",
+        "CVE-2026-111878",
+        "CVE-2026-111950",
+        "CVE-2026-111951",
+        "CVE-2026-111952",
+        "CVE-2026-111953",
+        "CVE-2026-111954",
+        "CVE-2026-113351",
+        "CVE-2026-113626",
+        "CVE-2026-115506",
+        "CVE-2026-115528",
+        "CVE-2026-115529",
+        "CVE-2026-115559",
+        "CVE-2026-115819",
+        "CVE-2026-116566",
+        "CVE-2026-117610",
+        "CVE-2026-118370",
+        "CVE-2026-11850",
+        "CVE-2026-11856",
+        "CVE-2026-119170",
+        "CVE-2026-119371",
+        "CVE-2026-119372",
+        "CVE-2026-119373",
+        "CVE-2026-119375",
+        "CVE-2026-119376",
+        "CVE-2026-119377",
+        "CVE-2026-119378",
+        "CVE-2026-119379",
+        "CVE-2026-119586",
+        "CVE-2026-119591",
+        "CVE-2026-11972",
+        "CVE-2026-120664",
+        "CVE-2026-120666",
+        "CVE-2026-121482",
+        "CVE-2026-121757",
+        "CVE-2026-121758",
+        "CVE-2026-124024",
+        "CVE-2026-124249",
+        "CVE-2026-124333",
+        "CVE-2026-124334",
+        "CVE-2026-124335",
+        "CVE-2026-124709",
+        "CVE-2026-124851",
+        "CVE-2026-125700",
+        "CVE-2026-125701",
+        "CVE-2026-125709",
+        "CVE-2026-12610",
+        "CVE-2026-126765",
+        "CVE-2026-128241",
+        "CVE-2026-131917",
+        "CVE-2026-131918",
+        "CVE-2026-132138",
+        "CVE-2026-13346",
+        "CVE-2026-134832",
+        "CVE-2026-136270",
+        "CVE-2026-136440",
+        "CVE-2026-137067",
+        "CVE-2026-137068",
+        "CVE-2026-137072",
+        "CVE-2026-137073",
+        "CVE-2026-137075",
+        "CVE-2026-137082",
+        "CVE-2026-137717",
+        "CVE-2026-137992",
+        "CVE-2026-138338",
+        "CVE-2026-139844",
+        "CVE-2026-140038",
+        "CVE-2026-140063",
+        "CVE-2026-140124",
+        "CVE-2026-141180",
+        "CVE-2026-144713",
+        "CVE-2026-144714",
+        "CVE-2026-144715",
+        "CVE-2026-144716",
+        "CVE-2026-146838",
+        "CVE-2026-1484",
+        "CVE-2026-1485",
+        "CVE-2026-148716",
+        "CVE-2026-1489",
+        "CVE-2026-149375",
+        "CVE-2026-15003",
+        "CVE-2026-1502",
+        "CVE-2026-150246",
+        "CVE-2026-15028",
+        "CVE-2026-15059",
+        "CVE-2026-152923",
+        "CVE-2026-15310",
+        "CVE-2026-154031",
+        "CVE-2026-154491",
+        "CVE-2026-154739",
+        "CVE-2026-154740",
+        "CVE-2026-154741",
+        "CVE-2026-154742",
+        "CVE-2026-155333",
+        "CVE-2026-155334",
+        "CVE-2026-155335",
+        "CVE-2026-155336",
+        "CVE-2026-156656",
+        "CVE-2026-15806",
+        "CVE-2026-159445",
+        "CVE-2026-159446",
+        "CVE-2026-159447",
+        "CVE-2026-159448",
+        "CVE-2026-159449",
+        "CVE-2026-159450",
+        "CVE-2026-159451",
+        "CVE-2026-159452",
+        "CVE-2026-159453",
+        "CVE-2026-159454",
+        "CVE-2026-159455",
+        "CVE-2026-159456",
+        "CVE-2026-159457",
+        "CVE-2026-159458",
+        "CVE-2026-159459",
+        "CVE-2026-159460",
+        "CVE-2026-16052",
+        "CVE-2026-160589",
+        "CVE-2026-160590",
+        "CVE-2026-160591",
+        "CVE-2026-160592",
+        "CVE-2026-160593",
+        "CVE-2026-160641",
+        "CVE-2026-17084",
+        "CVE-2026-1757",
+        "CVE-2026-17591",
+        "CVE-2026-18503",
+        "CVE-2026-18739",
+        "CVE-2026-18743",
+        "CVE-2026-18924",
+        "CVE-2026-19548",
+        "CVE-2026-1965",
+        "CVE-2026-19672",
+        "CVE-2026-19931",
+        "CVE-2026-22185",
+        "CVE-2026-2297",
+        "CVE-2026-24515",
+        "CVE-2026-24883",
+        "CVE-2026-25645",
+        "CVE-2026-26269",
+        "CVE-2026-27171",
+        "CVE-2026-27456",
+        "CVE-2026-28387",
+        "CVE-2026-28388",
+        "CVE-2026-28389",
+        "CVE-2026-28418",
+        "CVE-2026-28419",
+        "CVE-2026-28422",
+        "CVE-2026-31789",
+        "CVE-2026-32284",
+        "CVE-2026-3276",
+        "CVE-2026-32776",
+        "CVE-2026-32777",
+        "CVE-2026-32778",
+        "CVE-2026-33056",
+        "CVE-2026-34743",
+        "CVE-2026-3479",
+        "CVE-2026-35190",
+        "CVE-2026-3644",
+        "CVE-2026-3783",
+        "CVE-2026-3784",
+        "CVE-2026-39881",
+        "CVE-2026-4105",
+        "CVE-2026-41080",
+        "CVE-2026-41990",
+        "CVE-2026-4224",
+        "CVE-2026-42250",
+        "CVE-2026-42307",
+        "CVE-2026-42308",
+        "CVE-2026-42765",
+        "CVE-2026-4360",
+        "CVE-2026-43954",
+        "CVE-2026-43961",
+        "CVE-2026-4426",
+        "CVE-2026-44605",
+        "CVE-2026-44656",
+        "CVE-2026-45130",
+        "CVE-2026-45409",
+        "CVE-2026-4873",
+        "CVE-2026-4878",
+        "CVE-2026-50812",
+        "CVE-2026-53655",
+        "CVE-2026-54522",
+        "CVE-2026-5545",
+        "CVE-2026-56131",
+        "CVE-2026-56391",
+        "CVE-2026-56403",
+        "CVE-2026-56404",
+        "CVE-2026-56405",
+        "CVE-2026-56406",
+        "CVE-2026-56407",
+        "CVE-2026-56412",
+        "CVE-2026-57062",
+        "CVE-2026-5713",
+        "CVE-2026-5745",
+        "CVE-2026-57451",
+        "CVE-2026-57452",
+        "CVE-2026-5773",
+        "CVE-2026-5958",
+        "CVE-2026-59871",
+        "CVE-2026-59875",
+        "CVE-2026-6019",
+        "CVE-2026-6253",
+        "CVE-2026-6276",
+        "CVE-2026-6429",
+        "CVE-2026-67693",
+        "CVE-2026-6844",
+        "CVE-2026-6845",
+        "CVE-2026-7168",
+        "CVE-2026-7210",
+        "CVE-2026-73070",
+        "CVE-2026-76641",
+        "CVE-2026-76957",
+        "CVE-2026-7774",
+        "CVE-2026-80230",
+        "CVE-2026-82049",
+        "CVE-2026-82209",
+        "CVE-2026-82327",
+        "CVE-2026-8286",
+        "CVE-2026-84243",
+        "CVE-2026-8458",
+        "CVE-2026-84785",
+        "CVE-2026-84786",
+        "CVE-2026-86409",
+        "CVE-2026-86414",
+        "CVE-2026-86469",
+        "CVE-2026-87864",
+        "CVE-2026-87910",
+        "CVE-2026-88647",
+        "CVE-2026-88648",
+        "CVE-2026-88822",
+        "CVE-2026-88823",
+        "CVE-2026-8924",
+        "CVE-2026-8927",
+        "CVE-2026-8932",
+        "CVE-2026-9149",
+        "CVE-2026-9150",
+        "CVE-2026-91781",
+        "CVE-2026-91782",
+        "CVE-2026-92388",
+        "CVE-2026-92389",
+        "CVE-2026-92390",
+        "CVE-2026-92391",
+        "CVE-2026-92822",
+        "CVE-2026-92823",
+        "CVE-2026-92824",
+        "CVE-2026-94266",
+        "CVE-2026-9547",
+        "CVE-2026-95519",
+        "CVE-2026-95520",
+        "CVE-2026-95521",
+        "CVE-2026-95690",
+        "CVE-2026-95691",
+        "CVE-2026-95692",
+        "CVE-2026-97399"
+      ]
+    },
+    {
+      "file": "grype-docker.io_library_ubuntu_24.04.json",
+      "match_count": 73,
+      "severity": {
+        "Medium": 62,
+        "High": 2,
+        "Low": 7,
+        "Negligible": 2
+      },
+      "db_status": {
+        "schemaVersion": "v6.1.11",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-31T00:19:33Z_1798698045.tar.zst?checksum=sha256%3Ab41ba1ef1e14840b9effe6b19a09830d36cfec71e705c6604732294134f3f4c8",
+        "built": "2026-12-31T06:20:45Z",
+        "path": "<qualification-cache>/grype/db/6/vulnerability.db",
+        "valid": true
+      },
+      "findings_preview": [
+        {
+          "id": "CVE-2026-148636",
+          "severity": "Medium",
+          "package": "perl-base",
+          "version": "5.38.2-3.2ubuntu0.7",
+          "fix_versions": [
+            "5.38.2-3.2ubuntu0.8"
+          ]
+        },
+        {
+          "id": "CVE-2026-151129",
+          "severity": "Medium",
+          "package": "perl-base",
+          "version": "5.38.2-3.2ubuntu0.7",
+          "fix_versions": [
+            "5.38.2-3.2ubuntu0.9"
+          ]
+        },
+        {
+          "id": "CVE-2026-151128",
+          "severity": "Medium",
+          "package": "perl-base",
+          "version": "5.38.2-3.2ubuntu0.7",
+          "fix_versions": [
+            "5.38.2-3.2ubuntu0.9"
+          ]
+        },
+        {
+          "id": "CVE-2026-121481",
+          "severity": "Medium",
+          "package": "libssl3t64",
+          "version": "3.0.13-0ubuntu3.18",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-150246",
+          "severity": "High",
+          "package": "login",
+          "version": "1:4.13+dfsg1-4ubuntu3.2",
+          "fix_versions": [
+            "1:4.13+dfsg1-4ubuntu3.4"
+          ]
+        },
+        {
+          "id": "CVE-2026-150246",
+          "severity": "High",
+          "package": "passwd",
+          "version": "1:4.13+dfsg1-4ubuntu3.2",
+          "fix_versions": [
+            "1:4.13+dfsg1-4ubuntu3.4"
+          ]
+        },
+        {
+          "id": "CVE-2026-120664",
+          "severity": "Medium",
+          "package": "libssl3t64",
+          "version": "3.0.13-0ubuntu3.18",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-114691",
+          "severity": "Medium",
+          "package": "gcc-14-base",
+          "version": "14.2.0-4ubuntu2~24.04.2",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-114691",
+          "severity": "Medium",
+          "package": "libgcc-s1",
+          "version": "14.2.0-4ubuntu2~24.04.2",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-114691",
+          "severity": "Medium",
+          "package": "libstdc++6",
+          "version": "14.2.0-4ubuntu2~24.04.2",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-127040",
+          "severity": "Medium",
+          "package": "libgnutls30t64",
+          "version": "3.8.3-1.1ubuntu3.6",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-115456",
+          "severity": "Medium",
+          "package": "gcc-14-base",
+          "version": "14.2.0-4ubuntu2~24.04.2",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-115456",
+          "severity": "Medium",
+          "package": "libgcc-s1",
+          "version": "14.2.0-4ubuntu2~24.04.2",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-115456",
+          "severity": "Medium",
+          "package": "libstdc++6",
+          "version": "14.2.0-4ubuntu2~24.04.2",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-115455",
+          "severity": "Medium",
+          "package": "gcc-14-base",
+          "version": "14.2.0-4ubuntu2~24.04.2",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-115455",
+          "severity": "Medium",
+          "package": "libgcc-s1",
+          "version": "14.2.0-4ubuntu2~24.04.2",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-115455",
+          "severity": "Medium",
+          "package": "libstdc++6",
+          "version": "14.2.0-4ubuntu2~24.04.2",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-148716",
+          "severity": "Medium",
+          "package": "libc-bin",
+          "version": "2.39-0ubuntu8.13",
+          "fix_versions": [
+            "2.39-0ubuntu8.14"
+          ]
+        },
+        {
+          "id": "CVE-2026-148716",
+          "severity": "Medium",
+          "package": "libc6",
+          "version": "2.39-0ubuntu8.13",
+          "fix_versions": [
+            "2.39-0ubuntu8.14"
+          ]
+        },
+        {
+          "id": "CVE-2026-121757",
+          "severity": "Medium",
+          "package": "libc-bin",
+          "version": "2.39-0ubuntu8.13",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-121757",
+          "severity": "Medium",
+          "package": "libc6",
+          "version": "2.39-0ubuntu8.13",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-145112",
+          "severity": "Medium",
+          "package": "libc-bin",
+          "version": "2.39-0ubuntu8.13",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-145112",
+          "severity": "Medium",
+          "package": "libc6",
+          "version": "2.39-0ubuntu8.13",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-127039",
+          "severity": "Medium",
+          "package": "libgnutls30t64",
+          "version": "3.8.3-1.1ubuntu3.6",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-120666",
+          "severity": "Medium",
+          "package": "libssl3t64",
+          "version": "3.0.13-0ubuntu3.18",
+          "fix_versions": []
+        }
+      ],
+      "finding_ids": [
+        "CVE-2016-20013",
+        "CVE-2016-2781",
+        "CVE-2022-3219",
+        "CVE-2024-10041",
+        "CVE-2024-56433",
+        "CVE-2026-102473",
+        "CVE-2026-102474",
+        "CVE-2026-105712",
+        "CVE-2026-114690",
+        "CVE-2026-114691",
+        "CVE-2026-115455",
+        "CVE-2026-115456",
+        "CVE-2026-120664",
+        "CVE-2026-120666",
+        "CVE-2026-121481",
+        "CVE-2026-121757",
+        "CVE-2026-125709",
+        "CVE-2026-127039",
+        "CVE-2026-127040",
+        "CVE-2026-139841",
+        "CVE-2026-139842",
+        "CVE-2026-139843",
+        "CVE-2026-139845",
+        "CVE-2026-145112",
+        "CVE-2026-146837",
+        "CVE-2026-146838",
+        "CVE-2026-148636",
+        "CVE-2026-148716",
+        "CVE-2026-150246",
+        "CVE-2026-151128",
+        "CVE-2026-151129",
+        "CVE-2026-159686",
+        "CVE-2026-40228",
+        "CVE-2026-54369",
+        "CVE-2026-54370",
+        "CVE-2026-67693",
+        "CVE-2026-78410",
+        "CVE-2026-88647",
+        "CVE-2026-88648",
+        "CVE-2026-91094",
+        "CVE-2026-95184",
+        "CVE-2026-95210",
+        "CVE-2026-95690"
+      ]
+    },
+    {
+      "file": "grype-docker.io_nixos_nix_latest.json",
+      "match_count": 75,
+      "severity": {
+        "High": 42,
+        "Critical": 1,
+        "Medium": 28,
+        "Low": 4
+      },
+      "db_status": {
+        "schemaVersion": "v6.1.11",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-31T00:19:33Z_1798698045.tar.zst?checksum=sha256%3Ab41ba1ef1e14840b9effe6b19a09830d36cfec71e705c6604732294134f3f4c8",
+        "built": "2026-12-31T06:20:45Z",
+        "path": "<qualification-cache>/grype/db/6/vulnerability.db",
+        "valid": true
+      },
+      "findings_preview": [
+        {
+          "id": "CVE-2026-55200",
+          "severity": "High",
+          "package": "libssh2",
+          "version": "1.11.1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-119586",
+          "severity": "High",
+          "package": "sqlite",
+          "version": "3.54.1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-124334",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.14.4",
+            "8.16.3",
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-55199",
+          "severity": "High",
+          "package": "libssh2",
+          "version": "1.11.1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-124332",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.14.4",
+            "8.16.3",
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-124335",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.14.4",
+            "8.16.3",
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-157324",
+          "severity": "High",
+          "package": "busybox",
+          "version": "1.37.0",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-157324",
+          "severity": "High",
+          "package": "busybox",
+          "version": "1.37.0",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-111951",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.14.4",
+            "8.16.3",
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-125700",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.14.4",
+            "8.16.3",
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-111878",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.14.4",
+            "8.16.3",
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-111954",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.14.4",
+            "8.16.3",
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-7598",
+          "severity": "Critical",
+          "package": "libssh2",
+          "version": "1.11.1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-111950",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.14.4",
+            "8.16.3",
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-111953",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2025-15661",
+          "severity": "Medium",
+          "package": "libssh2",
+          "version": "1.11.1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-125701",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-154428",
+          "severity": "High",
+          "package": "libgit2",
+          "version": "1.9.7",
+          "fix_versions": [
+            "1.8.8",
+            "1.9.8"
+          ]
+        },
+        {
+          "id": "CVE-2026-66032",
+          "severity": "High",
+          "package": "libssh2",
+          "version": "1.11.1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-120664",
+          "severity": "High",
+          "package": "openssl",
+          "version": "3.5.9",
+          "fix_versions": [
+            "1.0.2zu",
+            "1.1.1zl",
+            "3.0.25",
+            "3.5.11",
+            "4.0.5",
+            "4.1.2"
+          ]
+        },
+        {
+          "id": "CVE-2026-66033",
+          "severity": "High",
+          "package": "libssh2",
+          "version": "1.11.1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-154740",
+          "severity": "High",
+          "package": "sqlite",
+          "version": "3.54.1",
+          "fix_versions": []
+        },
+        {
+          "id": "CVE-2026-111483",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-111484",
+          "severity": "High",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.20.3",
+            "8.24.0"
+          ]
+        },
+        {
+          "id": "CVE-2026-111481",
+          "severity": "Medium",
+          "package": "curl",
+          "version": "8.23.0",
+          "fix_versions": [
+            "8.14.4",
+            "8.16.3",
+            "8.20.3",
+            "8.24.0"
+          ]
+        }
+      ],
+      "finding_ids": [
+        "CVE-2007-3149",
+        "CVE-2024-58251",
+        "CVE-2025-15661",
+        "CVE-2025-46394",
+        "CVE-2025-60876",
+        "CVE-2026-107493",
+        "CVE-2026-107494",
+        "CVE-2026-107496",
+        "CVE-2026-111480",
+        "CVE-2026-111481",
+        "CVE-2026-111482",
+        "CVE-2026-111483",
+        "CVE-2026-111484",
+        "CVE-2026-111878",
+        "CVE-2026-111950",
+        "CVE-2026-111951",
+        "CVE-2026-111952",
+        "CVE-2026-111953",
+        "CVE-2026-111954",
+        "CVE-2026-115528",
+        "CVE-2026-115529",
+        "CVE-2026-119586",
+        "CVE-2026-120664",
+        "CVE-2026-120666",
+        "CVE-2026-121482",
+        "CVE-2026-124332",
+        "CVE-2026-124334",
+        "CVE-2026-124335",
+        "CVE-2026-124709",
+        "CVE-2026-125700",
+        "CVE-2026-125701",
+        "CVE-2026-152923",
+        "CVE-2026-154428",
+        "CVE-2026-154429",
+        "CVE-2026-154462",
+        "CVE-2026-154739",
+        "CVE-2026-154740",
+        "CVE-2026-154741",
+        "CVE-2026-154742",
+        "CVE-2026-156327",
+        "CVE-2026-156328",
+        "CVE-2026-156329",
+        "CVE-2026-156330",
+        "CVE-2026-156331",
+        "CVE-2026-156332",
+        "CVE-2026-156333",
+        "CVE-2026-156334",
+        "CVE-2026-156335",
+        "CVE-2026-157324",
+        "CVE-2026-157325",
+        "CVE-2026-3184",
+        "CVE-2026-35190",
+        "CVE-2026-45110",
+        "CVE-2026-53613",
+        "CVE-2026-55199",
+        "CVE-2026-55200",
+        "CVE-2026-58050",
+        "CVE-2026-58051",
+        "CVE-2026-66032",
+        "CVE-2026-66033",
+        "CVE-2026-66034",
+        "CVE-2026-66035",
+        "CVE-2026-7598",
+        "CVE-2026-84785",
+        "CVE-2026-84786",
+        "CVE-2026-88822",
+        "CVE-2026-88823",
+        "CVE-2026-95690",
+        "CVE-2026-95691",
+        "CVE-2026-95692"
+      ]
+    },
+    {
+      "file": "grype-rpm.json",
+      "match_count": 0,
+      "severity": {},
+      "db_status": {
+        "schemaVersion": "v6.1.11",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-31T00:19:33Z_1798698045.tar.zst?checksum=sha256%3Ab41ba1ef1e14840b9effe6b19a09830d36cfec71e705c6604732294134f3f4c8",
+        "built": "2026-12-31T06:20:45Z",
+        "path": "<qualification-cache>/grype/db/6/vulnerability.db",
+        "valid": true
+      },
+      "findings_preview": [],
+      "finding_ids": []
+    },
+    {
+      "file": "grype-source.json",
+      "match_count": 0,
+      "severity": {},
+      "db_status": {
+        "schemaVersion": "v6.1.11",
+        "from": "https://grype.anchore.io/databases/v6/vulnerability-db_v6.1.11_2026-12-31T00:19:33Z_1798698045.tar.zst?checksum=sha256%3Ab41ba1ef1e14840b9effe6b19a09830d36cfec71e705c6604732294134f3f4c8",
+        "built": "2026-12-31T06:20:45Z",
+        "path": "<qualification-cache>/grype/db/6/vulnerability.db",
+        "valid": true
+      },
+      "findings_preview": [],
+      "finding_ids": []
+    }
+  ],
+  "sboms": [
+    "deb-1.0.0.spdx.json",
+    "image-docker.io_library_debian_12.spdx.json",
+    "image-docker.io_library_fedora_43.spdx.json",
+    "image-docker.io_library_rockylinux_9.spdx.json",
+    "image-docker.io_library_ubuntu_24.04.spdx.json",
+    "image-docker.io_nixos_nix_latest.spdx.json",
+    "rpm-1.0.0.spdx.json",
+    "source.spdx.json",
+    "source.cdx.json"
+  ]
+}

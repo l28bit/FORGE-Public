@@ -1,0 +1,522 @@
+Updating and loading repositories:
+ Fedora 43 - x86_64 - Updates           100% |  17.1 MiB/s |  32.7 MiB |  00m02s
+ Fedora 43 openh264 (From Cisco) - x86_ 100% |   3.4 KiB/s |   5.8 KiB |  00m02s
+ Fedora 43 - x86_64                     100% |  12.2 MiB/s |  35.4 MiB |  00m03s
+Repositories loaded.
+Package "rpm-6.0.2-1.fc43.x86_64" is already installed.
+Package "gnupg2-2.4.9-5.fc43.x86_64" is already installed.
+
+Total size of inbound packages is 139 MiB. Need to download 139 MiB.
+After this operation, 506 MiB extra will be used (install 508 MiB, remove 2 MiB).
+[  1/246] desktop-file-utils-0:0.28-2.f 100% | 382.8 KiB/s |  68.9 KiB |  00m00s
+[  2/246] python3-enchant-0:3.2.2-23.fc 100% | 550.2 KiB/s | 102.9 KiB |  00m00s
+[  3/246] rpmlint-0:2.8.0-2.fc43.noarch 100% |   1.7 MiB/s | 364.3 KiB |  00m00s
+[  4/246] python3-tomli-w-0:1.2.0-6.fc4 100% | 257.8 KiB/s |  23.2 KiB |  00m00s
+[  5/246] python3-packaging-0:25.0-7.fc 100% |   1.1 MiB/s | 161.5 KiB |  00m00s
+[  6/246] emacs-filesystem-1:30.0-5.fc4 100% | 126.9 KiB/s |   7.5 KiB |  00m00s
+[  7/246] rpm-build-0:6.0.2-1.fc43.x86_ 100% |   3.8 MiB/s | 135.3 KiB |  00m00s
+[  8/246] cpio-0:2.15-6.fc43.x86_64     100% |   3.3 MiB/s | 293.1 KiB |  00m00s
+[  9/246] python3-rpm-0:6.0.2-1.fc43.x8 100% | 508.2 KiB/s |  67.6 KiB |  00m00s
+[ 10/246] debugedit-0:5.2-3.fc43.x86_64 100% |   2.5 MiB/s |  85.6 KiB |  00m00s
+[ 11/246] python3-zstandard-0:0.25.0-1. 100% |   2.3 MiB/s | 692.9 KiB |  00m00s
+[ 12/246] unzip-0:6.0-67.fc43.x86_64    100% |   5.0 MiB/s | 183.7 KiB |  00m00s
+[ 13/246] dwz-0:0.16-2.fc43.x86_64      100% |   4.6 MiB/s | 135.5 KiB |  00m00s
+[ 14/246] diffutils-0:3.12-3.fc43.x86_6 100% |   3.5 MiB/s | 392.3 KiB |  00m00s
+[ 15/246] python3-0:3.14.10-2.fc43.x86_ 100% | 899.4 KiB/s |  29.7 KiB |  00m00s
+[ 16/246] python3-libs-0:3.14.10-2.fc43 100% |  36.3 MiB/s |   9.9 MiB |  00m00s
+[ 17/246] ed-0:1.22.2-1.fc43.x86_64     100% | 262.4 KiB/s |  83.7 KiB |  00m00s
+[ 18/246] expat-0:2.9.0-1.fc43.x86_64   100% |   4.1 MiB/s | 131.1 KiB |  00m00s
+[ 19/246] enchant2-0:2.8.21-1.fc43.x86_ 100% |   2.8 MiB/s |  92.4 KiB |  00m00s
+[ 20/246] patch-0:2.8-2.fc43.x86_64     100% | 242.1 KiB/s | 113.8 KiB |  00m00s
+[ 21/246] mpdecimal-0:4.0.1-2.fc43.x86_ 100% |   1.5 MiB/s |  97.1 KiB |  00m00s
+[ 22/246] jansson-0:2.14-3.fc43.x86_64  100% |   1.3 MiB/s |  45.3 KiB |  00m00s
+[ 23/246] binutils-0:2.45.1-5.fc43.x86_ 100% |  41.5 MiB/s |   5.9 MiB |  00m00s
+[ 24/246] elfutils-debuginfod-client-0: 100% | 335.8 KiB/s |  46.3 KiB |  00m00s
+[ 25/246] dash-0:0.5.13.6-1.fc43.x86_64 100% |   2.7 MiB/s | 101.7 KiB |  00m00s
+[ 26/246] elfutils-0:0.197-1.fc43.x86_6 100% |   3.2 MiB/s | 655.7 KiB |  00m00s
+[ 27/246] devscripts-checkbashisms-0:2. 100% | 661.8 KiB/s |  29.8 KiB |  00m00s
+[ 28/246] perl-File-Temp-1:0.231.100-52 100% | 967.7 KiB/s |  59.0 KiB |  00m00s
+[ 29/246] perl-Getopt-Long-1:2.58-520.f 100% | 739.9 KiB/s |  63.6 KiB |  00m00s
+[ 30/246] perl-Carp-0:1.54-520.fc43.noa 100% | 404.4 KiB/s |  28.7 KiB |  00m00s
+[ 31/246] perl-Exporter-0:5.79-520.fc43 100% | 629.6 KiB/s |  30.9 KiB |  00m00s
+[ 32/246] perl-PathTools-0:3.94-520.fc4 100% |   3.0 MiB/s |  87.2 KiB |  00m00s
+[ 33/246] perl-Scalar-List-Utils-5:1.70 100% |   1.4 MiB/s |  75.0 KiB |  00m00s
+[ 34/246] perl-constant-0:1.33-521.fc43 100% | 875.8 KiB/s |  22.8 KiB |  00m00s
+[ 35/246] perl-File-Path-0:2.18-520.fc4 100% | 604.4 KiB/s |  35.1 KiB |  00m00s
+[ 36/246] perl-Text-ParseWords-0:3.31-5 100% | 563.7 KiB/s |  16.3 KiB |  00m00s
+[ 37/246] perl-Pod-Usage-4:2.05-520.fc4 100% | 540.5 KiB/s |  40.5 KiB |  00m00s
+[ 38/246] perl-parent-1:0.244-520.fc43. 100% | 189.8 KiB/s |  14.8 KiB |  00m00s
+[ 39/246] perl-Pod-Perldoc-0:3.28.01-52 100% |   1.5 MiB/s |  84.3 KiB |  00m00s
+[ 40/246] perl-Text-Tabs+Wrap-0:2024.00 100% | 746.0 KiB/s |  21.6 KiB |  00m00s
+[ 41/246] perl-Pod-Escapes-1:1.07-520.f 100% | 520.5 KiB/s |  19.8 KiB |  00m00s
+[ 42/246] libappstream-glib-0:0.8.4-1.f 100% |   9.6 MiB/s | 404.7 KiB |  00m00s
+[ 43/246] python3-file-magic-0:5.46-9.f 100% | 471.4 KiB/s |  19.3 KiB |  00m00s
+[ 44/246] perl-Pod-Simple-1:3.47-3.fc43 100% |   2.4 MiB/s | 219.9 KiB |  00m00s
+[ 45/246] python3-pybeam-0:0.8.1-1.fc43 100% |   1.0 MiB/s |  32.2 KiB |  00m00s
+[ 46/246] python3-pyxdg-0:0.28-1.fc43.n 100% |   4.2 MiB/s | 133.7 KiB |  00m00s
+[ 47/246] python3-six-0:1.17.0-7.fc43.n 100% | 675.0 KiB/s |  41.8 KiB |  00m00s
+[ 48/246] rpmlint-fedora-license-data-0 100% | 863.3 KiB/s |  27.6 KiB |  00m00s
+[ 49/246] python3-construct-0:2.10.70-1 100% |   1.5 MiB/s | 160.2 KiB |  00m00s
+[ 50/246] file-0:5.46-9.fc43.x86_64     100% |   1.4 MiB/s |  48.5 KiB |  00m00s
+[ 51/246] redhat-rpm-config-0:343-14.fc 100% |   1.9 MiB/s |  76.1 KiB |  00m00s
+[ 52/246] cmake-srpm-macros-0:3.31.11-1 100% | 317.9 KiB/s |   9.9 KiB |  00m00s
+[ 53/246] ansible-srpm-macros-0:1-18.1. 100% | 737.3 KiB/s |  19.9 KiB |  00m00s
+[ 54/246] gnome-srpm-macros-0:1.0-1.fc4 100% | 307.5 KiB/s |   8.6 KiB |  00m00s
+[ 55/246] gpgverify-0:2.2-3.fc43.noarch 100% | 165.7 KiB/s |  11.1 KiB |  00m00s
+[ 56/246] filesystem-srpm-macros-0:3.18 100% | 910.8 KiB/s |  26.4 KiB |  00m00s
+[ 57/246] fonts-srpm-macros-1:2.0.5-23. 100% | 970.5 KiB/s |  27.2 KiB |  00m00s
+[ 58/246] efi-srpm-macros-0:6-4.fc43.no 100% | 422.5 KiB/s |  22.4 KiB |  00m00s
+[ 59/246] forge-srpm-macros-0:0.4.0-3.f 100% | 669.6 KiB/s |  20.1 KiB |  00m00s
+[ 60/246] fpc-srpm-macros-0:1.3-15.fc43 100% | 131.5 KiB/s |   7.9 KiB |  00m00s
+[ 61/246] ghc-srpm-macros-0:1.9.2-3.fc4 100% | 138.8 KiB/s |   8.7 KiB |  00m00s
+[ 62/246] gap-srpm-macros-0:2-1.fc43.no 100% | 103.1 KiB/s |   9.0 KiB |  00m00s
+[ 63/246] go-srpm-macros-0:3.8.0-1.fc43 100% | 456.6 KiB/s |  28.3 KiB |  00m00s
+[ 64/246] java-srpm-macros-0:1-7.fc43.n 100% | 116.8 KiB/s |   7.9 KiB |  00m00s
+[ 65/246] ocaml-srpm-macros-0:11-2.fc43 100% | 308.7 KiB/s |   9.3 KiB |  00m00s
+[ 66/246] lua-srpm-macros-0:1-16.fc43.n 100% | 128.8 KiB/s |   8.8 KiB |  00m00s
+[ 67/246] kernel-srpm-macros-0:1.0-27.f 100% |  14.2 KiB/s |   8.9 KiB |  00m01s
+[ 68/246] python-srpm-macros-0:3.14-5.f 100% | 779.0 KiB/s |  23.4 KiB |  00m00s
+[ 69/246] perl-srpm-macros-0:1-60.fc43. 100% |  14.2 KiB/s |   8.3 KiB |  00m01s
+[ 70/246] openblas-srpm-macros-0:2-20.f 100% |  12.5 KiB/s |   7.6 KiB |  00m01s
+[ 71/246] zig-srpm-macros-0:1-5.fc43.no 100% | 106.8 KiB/s |   8.4 KiB |  00m00s
+[ 72/246] pkgconf-pkg-config-0:2.3.0-3. 100% | 320.3 KiB/s |   9.6 KiB |  00m00s
+[ 73/246] zip-0:3.0-44.fc43.x86_64      100% |   2.7 MiB/s | 261.6 KiB |  00m00s
+[ 74/246] pkgconf-0:2.3.0-3.fc43.x86_64 100% | 810.4 KiB/s |  44.6 KiB |  00m00s
+[ 75/246] pkgconf-m4-0:2.3.0-3.fc43.noa 100% | 239.8 KiB/s |  13.9 KiB |  00m00s
+[ 76/246] tree-sitter-srpm-macros-0:0.4 100% |  64.5 KiB/s |  13.4 KiB |  00m00s
+[ 77/246] build-reproducibility-srpm-ma 100% | 372.8 KiB/s |  11.9 KiB |  00m00s
+[ 78/246] libpkgconf-0:2.3.0-3.fc43.x86 100% | 583.0 KiB/s |  37.9 KiB |  00m00s
+[ 79/246] gnat-srpm-macros-0:7-1.fc43.n 100% | 298.5 KiB/s |   8.7 KiB |  00m00s
+[ 80/246] package-notes-srpm-macros-0:0 100% | 317.9 KiB/s |   9.9 KiB |  00m00s
+[ 81/246] add-determinism-0:0.6.0-3.fc4 100% |  11.0 MiB/s | 893.7 KiB |  00m00s
+[ 82/246] pyproject-srpm-macros-0:1.24. 100% | 366.7 KiB/s |  15.4 KiB |  00m00s
+[ 83/246] qt5-srpm-macros-0:5.15.18-1.f 100% | 220.6 KiB/s |   8.6 KiB |  00m00s
+[ 84/246] qt6-srpm-macros-0:6.10.3-1.fc 100% | 276.9 KiB/s |   9.1 KiB |  00m00s
+[ 85/246] rust-srpm-macros-0:28.5-1.fc4 100% | 361.2 KiB/s |  11.2 KiB |  00m00s
+[ 86/246] gdk-pixbuf2-0:2.44.6^really2. 100% |  12.1 MiB/s | 485.1 KiB |  00m00s
+[ 87/246] json-glib-0:1.10.8-4.fc43.x86 100% |   4.8 MiB/s | 172.7 KiB |  00m00s
+[ 88/246] shared-mime-info-0:2.4-2.fc43 100% |   3.1 MiB/s | 399.7 KiB |  00m00s
+[ 89/246] glycin-libs-0:2.0.8-1.fc43.x8 100% |  25.6 MiB/s |   1.5 MiB |  00m00s
+[ 90/246] python-pip-wheel-0:25.1.1-19. 100% |   6.5 MiB/s |   1.2 MiB |  00m00s
+[ 91/246] glycin-loaders-0:2.0.8-1.fc43 100% |  29.9 MiB/s |   2.8 MiB |  00m00s
+[ 92/246] hunspell-0:1.7.6-1.fc43.x86_6 100% |  10.8 MiB/s | 451.4 KiB |  00m00s
+[ 93/246] hunspell-filesystem-0:1.7.6-1 100% | 262.4 KiB/s |   7.9 KiB |  00m00s
+[ 94/246] libpfm-0:4.14.1-2.fc43.x86_64 100% |   7.1 MiB/s | 275.3 KiB |  00m00s
+[ 95/246] lcms2-0:2.16-6.fc43.x86_64    100% |   1.1 MiB/s | 182.8 KiB |  00m00s
+[ 96/246] hunspell-en-US-0:0.20201207-1 100% |   2.1 MiB/s | 180.3 KiB |  00m00s
+[ 97/246] perl-interpreter-4:5.42.3-524 100% |   2.3 MiB/s |  71.5 KiB |  00m00s
+[ 98/246] perl-Errno-0:1.38-524.fc43.x8 100% | 392.1 KiB/s |  14.1 KiB |  00m00s
+[ 99/246] perl-libs-4:5.42.3-524.fc43.x 100% |  40.6 MiB/s |   2.6 MiB |  00m00s
+[100/246] perl-podlators-1:6.0.2-521.fc 100% |   3.3 MiB/s | 128.1 KiB |  00m00s
+[101/246] perl-Term-ANSIColor-0:5.01-52 100% |   1.8 MiB/s |  47.6 KiB |  00m00s
+[102/246] ncurses-0:6.5-7.20250614.fc43 100% |  12.2 MiB/s | 426.2 KiB |  00m00s
+[103/246] perl-File-Basename-0:2.86-524 100% | 526.7 KiB/s |  16.3 KiB |  00m00s
+[104/246] perl-Term-Cap-0:1.18-520.fc43 100% | 353.8 KiB/s |  21.9 KiB |  00m00s
+[105/246] perl-Symbol-0:1.09-524.fc43.n 100% | 431.0 KiB/s |  13.4 KiB |  00m00s
+[106/246] perl-if-0:0.61.000-524.fc43.n 100% | 469.7 KiB/s |  13.2 KiB |  00m00s
+[107/246] perl-overload-0:1.40-524.fc43 100% |   1.3 MiB/s |  44.7 KiB |  00m00s
+[108/246] perl-MIME-Base64-0:3.16-520.f 100% | 530.6 KiB/s |  29.7 KiB |  00m00s
+[109/246] perl-Storable-1:3.37-521.fc43 100% |   2.9 MiB/s |  98.5 KiB |  00m00s
+[110/246] perl-Encode-4:3.21-520.fc43.x 100% |  12.5 MiB/s |   1.1 MiB |  00m00s
+[111/246] perl-Fcntl-0:1.20-524.fc43.x8 100% | 960.4 KiB/s |  28.8 KiB |  00m00s
+[112/246] groff-base-0:1.23.0-11.fc43.x 100% |  23.4 MiB/s |   1.1 MiB |  00m00s
+[113/246] perl-HTTP-Tiny-0:0.096-1.fc43 100% |   1.7 MiB/s |  57.6 KiB |  00m00s
+[114/246] perl-Net-SSLeay-0:1.94-11.fc4 100% |   8.1 MiB/s | 374.8 KiB |  00m00s
+[115/246] perl-IO-Socket-SSL-0:2.095-2. 100% |   3.5 MiB/s | 231.5 KiB |  00m00s
+[116/246] perl-Time-Local-2:1.350-520.f 100% |   1.2 MiB/s |  34.4 KiB |  00m00s
+[117/246] perl-IO-Socket-IP-0:0.43-521. 100% |   1.2 MiB/s |  42.1 KiB |  00m00s
+[118/246] perl-IO-0:1.55-524.fc43.x86_6 100% |   2.3 MiB/s |  81.2 KiB |  00m00s
+[119/246] perl-IPC-Open3-0:1.24-524.fc4 100% | 744.4 KiB/s |  23.1 KiB |  00m00s
+[120/246] perl-Time-HiRes-4:1.9778-520. 100% | 533.6 KiB/s |  57.1 KiB |  00m00s
+[121/246] perl-vars-0:1.05-524.fc43.noa 100% | 379.3 KiB/s |  12.1 KiB |  00m00s
+[122/246] perl-AutoLoader-0:5.74-524.fc 100% | 582.7 KiB/s |  20.4 KiB |  00m00s
+[123/246] perl-Socket-4:2.043-1.fc43.x8 100% |   1.6 MiB/s |  54.9 KiB |  00m00s
+[124/246] perl-URI-0:5.36-1.fc43.noarch 100% |   4.2 MiB/s | 149.0 KiB |  00m00s
+[125/246] perl-MIME-Base32-0:1.303-24.f 100% | 678.4 KiB/s |  20.4 KiB |  00m00s
+[126/246] perl-Unicode-Normalize-0:1.32 100% |   2.3 MiB/s |  74.0 KiB |  00m00s
+[127/246] perl-POSIX-0:2.23-524.fc43.x8 100% |   2.8 MiB/s |  96.2 KiB |  00m00s
+[128/246] perl-Getopt-Std-0:1.14-524.fc 100% | 449.8 KiB/s |  14.8 KiB |  00m00s
+[129/246] perl-base-0:2.27-524.fc43.noa 100% | 427.1 KiB/s |  15.4 KiB |  00m00s
+[130/246] perl-overloading-0:0.02-524.f 100% | 388.8 KiB/s |  12.1 KiB |  00m00s
+[131/246] perl-mro-0:1.29-524.fc43.x86_ 100% | 783.2 KiB/s |  29.0 KiB |  00m00s
+[132/246] perl-DynaLoader-0:1.57-524.fc 100% | 786.6 KiB/s |  25.2 KiB |  00m00s
+[133/246] perl-Digest-MD5-0:2.59-520.fc 100% |   1.1 MiB/s |  35.8 KiB |  00m00s
+[134/246] perl-Data-Dumper-0:2.192-522. 100% |   1.6 MiB/s |  55.9 KiB |  00m00s
+[135/246] perl-libnet-0:3.16-1.fc43.noa 100% |   3.5 MiB/s | 128.9 KiB |  00m00s
+[136/246] perl-locale-0:1.13-524.fc43.n 100% | 372.2 KiB/s |  12.7 KiB |  00m00s
+[137/246] perl-File-stat-0:1.14-524.fc4 100% | 506.4 KiB/s |  16.2 KiB |  00m00s
+[138/246] perl-Class-Struct-0:0.68-524. 100% | 624.5 KiB/s |  21.2 KiB |  00m00s
+[139/246] perl-SelectSaver-0:1.02-524.f 100% | 310.8 KiB/s |  10.9 KiB |  00m00s
+[140/246] perl-B-0:1.89-524.fc43.x86_64 100% |   4.8 MiB/s | 176.7 KiB |  00m00s
+[141/246] bubblewrap-0:0.12.0-1.fc43.x8 100% |   1.6 MiB/s |  66.5 KiB |  00m00s
+[142/246] cairo-0:1.18.6-1.fc43.x86_64  100% |  17.8 MiB/s | 729.7 KiB |  00m00s
+[143/246] perl-Digest-0:1.20-520.fc43.n 100% | 122.1 KiB/s |  24.8 KiB |  00m00s
+[144/246] libXext-0:1.3.6-4.fc43.x86_64 100% | 424.6 KiB/s |  39.1 KiB |  00m00s
+[145/246] libXrender-0:0.9.12-3.fc43.x8 100% | 419.9 KiB/s |  26.9 KiB |  00m00s
+[146/246] libxcb-0:1.17.0-6.fc43.x86_64 100% |   3.6 MiB/s | 237.7 KiB |  00m00s
+[147/246] lzo-0:2.10-15.fc43.x86_64     100% | 977.6 KiB/s |  69.4 KiB |  00m00s
+[148/246] libheif-0:1.23.7-1.fc43.x86_6 100% |  19.1 MiB/s | 842.8 KiB |  00m00s
+[149/246] pixman-0:0.46.2-2.fc43.x86_64 100% |   2.3 MiB/s | 292.5 KiB |  00m00s
+[150/246] libXau-0:1.0.12-3.fc43.x86_64 100% | 384.5 KiB/s |  33.4 KiB |  00m00s
+[151/246] libopenjph-0:0.22.0-2.fc43.x8 100% |   2.3 MiB/s | 154.4 KiB |  00m00s
+[152/246] libwebp-0:1.6.0-2.fc43.x86_64 100% |   5.3 MiB/s | 324.2 KiB |  00m00s
+[153/246] openjpeg-0:2.5.4-1.fc43.x86_6 100% |   3.4 MiB/s | 192.2 KiB |  00m00s
+[154/246] libjxl-1:0.11.2-1.fc43.x86_64 100% |  27.0 MiB/s |   1.2 MiB |  00m00s
+[155/246] librsvg2-0:2.61.5-1.fc43.x86_ 100% |  35.1 MiB/s |   1.9 MiB |  00m00s
+[156/246] cairo-gobject-0:1.18.6-1.fc43 100% | 583.0 KiB/s |  16.9 KiB |  00m00s
+[157/246] fontconfig-0:2.17.0-5.fc43.x8 100% |   6.5 MiB/s | 271.2 KiB |  00m00s
+[158/246] default-fonts-core-sans-0:4.2 100% | 564.1 KiB/s |  29.9 KiB |  00m00s
+[159/246] svt-av1-libs-0:3.1.2-1.fc43.x 100% |  12.9 MiB/s |   2.0 MiB |  00m00s
+[160/246] fonts-filesystem-1:2.0.5-23.f 100% | 117.3 KiB/s |   8.7 KiB |  00m00s
+[161/246] libseccomp-0:2.6.1-2.fc43.x86 100% |   1.9 MiB/s |  75.1 KiB |  00m00s
+[162/246] xml-common-0:0.6.3-67.fc43.no 100% | 313.6 KiB/s |  31.0 KiB |  00m00s
+[163/246] freetype-0:2.13.3-4.fc43.x86_ 100% |  10.6 MiB/s | 411.7 KiB |  00m00s
+[164/246] libX11-0:1.8.13-1.fc43.x86_64 100% |  14.9 MiB/s | 655.2 KiB |  00m00s
+[165/246] abattis-cantarell-vf-fonts-0: 100% | 953.5 KiB/s | 120.1 KiB |  00m00s
+[166/246] libX11-common-0:1.8.13-1.fc43 100% |   5.2 MiB/s | 175.6 KiB |  00m00s
+[167/246] libpng-2:1.6.59-1.fc43.x86_64 100% |   4.1 MiB/s | 125.7 KiB |  00m00s
+[168/246] google-noto-sans-vf-fonts-0:2 100% |  15.0 MiB/s | 614.5 KiB |  00m00s
+[169/246] google-noto-fonts-common-0:20 100% | 541.0 KiB/s |  17.3 KiB |  00m00s
+[170/246] perl-FileHandle-0:2.05-524.fc 100% | 472.7 KiB/s |  14.7 KiB |  00m00s
+[171/246] libdav1d-0:1.5.4-1.fc43.x86_6 100% |  13.2 MiB/s | 661.8 KiB |  00m00s
+[172/246] pango-0:1.57.1-1.fc43.x86_64  100% |   9.4 MiB/s | 358.0 KiB |  00m00s
+[173/246] libXft-0:2.3.8-9.fc43.x86_64  100% | 926.3 KiB/s |  72.2 KiB |  00m00s
+[174/246] libthai-0:0.1.29-11.fc43.x86_ 100% |   3.6 MiB/s | 210.3 KiB |  00m00s
+[175/246] libdatrie-0:0.2.13-12.fc43.x8 100% | 542.3 KiB/s |  32.0 KiB |  00m00s
+[176/246] highway-0:1.3.0-1.fc43.x86_64 100% |  16.5 MiB/s | 694.5 KiB |  00m00s
+[177/246] libaom-0:3.15.3-1.fc43.x86_64 100% |  31.5 MiB/s |   1.9 MiB |  00m00s
+[178/246] libvmaf-0:3.0.0-4.fc43.x86_64 100% |   3.2 MiB/s | 196.6 KiB |  00m00s
+[179/246] libjpeg-turbo-0:3.1.3-1.fc43. 100% |   6.6 MiB/s | 236.8 KiB |  00m00s
+[180/246] rav1e-libs-0:0.8.1-2.fc43.x86 100% |  22.3 MiB/s |   1.1 MiB |  00m00s
+[181/246] harfbuzz-0:11.5.1-2.fc43.x86_ 100% |  21.6 MiB/s |   1.1 MiB |  00m00s
+[182/246] fribidi-0:1.0.18-1.fc43.x86_6 100% |   2.9 MiB/s | 104.3 KiB |  00m00s
+[183/246] graphite2-0:1.3.14-19.fc43.x8 100% |   1.4 MiB/s |  95.6 KiB |  00m00s
+[184/246] xxhash-libs-0:0.8.4-2.fc43.x8 100% | 701.2 KiB/s |  38.6 KiB |  00m00s
+[185/246] gdb-minimal-0:18.1-1.fc43.x86 100% |  51.9 MiB/s |   4.5 MiB |  00m00s
+[186/246] glibc-gconv-extra-0:2.42-17.f 100% |  33.8 MiB/s |   1.6 MiB |  00m00s
+[187/246] hunspell-en-0:0.20201207-12.f 100% |   3.3 MiB/s | 189.2 KiB |  00m00s
+[188/246] hunspell-en-GB-0:0.20201207-1 100% |   3.4 MiB/s | 224.9 KiB |  00m00s
+[189/246] python-unversioned-command-0: 100% | 288.4 KiB/s |  11.8 KiB |  00m00s
+[190/246] libheif-ffmpeg-0:1.23.7-1.fc4 100% | 931.2 KiB/s |  27.9 KiB |  00m00s
+[191/246] perl-NDBM_File-0:1.18-524.fc4 100% | 620.1 KiB/s |  21.7 KiB |  00m00s
+[192/246] libavutil-free-0:7.1.5-1.fc43 100% |   4.6 MiB/s | 350.2 KiB |  00m00s
+[193/246] libavcodec-free-0:7.1.5-1.fc4 100% |  36.6 MiB/s |   4.2 MiB |  00m00s
+[194/246] libswresample-free-0:7.1.5-1. 100% |   1.6 MiB/s |  66.7 KiB |  00m00s
+[195/246] openh264-0:2.6.0-2.fc43.x86_6 100% | 877.3 KiB/s | 422.8 KiB |  00m00s
+[196/246] aribb24-0:1.0.3^20160216git5e 100% | 265.6 KiB/s |  39.8 KiB |  00m00s
+[197/246] fdk-aac-free-0:2.0.0-16.fc43. 100% |   3.1 MiB/s | 341.1 KiB |  00m00s
+[198/246] codec2-0:1.2.0-7.fc43.x86_64  100% |   3.6 MiB/s | 642.9 KiB |  00m00s
+[199/246] gsm-0:1.0.23-1.fc43.x86_64    100% | 522.2 KiB/s |  36.0 KiB |  00m00s
+[200/246] lame-libs-0:3.100-20.fc43.x86 100% |   3.8 MiB/s | 338.9 KiB |  00m00s
+[201/246] ilbc-0:3.0.4-17.fc43.x86_64   100% | 526.5 KiB/s |  56.9 KiB |  00m00s
+[202/246] libaribcaption-0:1.1.1-3.fc43 100% |   2.0 MiB/s | 111.1 KiB |  00m00s
+[203/246] liblc3-0:1.1.3-5.fc43.x86_64  100% |   1.9 MiB/s | 105.1 KiB |  00m00s
+[204/246] libva-0:2.22.0-6.fc43.x86_64  100% |   1.4 MiB/s | 115.9 KiB |  00m00s
+[205/246] libtheora-1:1.1.1-40.fc43.x86 100% |   1.7 MiB/s | 170.3 KiB |  00m00s
+[206/246] libvorbis-1:1.3.7-13.fc43.x86 100% |   3.5 MiB/s | 188.4 KiB |  00m00s
+[207/246] opencore-amr-0:0.1.6-9.fc43.x 100% |   2.5 MiB/s | 182.1 KiB |  00m00s
+[208/246] libvpx-0:1.15.0-4.fc43.x86_64 100% |  11.2 MiB/s |   1.2 MiB |  00m00s
+[209/246] opus-0:1.5.2-3.fc43.x86_64    100% |   1.7 MiB/s | 237.1 KiB |  00m00s
+[210/246] snappy-0:1.2.2-2.fc43.x86_64  100% | 558.1 KiB/s |  39.6 KiB |  00m00s
+[211/246] speex-0:1.2.0-20.fc43.x86_64  100% |   1.1 MiB/s |  70.2 KiB |  00m00s
+[212/246] twolame-libs-0:0.4.0-8.fc43.x 100% |   1.2 MiB/s |  68.6 KiB |  00m00s
+[213/246] xevd-libs-0:0.5.0-5.fc43.x86_ 100% |   3.1 MiB/s | 165.2 KiB |  00m00s
+[214/246] xeve-libs-0:0.5.1-5.fc43.x86_ 100% |   3.7 MiB/s | 276.4 KiB |  00m00s
+[215/246] vo-amrwbenc-0:0.1.3-23.fc43.x 100% | 657.2 KiB/s |  82.8 KiB |  00m00s
+[216/246] xvidcore-0:1.3.7-14.fc43.x86_ 100% |   4.2 MiB/s | 266.6 KiB |  00m00s
+[217/246] soxr-0:0.1.3-20.fc43.x86_64   100% |   1.4 MiB/s |  86.8 KiB |  00m00s
+[218/246] libvdpau-0:1.5-10.fc43.x86_64 100% | 239.1 KiB/s |  16.5 KiB |  00m00s
+[219/246] libglvnd-glx-1:1.7.0-8.fc43.x 100% |   2.3 MiB/s | 132.1 KiB |  00m00s
+[220/246] libXfixes-0:6.0.1-6.fc43.x86_ 100% | 209.6 KiB/s |  19.1 KiB |  00m00s
+[221/246] libglvnd-1:1.7.0-8.fc43.x86_6 100% |   2.0 MiB/s | 114.0 KiB |  00m00s
+[222/246] libdrm-0:2.4.134-1.fc43.x86_6 100% |   6.1 MiB/s | 163.3 KiB |  00m00s
+[223/246] lpcnetfreedv-0:0.5-9.fc43.x86 100% |  36.0 MiB/s |   7.3 MiB |  00m00s
+[224/246] libvpl-1:2.17.0-1.fc43.x86_64 100% |   5.4 MiB/s | 160.8 KiB |  00m00s
+[225/246] libogg-2:1.3.6-2.fc43.x86_64  100% |   1.0 MiB/s |  33.5 KiB |  00m00s
+[226/246] zvbi-0:0.2.46-1.fc43.x86_64   100% |  10.1 MiB/s | 432.9 KiB |  00m00s
+[227/246] libX11-xcb-0:1.8.13-1.fc43.x8 100% | 345.2 KiB/s |  11.0 KiB |  00m00s
+[228/246] libwayland-client-0:1.26.0-1. 100% |   1.1 MiB/s |  35.0 KiB |  00m00s
+[229/246] mesa-filesystem-0:25.3.6-3.fc 100% | 319.6 KiB/s |  10.5 KiB |  00m00s
+[230/246] mesa-libGL-0:25.3.6-3.fc43.x8 100% |   3.2 MiB/s | 119.0 KiB |  00m00s
+[231/246] libpciaccess-0:0.16-16.fc43.x 100% | 162.6 KiB/s |  26.2 KiB |  00m00s
+[232/246] libXxf86vm-0:1.1.6-3.fc43.x86 100% | 277.3 KiB/s |  17.7 KiB |  00m00s
+[233/246] mesa-libgbm-0:25.3.6-3.fc43.x 100% | 383.4 KiB/s |  16.5 KiB |  00m00s
+[234/246] libxshmfence-0:1.3.2-7.fc43.x 100% | 225.1 KiB/s |  13.3 KiB |  00m00s
+[235/246] lm_sensors-libs-0:3.6.0-23.fc 100% | 572.0 KiB/s |  40.6 KiB |  00m00s
+[236/246] mesa-dri-drivers-0:25.3.6-3.f 100% |  57.2 MiB/s |  12.8 MiB |  00m00s
+[237/246] hwdata-0:0.413-1.fc43.noarch  100% |  13.2 MiB/s |   1.7 MiB |  00m00s
+[238/246] llvm-filesystem-0:21.1.8-6.fc 100% | 364.1 KiB/s |  13.8 KiB |  00m00s
+[239/246] spirv-tools-libs-0:2026.1-2.f 100% |  35.1 MiB/s |   1.7 MiB |  00m00s
+[240/246] libedit-0:3.1-58.20260512cvs. 100% |   1.8 MiB/s | 105.2 KiB |  00m00s
+[241/246] intel-vpl-gpu-rt-0:26.3.4-1.f 100% |  34.8 MiB/s |   3.8 MiB |  00m00s
+[242/246] mesa-va-drivers-0:25.3.6-3.fc 100% | 214.9 KiB/s |   9.2 KiB |  00m00s
+[243/246] elfutils-libelf-0:0.197-1.fc4 100% |   7.3 MiB/s | 262.6 KiB |  00m00s
+[244/246] elfutils-libs-0:0.197-1.fc43. 100% |   8.9 MiB/s | 273.0 KiB |  00m00s
+[245/246] llvm-libs-0:21.1.8-6.fc43.x86 100% |  51.3 MiB/s |  34.9 MiB |  00m01s
+[246/246] intel-mediasdk-0:23.2.2-8.fc4 100% |   5.2 MiB/s |   2.7 MiB |  00m01s
+--------------------------------------------------------------------------------
+[246/246] Total                         100% |  20.7 MiB/s | 138.8 MiB |  00m07s
+Running transaction
+[  1/250] Verify package files          100% | 192.0   B/s | 246.0   B |  00m01s
+[  2/250] Prepare transaction           100% |   1.9 KiB/s | 248.0   B |  00m00s
+[  3/250] Upgrading elfutils-libelf-0:0 100% | 325.7 MiB/s |   1.6 MiB |  00m00s
+[  4/250] Installing libpng-2:1.6.59-1. 100% |  80.4 MiB/s | 246.9 KiB |  00m00s
+[  5/250] Installing expat-0:2.9.0-1.fc 100% |  18.4 MiB/s | 339.6 KiB |  00m00s
+[  6/250] Upgrading elfutils-libs-0:0.1 100% | 136.2 MiB/s | 697.2 KiB |  00m00s
+[  7/250] Installing elfutils-debuginfo 100% |   5.3 MiB/s |  86.0 KiB |  00m00s
+[  8/250] Installing mesa-filesystem-0: 100% |   4.2 MiB/s |   4.3 KiB |  00m00s
+[  9/250] Installing libX11-xcb-0:1.8.1 100% |  11.5 MiB/s |  11.8 KiB |  00m00s
+[ 10/250] Installing libvpl-1:2.17.0-1. 100% | 105.7 MiB/s | 433.0 KiB |  00m00s
+[ 11/250] Installing libdav1d-0:1.5.4-1 100% | 176.0 MiB/s |   1.8 MiB |  00m00s
+[ 12/250] Installing fonts-filesystem-1 100% | 769.5 KiB/s | 788.0   B |  00m00s
+[ 13/250] Installing hunspell-filesyste 100% |   0.0   B/s | 388.0   B |  00m00s
+[ 14/250] Installing hunspell-en-US-0:0 100% | 181.7 MiB/s | 558.1 KiB |  00m00s
+[ 15/250] Installing dwz-0:0.16-2.fc43. 100% |  16.6 MiB/s | 288.5 KiB |  00m00s
+[ 16/250] Installing libogg-2:1.3.6-2.f 100% |  46.0 MiB/s |  47.1 KiB |  00m00s
+[ 17/250] Installing openh264-0:2.6.0-2 100% | 156.6 MiB/s |   1.1 MiB |  00m00s
+[ 18/250] Installing rav1e-libs-0:0.8.1 100% | 192.7 MiB/s |   3.1 MiB |  00m00s
+[ 19/250] Installing svt-av1-libs-0:3.1 100% | 206.3 MiB/s |   5.6 MiB |  00m00s
+[ 20/250] Installing openjpeg-0:2.5.4-1 100% | 111.9 MiB/s | 458.2 KiB |  00m00s
+[ 21/250] Installing libwebp-0:1.6.0-2. 100% | 134.0 MiB/s | 960.7 KiB |  00m00s
+[ 22/250] Installing lcms2-0:2.16-6.fc4 100% | 106.3 MiB/s | 435.3 KiB |  00m00s
+[ 23/250] Installing shared-mime-info-0 100% |  68.1 MiB/s |   2.6 MiB |  00m00s
+[ 24/250] Installing file-0:5.46-9.fc43 100% |   5.8 MiB/s | 101.7 KiB |  00m00s
+[ 25/250] Installing unzip-0:6.0-67.fc4 100% |  20.0 MiB/s | 389.8 KiB |  00m00s
+[ 26/250] Installing zip-0:3.0-44.fc43. 100% |  35.9 MiB/s | 698.4 KiB |  00m00s
+[ 27/250] Installing libtheora-1:1.1.1- 100% | 117.1 MiB/s | 479.7 KiB |  00m00s
+[ 28/250] Installing libvorbis-1:1.3.7- 100% | 136.1 MiB/s | 835.9 KiB |  00m00s
+[ 29/250] Installing hunspell-0:1.7.6-1 100% |  64.3 MiB/s |   1.4 MiB |  00m00s
+[ 30/250] Installing enchant2-0:2.8.21- 100% |  12.7 MiB/s | 234.1 KiB |  00m00s
+[ 31/250] Installing hunspell-en-GB-0:0 100% | 177.1 MiB/s | 543.9 KiB |  00m00s
+[ 32/250] Installing abattis-cantarell- 100% |  94.9 MiB/s | 194.4 KiB |  00m00s
+[ 33/250] Installing aribb24-0:1.0.3^20 100% |  41.3 MiB/s |  84.5 KiB |  00m00s
+[ 34/250] Installing zvbi-0:0.2.46-1.fc 100% |  41.0 MiB/s |   1.2 MiB |  00m00s
+[ 35/250] Installing libedit-0:3.1-58.2 100% |  78.8 MiB/s | 242.0 KiB |  00m00s
+[ 36/250] Installing spirv-tools-libs-0 100% | 198.4 MiB/s |   6.0 MiB |  00m00s
+[ 37/250] Installing llvm-filesystem-0: 100% |   1.0 MiB/s |   1.1 KiB |  00m00s
+[ 38/250] Installing llvm-libs-0:21.1.8 100% | 235.0 MiB/s | 138.6 MiB |  00m01s
+[ 39/250] Installing hwdata-0:0.413-1.f 100% | 260.5 MiB/s |  10.2 MiB |  00m00s
+[ 40/250] Installing libpciaccess-0:0.1 100% |  22.4 MiB/s |  45.9 KiB |  00m00s
+[ 41/250] Installing libdrm-0:2.4.134-1 100% |  80.0 MiB/s | 409.6 KiB |  00m00s
+[ 42/250] Installing lm_sensors-libs-0: 100% |  42.4 MiB/s |  86.9 KiB |  00m00s
+[ 43/250] Installing libxshmfence-0:1.3 100% |  13.2 MiB/s |  13.6 KiB |  00m00s
+[ 44/250] Installing libwayland-client- 100% |  32.8 MiB/s |  67.2 KiB |  00m00s
+[ 45/250] Installing libglvnd-1:1.7.0-8 100% | 171.7 MiB/s | 527.5 KiB |  00m00s
+[ 46/250] Installing lpcnetfreedv-0:0.5 100% | 264.7 MiB/s |  14.8 MiB |  00m00s
+[ 47/250] Installing codec2-0:1.2.0-7.f 100% | 170.7 MiB/s |   1.4 MiB |  00m00s
+[ 48/250] Installing soxr-0:0.1.3-20.fc 100% |  94.5 MiB/s | 193.6 KiB |  00m00s
+[ 49/250] Installing xvidcore-0:1.3.7-1 100% | 171.9 MiB/s | 880.0 KiB |  00m00s
+[ 50/250] Installing xeve-libs-0:0.5.1- 100% | 145.5 MiB/s | 893.7 KiB |  00m00s
+[ 51/250] Installing xevd-libs-0:0.5.0- 100% | 120.1 MiB/s | 369.0 KiB |  00m00s
+[ 52/250] Installing vo-amrwbenc-0:0.1. 100% |  75.9 MiB/s | 155.4 KiB |  00m00s
+[ 53/250] Installing twolame-libs-0:0.4 100% |  81.3 MiB/s | 166.6 KiB |  00m00s
+[ 54/250] Installing speex-0:1.2.0-20.f 100% |  63.7 MiB/s | 130.4 KiB |  00m00s
+[ 55/250] Installing snappy-0:1.2.2-2.f 100% |  71.8 MiB/s |  73.5 KiB |  00m00s
+[ 56/250] Installing opus-0:1.5.2-3.fc4 100% | 139.5 MiB/s | 428.7 KiB |  00m00s
+[ 57/250] Installing opencore-amr-0:0.1 100% | 115.6 MiB/s | 355.1 KiB |  00m00s
+[ 58/250] Installing libvpx-0:1.15.0-4. 100% | 191.5 MiB/s |   3.3 MiB |  00m00s
+[ 59/250] Installing liblc3-0:1.1.3-5.f 100% |  83.9 MiB/s | 171.8 KiB |  00m00s
+[ 60/250] Installing lame-libs-0:3.100- 100% | 299.7 MiB/s |   1.2 MiB |  00m00s
+[ 61/250] Installing ilbc-0:3.0.4-17.fc 100% |  45.4 MiB/s |  92.9 KiB |  00m00s
+[ 62/250] Installing gsm-0:1.0.23-1.fc4 100% |  32.7 MiB/s |  66.9 KiB |  00m00s
+[ 63/250] Installing fdk-aac-free-0:2.0 100% | 149.7 MiB/s | 613.3 KiB |  00m00s
+[ 64/250] Installing xxhash-libs-0:0.8. 100% |  89.2 MiB/s |  91.4 KiB |  00m00s
+[ 65/250] Installing gdb-minimal-0:18.1 100% | 177.2 MiB/s |  13.8 MiB |  00m00s
+[ 66/250] Installing fribidi-0:1.0.18-1 100% |  22.0 MiB/s | 405.9 KiB |  00m00s
+[ 67/250] Installing graphite2-0:1.3.14 100% |  11.1 MiB/s | 193.9 KiB |  00m00s
+[ 68/250] Installing freetype-0:2.13.3- 100% | 138.6 MiB/s | 851.8 KiB |  00m00s
+[ 69/250] Installing harfbuzz-0:11.5.1- 100% | 176.7 MiB/s |   2.8 MiB |  00m00s
+[ 70/250] Installing libjpeg-turbo-0:3. 100% | 197.3 MiB/s | 808.0 KiB |  00m00s
+[ 71/250] Installing libvmaf-0:3.0.0-4. 100% | 161.8 MiB/s | 828.4 KiB |  00m00s
+[ 72/250] Installing libaom-0:3.15.3-1. 100% | 203.7 MiB/s |   5.3 MiB |  00m00s
+[ 73/250] Installing highway-0:1.3.0-1. 100% | 240.6 MiB/s |   5.5 MiB |  00m00s
+[ 74/250] Installing libjxl-1:0.11.2-1. 100% | 205.5 MiB/s |   4.1 MiB |  00m00s
+[ 75/250] Installing libdatrie-0:0.2.13 100% |  53.7 MiB/s |  54.9 KiB |  00m00s
+[ 76/250] Installing libthai-0:0.1.29-1 100% | 153.4 MiB/s | 785.2 KiB |  00m00s
+[ 77/250] Installing google-noto-fonts- 100% |  18.1 MiB/s |  18.5 KiB |  00m00s
+[ 78/250] Installing google-noto-sans-v 100% | 154.6 MiB/s |   1.4 MiB |  00m00s
+[ 79/250] Installing default-fonts-core 100% |   3.6 MiB/s |  18.2 KiB |  00m00s
+[ 80/250] Installing libX11-common-0:1. 100% |  44.0 MiB/s |   1.2 MiB |  00m00s
+[ 81/250] Installing libseccomp-0:2.6.1 100% |  23.9 MiB/s | 220.0 KiB |  00m00s
+[ 82/250] Installing xml-common-0:0.6.3 100% |  26.4 MiB/s |  81.1 KiB |  00m00s
+[ 83/250] Installing fontconfig-0:2.17. 100% | 745.0 KiB/s | 783.7 KiB |  00m01s
+[ 84/250] Installing libaribcaption-0:1 100% |  60.0 MiB/s | 245.9 KiB |  00m00s
+[ 85/250] Installing libopenjph-0:0.22. 100% |  91.3 MiB/s | 467.3 KiB |  00m00s
+[ 86/250] Installing libheif-0:1.23.7-1 100% | 128.7 MiB/s |   2.3 MiB |  00m00s
+[ 87/250] Installing libXau-0:1.0.12-3. 100% |  36.4 MiB/s |  74.5 KiB |  00m00s
+[ 88/250] Installing libxcb-0:1.17.0-6. 100% |  67.5 MiB/s |   1.1 MiB |  00m00s
+[ 89/250] Installing libX11-0:1.8.13-1. 100% | 160.2 MiB/s |   1.3 MiB |  00m00s
+[ 90/250] Installing libXext-0:1.3.6-4. 100% |  44.5 MiB/s |  91.2 KiB |  00m00s
+[ 91/250] Installing libXrender-0:0.9.1 100% |  46.2 MiB/s |  47.3 KiB |  00m00s
+[ 92/250] Installing mesa-libgbm-0:25.3 100% |  20.0 MiB/s |  20.5 KiB |  00m00s
+[ 93/250] Installing mesa-dri-drivers-0 100% | 225.0 MiB/s |  48.8 MiB |  00m00s
+[ 94/250] Installing libXft-0:2.3.8-9.f 100% |  81.0 MiB/s | 165.9 KiB |  00m00s
+[ 95/250] Installing libvdpau-0:1.5-10. 100% |  10.9 MiB/s |  22.4 KiB |  00m00s
+[ 96/250] Installing libXxf86vm-0:1.1.6 100% |  25.9 MiB/s |  26.5 KiB |  00m00s
+[ 97/250] Installing mesa-libGL-0:25.3. 100% |  93.4 MiB/s | 286.9 KiB |  00m00s
+[ 98/250] Installing libglvnd-glx-1:1.7 100% | 147.1 MiB/s | 602.6 KiB |  00m00s
+[ 99/250] Installing libXfixes-0:6.0.1- 100% |  26.9 MiB/s |  27.6 KiB |  00m00s
+[100/250] Installing libva-0:2.22.0-6.f 100% |  81.4 MiB/s | 333.4 KiB |  00m00s
+[101/250] Installing libavutil-free-0:7 100% | 153.6 MiB/s | 943.7 KiB |  00m00s
+[102/250] Installing libswresample-free 100% |  72.5 MiB/s | 148.5 KiB |  00m00s
+[103/250] Installing pixman-0:0.46.2-2. 100% | 139.0 MiB/s | 711.4 KiB |  00m00s
+[104/250] Installing lzo-0:2.10-15.fc43 100% |  88.1 MiB/s | 180.5 KiB |  00m00s
+[105/250] Installing cairo-0:1.18.6-1.f 100% | 177.7 MiB/s |   1.8 MiB |  00m00s
+[106/250] Installing cairo-gobject-0:1. 100% |  31.1 MiB/s |  31.8 KiB |  00m00s
+[107/250] Installing pango-0:1.57.1-1.f 100% |  41.9 MiB/s |   1.0 MiB |  00m00s
+[108/250] Installing bubblewrap-0:0.12. 100% |   8.2 MiB/s | 142.1 KiB |  00m00s
+[109/250] Installing gdk-pixbuf2-0:2.44 100% | 114.7 MiB/s |   2.5 MiB |  00m00s
+[110/250] Installing librsvg2-0:2.61.5- 100% | 199.6 MiB/s |   5.0 MiB |  00m00s
+[111/250] Installing glycin-loaders-0:2 100% | 240.3 MiB/s |  12.7 MiB |  00m00s
+[112/250] Installing glycin-libs-0:2.0. 100% | 201.9 MiB/s |   4.2 MiB |  00m00s
+[113/250] Installing libavcodec-free-0: 100% | 172.3 MiB/s |   9.8 MiB |  00m00s
+[114/250] Installing groff-base-0:1.23. 100% |  64.1 MiB/s |   3.8 MiB |  00m00s
+[115/250] Installing ncurses-0:6.5-7.20 100% |  30.1 MiB/s | 616.4 KiB |  00m00s
+[116/250] Installing perl-Digest-0:1.20 100% |  36.2 MiB/s |  37.1 KiB |  00m00s
+[117/250] Installing perl-FileHandle-0: 100% |   9.6 MiB/s |   9.8 KiB |  00m00s
+[118/250] Installing perl-B-0:1.89-524. 100% | 123.2 MiB/s | 504.6 KiB |  00m00s
+[119/250] Installing perl-Digest-MD5-0: 100% |  30.1 MiB/s |  61.6 KiB |  00m00s
+[120/250] Installing perl-libnet-0:3.16 100% |  73.0 MiB/s | 298.8 KiB |  00m00s
+[121/250] Installing perl-Data-Dumper-0 100% |  57.3 MiB/s | 117.4 KiB |  00m00s
+[122/250] Installing perl-Unicode-Norma 100% | 159.0 MiB/s | 488.4 KiB |  00m00s
+[123/250] Installing perl-MIME-Base32-0 100% |  15.7 MiB/s |  32.2 KiB |  00m00s
+[124/250] Installing perl-URI-0:5.36-1. 100% |  31.4 MiB/s | 289.5 KiB |  00m00s
+[125/250] Installing perl-IO-Socket-IP- 100% |  99.8 MiB/s | 102.2 KiB |  00m00s
+[126/250] Installing perl-AutoLoader-0: 100% |  20.5 MiB/s |  21.0 KiB |  00m00s
+[127/250] Installing perl-IO-Socket-SSL 100% | 175.4 MiB/s | 718.6 KiB |  00m00s
+[128/250] Installing perl-locale-0:1.13 100% |   6.4 MiB/s |   6.5 KiB |  00m00s
+[129/250] Installing perl-Net-SSLeay-0: 100% | 113.2 MiB/s |   1.4 MiB |  00m00s
+[130/250] Installing perl-Pod-Escapes-1 100% |  25.3 MiB/s |  25.9 KiB |  00m00s
+[131/250] Installing perl-File-Path-0:2 100% |  63.0 MiB/s |  64.5 KiB |  00m00s
+[132/250] Installing perl-Time-Local-2: 100% |  68.9 MiB/s |  70.6 KiB |  00m00s
+[133/250] Installing perl-Time-HiRes-4: 100% |  57.5 MiB/s | 117.8 KiB |  00m00s
+[134/250] Installing perl-if-0:0.61.000 100% |   6.1 MiB/s |   6.2 KiB |  00m00s
+[135/250] Installing perl-Text-Tabs+Wra 100% |  23.3 MiB/s |  23.9 KiB |  00m00s
+[136/250] Installing perl-File-Temp-1:0 100% |  80.1 MiB/s | 164.1 KiB |  00m00s
+[137/250] Installing perl-HTTP-Tiny-0:0 100% |  80.3 MiB/s | 164.5 KiB |  00m00s
+[138/250] Installing perl-Class-Struct- 100% |  25.3 MiB/s |  25.9 KiB |  00m00s
+[139/250] Installing perl-IPC-Open3-0:1 100% |  27.8 MiB/s |  28.5 KiB |  00m00s
+[140/250] Installing perl-POSIX-0:2.23- 100% |  75.1 MiB/s | 230.7 KiB |  00m00s
+[141/250] Installing perl-Pod-Simple-1: 100% |  93.6 MiB/s | 574.9 KiB |  00m00s
+[142/250] Installing perl-Term-Cap-0:1. 100% |  29.9 MiB/s |  30.6 KiB |  00m00s
+[143/250] Installing perl-Term-ANSIColo 100% |  96.9 MiB/s |  99.2 KiB |  00m00s
+[144/250] Installing perl-Pod-Perldoc-0 100% |   9.2 MiB/s | 169.2 KiB |  00m00s
+[145/250] Installing perl-podlators-1:6 100% |  18.5 MiB/s | 321.7 KiB |  00m00s
+[146/250] Installing perl-File-stat-0:1 100% |  12.8 MiB/s |  13.1 KiB |  00m00s
+[147/250] Installing perl-SelectSaver-0 100% |   2.6 MiB/s |   2.6 KiB |  00m00s
+[148/250] Installing perl-Socket-4:2.04 100% |  60.4 MiB/s | 123.8 KiB |  00m00s
+[149/250] Installing perl-Symbol-0:1.09 100% |   7.1 MiB/s |   7.3 KiB |  00m00s
+[150/250] Installing perl-Pod-Usage-4:2 100% |   5.0 MiB/s |  87.9 KiB |  00m00s
+[151/250] Installing perl-IO-0:1.55-524 100% |  49.3 MiB/s | 151.4 KiB |  00m00s
+[152/250] Installing perl-overloading-0 100% |   5.4 MiB/s |   5.6 KiB |  00m00s
+[153/250] Installing perl-mro-0:1.29-52 100% |  41.5 MiB/s |  42.5 KiB |  00m00s
+[154/250] Installing perl-base-0:2.27-5 100% |  12.7 MiB/s |  13.0 KiB |  00m00s
+[155/250] Installing perl-Fcntl-0:1.20- 100% |  48.5 MiB/s |  49.7 KiB |  00m00s
+[156/250] Installing perl-Text-ParseWor 100% |  14.2 MiB/s |  14.6 KiB |  00m00s
+[157/250] Installing perl-Getopt-Long-1 100% |  71.9 MiB/s | 147.2 KiB |  00m00s
+[158/250] Installing perl-Storable-1:3. 100% | 113.7 MiB/s | 232.8 KiB |  00m00s
+[159/250] Installing perl-overload-0:1. 100% |  70.3 MiB/s |  72.0 KiB |  00m00s
+[160/250] Installing perl-Getopt-Std-0: 100% |  11.5 MiB/s |  11.8 KiB |  00m00s
+[161/250] Installing perl-vars-0:1.05-5 100% |   4.2 MiB/s |   4.3 KiB |  00m00s
+[162/250] Installing perl-MIME-Base64-0 100% |  21.6 MiB/s |  44.3 KiB |  00m00s
+[163/250] Installing perl-File-Basename 100% |  14.3 MiB/s |  14.6 KiB |  00m00s
+[164/250] Installing perl-Errno-0:1.38- 100% |   8.6 MiB/s |   8.8 KiB |  00m00s
+[165/250] Installing perl-parent-1:0.24 100% |  10.7 MiB/s |  11.0 KiB |  00m00s
+[166/250] Installing perl-constant-0:1. 100% |  26.7 MiB/s |  27.4 KiB |  00m00s
+[167/250] Installing perl-Scalar-List-U 100% |  36.3 MiB/s | 148.7 KiB |  00m00s
+[168/250] Installing perl-Encode-4:3.21 100% | 111.8 MiB/s |   4.7 MiB |  00m00s
+[169/250] Installing perl-DynaLoader-0: 100% |  31.7 MiB/s |  32.5 KiB |  00m00s
+[170/250] Installing perl-PathTools-0:3 100% |  60.1 MiB/s | 184.6 KiB |  00m00s
+[171/250] Installing perl-Exporter-0:5. 100% |  54.3 MiB/s |  55.6 KiB |  00m00s
+[172/250] Installing perl-Carp-0:1.54-5 100% |  15.5 MiB/s |  47.7 KiB |  00m00s
+[173/250] Installing perl-libs-4:5.42.3 100% |  99.6 MiB/s |  11.6 MiB |  00m00s
+[174/250] Installing perl-interpreter-4 100% |   4.4 MiB/s | 120.5 KiB |  00m00s
+[175/250] Installing devscripts-checkba 100% |   3.5 MiB/s |  53.8 KiB |  00m00s
+[176/250] Installing libpfm-0:4.14.1-2. 100% | 236.8 MiB/s |   2.4 MiB |  00m00s
+[177/250] Installing elfutils-0:0.197-1 100% |  94.6 MiB/s |   3.1 MiB |  00m00s
+[178/250] Installing json-glib-0:1.10.8 100% | 147.6 MiB/s | 604.4 KiB |  00m00s
+[179/250] Installing libappstream-glib- 100% |  64.1 MiB/s |   1.4 MiB |  00m00s
+[180/250] Installing python-pip-wheel-0 100% | 249.2 MiB/s |   1.2 MiB |  00m00s
+[181/250] Installing rust-srpm-macros-0 100% |   6.2 MiB/s |   6.4 KiB |  00m00s
+[182/250] Installing qt6-srpm-macros-0: 100% |   0.0   B/s | 748.0   B |  00m00s
+[183/250] Installing qt5-srpm-macros-0: 100% |   0.0   B/s | 776.0   B |  00m00s
+[184/250] Installing package-notes-srpm 100% |   2.0 MiB/s |   2.1 KiB |  00m00s
+[185/250] Installing gnat-srpm-macros-0 100% |   1.2 MiB/s |   1.3 KiB |  00m00s
+[186/250] Installing add-determinism-0: 100% |  85.3 MiB/s |   2.3 MiB |  00m00s
+[187/250] Installing build-reproducibil 100% |   0.0   B/s |   1.0 KiB |  00m00s
+[188/250] Installing libpkgconf-0:2.3.0 100% |  77.4 MiB/s |  79.2 KiB |  00m00s
+[189/250] Installing pkgconf-0:2.3.0-3. 100% |   5.6 MiB/s |  91.0 KiB |  00m00s
+[190/250] Installing pkgconf-m4-0:2.3.0 100% |  14.5 MiB/s |  14.8 KiB |  00m00s
+[191/250] Installing pkgconf-pkg-config 100% | 118.2 KiB/s |   1.8 KiB |  00m00s
+[192/250] Installing zig-srpm-macros-0: 100% |   1.6 MiB/s |   1.7 KiB |  00m00s
+[193/250] Installing tree-sitter-srpm-m 100% |   9.1 MiB/s |   9.3 KiB |  00m00s
+[194/250] Installing perl-srpm-macros-0 100% |   0.0   B/s |   1.1 KiB |  00m00s
+[195/250] Installing openblas-srpm-macr 100% |   0.0   B/s | 392.0   B |  00m00s
+[196/250] Installing ocaml-srpm-macros- 100% |   0.0   B/s |   2.1 KiB |  00m00s
+[197/250] Installing lua-srpm-macros-0: 100% |   1.9 MiB/s |   1.9 KiB |  00m00s
+[198/250] Installing kernel-srpm-macros 100% |   2.3 MiB/s |   2.3 KiB |  00m00s
+[199/250] Installing java-srpm-macros-0 100% |   0.0   B/s |   1.1 KiB |  00m00s
+[200/250] Installing ghc-srpm-macros-0: 100% |   0.0   B/s |   1.0 KiB |  00m00s
+[201/250] Installing gap-srpm-macros-0: 100% |   2.6 MiB/s |   2.7 KiB |  00m00s
+[202/250] Installing fpc-srpm-macros-0: 100% |   0.0   B/s | 420.0   B |  00m00s
+[203/250] Installing filesystem-srpm-ma 100% |  38.0 MiB/s |  38.9 KiB |  00m00s
+[204/250] Installing efi-srpm-macros-0: 100% |  40.2 MiB/s |  41.1 KiB |  00m00s
+[205/250] Installing ansible-srpm-macro 100% |  35.4 MiB/s |  36.2 KiB |  00m00s
+[206/250] Installing gnome-srpm-macros- 100% |   4.0 MiB/s |   4.1 KiB |  00m00s
+[207/250] Installing cmake-srpm-macros- 100% |   0.0   B/s | 804.0   B |  00m00s
+[208/250] Installing gpgverify-0:2.2-3. 100% |   9.2 MiB/s |   9.4 KiB |  00m00s
+[209/250] Installing dash-0:0.5.13.6-1. 100% |   6.9 MiB/s | 177.2 KiB |  00m00s
+[210/250] Installing jansson-0:2.14-3.f 100% |  29.4 MiB/s |  90.5 KiB |  00m00s
+[211/250] Installing binutils-0:2.45.1- 100% | 279.4 MiB/s |  27.4 MiB |  00m00s
+[212/250] Installing debugedit-0:5.2-3. 100% |  10.6 MiB/s | 217.3 KiB |  00m00s
+[213/250] Installing mpdecimal-0:4.0.1- 100% |  21.4 MiB/s | 218.8 KiB |  00m00s
+[214/250] Installing python3-libs-0:3.1 100% | 118.3 MiB/s |  44.0 MiB |  00m00s
+[215/250] Installing python3-0:3.14.10- 100% |   1.9 MiB/s |  30.4 KiB |  00m00s
+[216/250] Installing python3-enchant-0: 100% |  56.4 MiB/s | 404.3 KiB |  00m00s
+[217/250] Installing python3-packaging- 100% |  67.3 MiB/s | 619.9 KiB |  00m00s
+[218/250] Installing python3-tomli-w-0: 100% |  12.5 MiB/s |  38.3 KiB |  00m00s
+[219/250] Installing python3-zstandard- 100% | 164.0 MiB/s |   2.3 MiB |  00m00s
+[220/250] Installing python3-rpm-0:6.0. 100% |  59.6 MiB/s | 183.0 KiB |  00m00s
+[221/250] Installing python3-file-magic 100% |  15.1 MiB/s |  30.8 KiB |  00m00s
+[222/250] Installing python3-six-0:1.17 100% |  58.7 MiB/s | 120.3 KiB |  00m00s
+[223/250] Installing python3-construct- 100% | 125.3 MiB/s |   1.0 MiB |  00m00s
+[224/250] Installing python3-pybeam-0:0 100% |  10.4 MiB/s |  53.1 KiB |  00m00s
+[225/250] Installing python3-pyxdg-0:0. 100% |  66.9 MiB/s | 479.6 KiB |  00m00s
+[226/250] Installing ed-0:1.22.2-1.fc43 100% |   8.6 MiB/s | 150.4 KiB |  00m00s
+[227/250] Installing patch-0:2.8-2.fc43 100% |  12.9 MiB/s | 224.3 KiB |  00m00s
+[228/250] Installing diffutils-0:3.12-3 100% |  78.1 MiB/s |   1.6 MiB |  00m00s
+[229/250] Installing cpio-0:2.15-6.fc43 100% |  61.1 MiB/s |   1.1 MiB |  00m00s
+[230/250] Installing rpm-build-0:6.0.2- 100% |  13.7 MiB/s | 295.6 KiB |  00m00s
+[231/250] Installing pyproject-srpm-mac 100% |   3.9 MiB/s |   4.0 KiB |  00m00s
+[232/250] Installing redhat-rpm-config- 100% |  36.9 MiB/s | 189.1 KiB |  00m00s
+[233/250] Installing forge-srpm-macros- 100% |  39.3 MiB/s |  40.3 KiB |  00m00s
+[234/250] Installing fonts-srpm-macros- 100% |  55.7 MiB/s |  57.0 KiB |  00m00s
+[235/250] Installing go-srpm-macros-0:3 100% |  61.6 MiB/s |  63.0 KiB |  00m00s
+[236/250] Installing python-srpm-macros 100% |  25.8 MiB/s |  52.8 KiB |  00m00s
+[237/250] Installing emacs-filesystem-1 100% | 531.2 KiB/s | 544.0   B |  00m00s
+[238/250] Installing desktop-file-utils 100% |  12.1 MiB/s | 222.2 KiB |  00m00s
+[239/250] Installing rpmlint-0:2.8.0-2. 100% |  36.0 MiB/s |   1.3 MiB |  00m00s
+[240/250] Installing rpmlint-fedora-lic 100% |  24.3 MiB/s |  24.9 KiB |  00m00s
+[241/250] Installing python-unversioned 100% |  27.6 KiB/s | 424.0   B |  00m00s
+[242/250] Installing perl-NDBM_File-0:1 100% |  14.4 MiB/s |  29.5 KiB |  00m00s
+[243/250] Installing libheif-ffmpeg-0:1 100% |  31.9 MiB/s |  32.7 KiB |  00m00s
+[244/250] Installing intel-vpl-gpu-rt-0 100% | 209.2 MiB/s |  11.7 MiB |  00m00s
+[245/250] Installing intel-mediasdk-0:2 100% | 252.1 MiB/s |  22.4 MiB |  00m00s
+[246/250] Installing hunspell-en-0:0.20 100% | 154.7 MiB/s |   1.1 MiB |  00m00s
+[247/250] Installing mesa-va-drivers-0: 100% | 320.3 KiB/s | 984.0   B |  00m00s
+[248/250] Installing glibc-gconv-extra- 100% |  88.8 MiB/s |   7.3 MiB |  00m00s
+[249/250] Removing elfutils-libs-0:0.19 100% |   5.9 KiB/s |  12.0   B |  00m00s
+[250/250] Removing elfutils-libelf-0:0. 100% |  36.0   B/s |  16.0   B |  00m00s
+Complete!
+============================ rpmlint session starts ============================
+rpmlint: 2.8.0
+configuration:
+    /usr/lib/python3.14/site-packages/rpmlint/configdefaults.toml
+    /etc/xdg/rpmlint/fedora-spdx-licenses.toml
+    /etc/xdg/rpmlint/fedora.toml
+    /etc/xdg/rpmlint/scoring.toml
+    /etc/xdg/rpmlint/users-groups.toml
+    /etc/xdg/rpmlint/warn-on-functions.toml
+checks: 32, packages: 2
+
+ 2 packages and 0 specfiles checked; 0 errors, 0 warnings, 8 filtered, 0 badness; has taken 0.1 s 

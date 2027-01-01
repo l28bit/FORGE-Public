@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+
+if [ "$1" = "purge" ] || [ "$1" = "remove" ]; then
+  rm -rf /usr/share/forge-ref/lib/forge_ref/__pycache__
+  rmdir /usr/share/forge-ref/lib/forge_ref 2>/dev/null || true
+  rmdir /usr/share/forge-ref/lib 2>/dev/null || true
+  rmdir /usr/share/forge-ref 2>/dev/null || true
+fi
+
+exit 0

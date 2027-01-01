@@ -1,0 +1,8 @@
+{"suite":"nix","name":"flake-check","status":"PASSED","detail":"nixos/nix container"}
+{"suite":"nix","name":"flake-build","status":"PASSED","detail":"packages.x86_64-linux.default"}
+{"suite":"nix","name":"runtime-health","status":"PASSED","detail":"nix store binary health/validate"}
+{"suite":"nix","name":"aarch64-uname","status":"PASSED","detail":"qemu-backed nixos/nix container reported aarch64"}
+{"suite":"nix","name":"aarch64-flake-check","status":"PASSED","detail":"nix flake check path:/tmp/forge-src on aarch64-linux"}
+{"suite":"nix","name":"aarch64-flake-build","status":"PASSED","detail":"packages.aarch64-linux.default"}
+{"suite":"nix","name":"aarch64-runtime-health","status":"PASSED","detail":"nix store binary version/validate/health"}
+{"suite":"nix","name":"x86_64-rerun","status":"PASSED","detail":"2026-12-31 nixos/nix container reported uname=x86_64; flake check, build, and runtime health passed"}

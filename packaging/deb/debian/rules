@@ -1,0 +1,28 @@
+#!/usr/bin/make -f
+
+export PYTHONDONTWRITEBYTECODE=1
+export FORGE_REF_ALLOW_SOURCE=1
+export SOURCE_DATE_EPOCH ?= 1700000000
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	make build PYTHON=python3
+
+override_dh_auto_test:
+	make check PYTHON=python3
+
+override_dh_auto_install:
+	make install DESTDIR=debian/forge-ref PREFIX=/usr SYSCONFDIR=/etc/forge-ref
+
+override_dh_installdocs:
+	dh_installdocs README.md
+
+override_dh_compress:
+	dh_compress -X.py
+
+# debhelper auto-registers /etc files as conffiles; keep a single entry.
+override_dh_installdeb:
+	dh_installdeb
+	printf '%s\n' '/etc/forge-ref/config.ini' > debian/forge-ref/DEBIAN/conffiles

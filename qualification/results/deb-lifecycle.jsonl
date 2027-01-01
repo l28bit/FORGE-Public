@@ -1,0 +1,16 @@
+{"suite": "deb-lifecycle", "name": "clean-install", "status": "PASSED", "detail": "installed /work/dist/deb/forge-ref_1.0.0-1_all.deb", "ts": 1798740817}
+{"suite": "deb-lifecycle", "name": "cli-version", "status": "PASSED", "detail": "1.0.0", "ts": 1798740817}
+{"suite": "deb-lifecycle", "name": "config-validate", "status": "PASSED", "detail": "config accepted", "ts": 1798740817}
+{"suite": "deb-lifecycle", "name": "cli-health", "status": "PASSED", "detail": "healthy", "ts": 1798740817}
+{"suite": "deb-lifecycle", "name": "file-ownership", "status": "PASSED", "detail": "root:root 755", "ts": 1798740817}
+{"suite": "deb-lifecycle", "name": "config-permissions", "status": "PASSED", "detail": "root:root 644", "ts": 1798740817}
+{"suite": "deb-lifecycle", "name": "upgrade", "status": "PASSED", "detail": "1.0.0 -> 1.1.0", "ts": 1798740818}
+{"suite": "deb-lifecycle", "name": "config-preservation", "status": "PASSED", "detail": "conffile kept local edit", "ts": 1798740818}
+{"suite": "deb-lifecycle", "name": "repeated-install", "status": "PASSED", "detail": "reinstall succeeded", "ts": 1798740818}
+{"suite": "deb-lifecycle", "name": "downgrade", "status": "PASSED", "detail": "1.1.0 -> 1.0.0", "ts": 1798740818}
+{"suite": "deb-lifecycle", "name": "corrupted-package", "status": "PASSED", "detail": "truncated DEB rejected", "ts": 1798740818}
+{"suite": "deb-lifecycle", "name": "remove", "status": "PASSED", "detail": "package removed", "ts": 1798740818}
+{"suite": "deb-lifecycle", "name": "purge", "status": "PASSED", "detail": "config purged", "ts": 1798740818}
+{"suite": "deb-lifecycle", "name": "unrelated-files", "status": "PASSED", "detail": "sentinel preserved", "ts": 1798740819}
+{"suite": "deb-lifecycle", "name": "dpkg-integrity", "status": "PASSED", "detail": "dpkg --audit clean", "ts": 1798740819}
+{"suite": "deb-lifecycle", "name": "suite-complete", "status": "PASSED", "detail": "deb lifecycle finished", "ts": 1798740819}

@@ -1,0 +1,32 @@
+---
+pid: 39244
+cwd: "<local-qualification-workspace>"
+command: "podman run --rm --arch arm64 -v <local-qualification-workspace>:/work -w /work docker.io/nixos/nix:latest bash /work/qualification/work/nix-aarch64.sh"
+title: "Retry QEMU aarch64 Nix flake check and build"
+status: failed   
+started_at: 2026-12-30T23:01:52.703Z
+running_for_ms: 386532   
+---
+uname=aarch64
+nix=nix (Nix) 2.36.1
+evaluating flake...
+checking flake output 'packages'...
+copying path '/nix/store/lc5bxq4vsgpjjc7i9phdm8s0bxjz0drm-source' from 'https://cache.nixos.org'...
+checking derivation packages.aarch64-linux.default...
+derivation evaluated to /nix/store/xzb75cx5p82zbfp5xq9v1b073mbq6yj8-forge-ref-1.0.0.drv
+checking flake output 'checks'...
+checking derivation checks.aarch64-linux.package...
+derivation evaluated to /nix/store/xzb75cx5p82zbfp5xq9v1b073mbq6yj8-forge-ref-1.0.0.drv
+checking derivation checks.aarch64-linux.unit...
+derivation evaluated to /nix/store/w9c1w6063g9yg1kb7sqrbjyjx9hpvqz6-forge-ref-unit-1.0.0.drv
+checking flake output 'devShells'...
+checking derivation devShells.aarch64-linux.default...
+derivation evaluated to /nix/store/xp7ab3mrzfgla1qnyhs4pcx632bh48gl-nix-shell.drv
+disabling binary cache 'https://cache.nixos.org' for 60 seconds
+error: unable to download 'https://cache.nixos.org/wbn993knbhslwpr33r6lyvjyb88hkadx.narinfo': Timeout was reached (28) Operation too slow. Less than 1 bytes/sec transferred the last 300 seconds
+
+---
+exit_code: 1
+elapsed_ms: 386532
+ended_at: 2026-12-30T23:08:19.236Z
+---

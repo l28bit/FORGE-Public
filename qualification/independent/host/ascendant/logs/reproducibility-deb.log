@@ -1,0 +1,55 @@
+debconf: delaying package configuration, since apt-utils is not installed
+[forge] wrote /work/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] wrote /work/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] building DEB 1.0.0
+[forge] wrote /work/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] using debhelper rules
+ dpkg-source --before-build .
+ debian/rules clean
+ debian/rules binary
+INVALID: missing required keys: health_token, log_level
+ dpkg-genbuildinfo --build=binary -O../forge-ref_1.0.0-1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../forge-ref_1.0.0-1_amd64.changes
+ dpkg-source --after-build .
+[forge] DEB artifacts:
+[forge] building DEB 1.0.0
+[forge] wrote /work/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] using debhelper rules
+ dpkg-source --before-build .
+ debian/rules clean
+ debian/rules binary
+INVALID: missing required keys: health_token, log_level
+ dpkg-genbuildinfo --build=binary -O../forge-ref_1.0.0-1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../forge-ref_1.0.0-1_amd64.changes
+ dpkg-source --after-build .
+[forge] DEB artifacts:
+{
+  "recorded_at": "2026-12-31T21:11:26Z",
+  "source_date_epoch": 1700000000,
+  "unsigned": true,
+  "note": "These hashes are unsigned build outputs. Cryptographic signing mutates package bytes and is reported separately.",
+  "results": [
+    {
+      "format": "source-archive",
+      "status": "MATCH",
+      "build_a": "f36385dc8194a63fa7fc346ac99fedc373b23969721a224518b59eaf451e627b",
+      "build_b": "f36385dc8194a63fa7fc346ac99fedc373b23969721a224518b59eaf451e627b"
+    },
+    {
+      "format": "rpm-binary",
+      "status": "SKIPPED",
+      "reason": "toolchain not available on this host"
+    },
+    {
+      "format": "rpm-source",
+      "status": "SKIPPED",
+      "reason": "toolchain not available on this host"
+    },
+    {
+      "format": "deb",
+      "status": "MATCH",
+      "build_a": "421f1302497127069840cb02ec488c7e2303729f7de7004bfe138e799e479ac0",
+      "build_b": "421f1302497127069840cb02ec488c7e2303729f7de7004bfe138e799e479ac0"
+    }
+  ]
+}

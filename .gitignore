@@ -1,0 +1,61 @@
+# Build outputs
+/dist/
+/build/
+/out/
+/artifacts/
+*.rpm
+*.deb
+*.dsc
+*.changes
+*.buildinfo
+*.tar.gz
+*.tar.xz
+*.src.rpm
+
+# Local repositories generated during qualification
+/repos/rpm/
+/repos/apt/
+/repos/work/
+
+# Ephemeral signing material — never commit private keys
+/keys/
+/secrets/
+*.sec
+*.sec.asc
+secring.*
+*.gpg
+!packaging/keys/*.pub
+!packaging/keys/*.asc
+
+# Qualification scratch
+/qualification/work/
+/qualification/tmp/
+*.log
+!docs/**/*.md
+!qualification/logs/*.log
+!qualification/independent/**/*.log
+!qualification/independent/**/*.txt
+!qualification/independent/**/*.json
+!qualification/independent/**/*.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Nix
+/result
+/result-*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local env
+.env
+.env.*

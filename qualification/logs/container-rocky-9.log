@@ -1,0 +1,13 @@
+warning: dist/rpm/forge-ref-1.0.0-1.noarch.rpm: Header V4 RSA/SHA512 Signature, key ID f437a61c: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.0.0-1                     ########################################
+VALID: /etc/forge-ref/config.ini
+warning: dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header V4 RSA/SHA512 Signature, key ID f437a61c: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.1.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.0.0-1                     ########################################

@@ -1,0 +1,49 @@
+warning: Could not set GPG_TTY to stdin: Inappropriate ioctl for device
+<independent-qualification-workspace>/src/dist/rpm/forge-ref-1.0.0-1.noarch.rpm:
+warning: Could not set GPG_TTY to stdin: Inappropriate ioctl for device
+<independent-qualification-workspace>/src/dist/rpm/forge-ref-1.0.0-1.src.rpm:
+warning: Could not set GPG_TTY to stdin: Inappropriate ioctl for device
+<independent-qualification-workspace>/src/dist/rpm/forge-ref-1.1.0-1.noarch.rpm:
+warning: Could not set GPG_TTY to stdin: Inappropriate ioctl for device
+<independent-qualification-workspace>/src/dist/rpm/forge-ref-1.1.0-1.src.rpm:
+gpg: Signature made Thu Dec 31 14:59:27 2026 CST
+gpg:                using RSA key 43B7AA644BC33E8A942A27C676EF0F8F97BE49E0
+gpg:                issuer "forge-qualification@localhost"
+gpg: checking the trustdb
+gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
+gpg: next trustdb check due at 2027-01-30
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [ultimate]
+gpg: Signature made Thu Dec 31 14:59:27 2026 CST
+gpg:                using RSA key 43B7AA644BC33E8A942A27C676EF0F8F97BE49E0
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [ultimate]
+gpg: Signature made Thu Dec 31 14:59:27 2026 CST
+gpg:                using RSA key 43B7AA644BC33E8A942A27C676EF0F8F97BE49E0
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [ultimate]
+gpg: Signature made Thu Dec 31 14:59:27 2026 CST
+gpg:                using RSA key 43B7AA644BC33E8A942A27C676EF0F8F97BE49E0
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [ultimate]
+gpg: Signature made Thu Dec 31 14:59:27 2026 CST
+gpg:                using RSA key 43B7AA644BC33E8A942A27C676EF0F8F97BE49E0
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [ultimate]
+gpg: Signature made Thu Dec 31 14:59:27 2026 CST
+gpg:                using RSA key 43B7AA644BC33E8A942A27C676EF0F8F97BE49E0
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [ultimate]
+gpg: Signature made Thu Dec 31 14:59:27 2026 CST
+gpg:                using RSA key 43B7AA644BC33E8A942A27C676EF0F8F97BE49E0
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [ultimate]
+gpg: Signature made Thu Dec 31 14:59:27 2026 CST
+gpg:                using RSA key 43B7AA644BC33E8A942A27C676EF0F8F97BE49E0
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [ultimate]
+gpg: Signature made Thu Dec 31 14:59:27 2026 CST
+gpg:                using RSA key 43B7AA644BC33E8A942A27C676EF0F8F97BE49E0
+gpg:                issuer "forge-qualification@localhost"
+gpg: Good signature from "FORGE Qualification Test Key <forge-qualification@localhost>" [ultimate]
+[forge] signed artifacts and checksums

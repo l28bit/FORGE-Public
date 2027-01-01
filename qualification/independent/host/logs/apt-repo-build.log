@@ -1,0 +1,13 @@
+debconf: delaying package configuration, since apt-utils is not installed
+gpg: keybox '/var/tmp/forge-qualification-gnupg/pubring.kbx' created
+gpg: /var/tmp/forge-qualification-gnupg/trustdb.gpg: trustdb created
+gpg: key 76EF0F8F97BE49E0: public key "FORGE Qualification Test Key <forge-qualification@localhost>" imported
+gpg: key 76EF0F8F97BE49E0: secret key imported
+gpg: Total number processed: 1
+gpg:               imported: 1
+gpg:       secret keys read: 1
+gpg:   secret keys imported: 1
+gpg: key 76EF0F8F97BE49E0: "FORGE Qualification Test Key <forge-qualification@localhost>" not changed
+gpg: Total number processed: 1
+gpg:              unchanged: 1
+[forge] APT repository ready at /work/repos/apt

@@ -1,0 +1,62 @@
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=<independent-qualification-workspace>/src/config/config.ini \
+	PYTHONPATH=<independent-qualification-workspace>/src/src python3 src/bin/forge-ref version
+1.0.0
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=<independent-qualification-workspace>/src/config/config.ini \
+	PYTHONPATH=<independent-qualification-workspace>/src/src python3 src/bin/forge-ref validate
+VALID: <independent-qualification-workspace>/src/config/config.ini
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=<independent-qualification-workspace>/src/config/config.ini \
+	PYTHONPATH=<independent-qualification-workspace>/src/src python3 src/bin/forge-ref health
+{
+  "application": "forge-ref",
+  "checks": [
+    {
+      "detail": "1.0.0",
+      "name": "version_present",
+      "ok": true
+    },
+    {
+      "detail": "<independent-qualification-workspace>/src/config/config.ini",
+      "name": "config_valid",
+      "ok": true
+    },
+    {
+      "detail": "<independent-qualification-workspace>/src/src/bin/forge-ref",
+      "name": "cli_present",
+      "ok": true
+    }
+  ],
+  "config_sha256": "463e135a7cfd56d82b4661caaaf6adc4015df3244948a00c200370f122da99f2",
+  "environment": "qualification",
+  "schema": 1,
+  "status": "healthy",
+  "version": "1.0.0"
+}
+PYTHONPATH=<independent-qualification-workspace>/src/src python3 tests/unit/run_unit_tests.py
+INVALID: missing required keys: health_token, log_level
+PASS test_version_matches_version_file
+1.0.0
+PASS test_cli_version
+VALID: <independent-qualification-workspace>/src/config/config.ini
+PASS test_validate_ok
+PASS test_health_is_deterministic
+PASS test_invalid_config
+usage: forge-ref [-h] [--version] [--config CONFIG]
+                 {version,validate,health,self-test,show-config} ...
+
+FORGE reference application for Linux packaging qualification.
+
+positional arguments:
+  {version,validate,health,self-test,show-config}
+    version             print the application version
+    validate            validate configuration
+    health              run deterministic health checks
+    self-test           alias for health
+    show-config         print validated configuration as JSON
+
+options:
+  -h, --help            show this help message and exit
+  --version             print version and exit
+  --config CONFIG       configuration file path (default: /etc/forge-
+                        ref/config.ini)
+PASS test_missing_command_is_usage_error
+6 passed, 0 failed, 6 total

@@ -1,0 +1,69 @@
+=== Host independent qualification 2026-12-31T20:58:59Z ===
+qualification-host
+Linux qualification-host 5.14.0-741.38.1.el9_9.x86_64 #1 SMP PREEMPT_DYNAMIC Tue Dec 22 14:55:09 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+NAME="Rocky Linux"
+VERSION="9.9 (Blue Onyx)"
+RELEASE_TYPE="stable"
+ID="rocky"
+ID_LIKE="rhel centos fedora"
+VERSION_ID="9.9"
+PLATFORM_ID="platform:el9"
+PRETTY_NAME="Rocky Linux 9.9 (Blue Onyx)"
+ANSI_COLOR="0;32"
+LOGO="fedora-logo-icon"
+CPE_NAME="cpe:/o:rocky:rocky:9::baseos"
+HOME_URL="https://rockylinux.org/"
+VENDOR_NAME="RESF"
+VENDOR_URL="https://resf.org/"
+BUG_REPORT_URL="https://bugs.rockylinux.org/"
+SUPPORT_END="2032-05-31"
+ROCKY_SUPPORT_PRODUCT="Rocky-Linux-9"
+ROCKY_SUPPORT_PRODUCT_VERSION="9.9"
+REDHAT_SUPPORT_PRODUCT="Rocky Linux"
+REDHAT_SUPPORT_PRODUCT_VERSION="9.9"
+commit=0432c52ffadf8ca54da96992d7db7fc9b6e6daa0
+hostname=qualification-host
+uname=Linux qualification-host 5.14.0-741.38.1.el9_9.x86_64 #1 SMP PREEMPT_DYNAMIC Tue Dec 22 14:55:09 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+os=Rocky Linux 9.9 (Blue Onyx)
+arch=x86_64
+kvm=present
+qemu_kvm=present
+virsh=/usr/bin/virsh
+podman=podman version 5.8.2
+rpmbuild=RPM version 4.16.1.3
+PASSED host-inventory: Rocky Linux x86_64 inventory recorded
+PASSED unit-tests: 6/6
+PASSED rpm-build: built 1.0.0 and 1.1.0 RPMs
+PASSED test-keys: ephemeral qualification key generated
+PASSED deb-build: built 1.0.0 and 1.1.0 DEBs in Ubuntu 24.04
+PASSED sign-artifacts: detached signatures and checksums written
+SIG_OK dist/rpm/forge-ref-1.0.0-1.noarch.rpm
+SIG_OK dist/rpm/forge-ref-1.0.0-1.src.rpm
+SIG_OK dist/rpm/forge-ref-1.1.0-1.noarch.rpm
+SIG_OK dist/rpm/forge-ref-1.1.0-1.src.rpm
+SIG_OK dist/deb/forge-ref_1.0.0-1_all.deb
+SIG_OK dist/deb/forge-ref_1.1.0-1_all.deb
+SIG_OK dist/sources/forge-ref-1.0.0.tar.gz
+SIG_OK dist/sources/forge-ref-1.1.0.tar.gz
+PASSED detached-signatures: 8/8
+PASSED rocky-rpm-lifecycle: container lifecycle
+PASSED fedora-rpm-lifecycle: container lifecycle
+PASSED ubuntu-deb-lifecycle: container lifecycle
+PASSED debian-deb-lifecycle: container lifecycle
+PASSED rpm-repo-build: createrepo_c metadata
+FAILED apt-repo-build: APT repo build failed
+=== HOST resume 2026-12-31T21:00:44Z ===
+PASSED apt-repo-build: apt-ftparchive metadata
+PASSED fedora-rpm-repo: local RPM repo install/upgrade
+FAILED ubuntu-apt-repo: see ubuntu-apt-repo.log
+=== HOST resume2 2026-12-31T21:01:36Z ===
+PASSED ubuntu-apt-repo: local APT repo install/upgrade
+PASSED fedora-rollback: RPM rollback
+PASSED ubuntu-rollback: DEB rollback
+PASSED lintian: lintian executed in Ubuntu 24.04; see lintian.log
+FAILED rpmlint: see rpmlint.log
+=== HOST resume3 2026-12-31T21:03:28Z ===
+PASSED rpmlint: rpmlint executed in Fedora 43 after importing the qualification public key
+PASSED nix-x86_64: flake check/build/runtime
+PASSED suite-complete: Host independent container qualification finished
+HOST_INDEPENDENT_OK

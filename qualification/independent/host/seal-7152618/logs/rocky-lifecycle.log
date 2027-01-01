@@ -1,0 +1,44 @@
+warning: /work/dist/rpm/forge-ref-1.0.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID cb2005bf: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.0.0-1                     ########################################
+PASSED clean-install: installed /work/dist/rpm/forge-ref-1.0.0-1.noarch.rpm
+PASSED cli-version: 1.0.0
+VALID: /etc/forge-ref/config.ini
+PASSED config-validate: config accepted
+PASSED cli-health: healthy
+PASSED file-ownership: root:root 755
+PASSED config-permissions: root:root 644
+warning: /work/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID cb2005bf: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.1.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.0.0-1                     ########################################
+PASSED upgrade: 1.0.0 -> 1.1.0
+PASSED config-preservation: noreplace kept local edit
+warning: /work/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID cb2005bf: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.1.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.1.0-1                     ########################################
+PASSED repeated-install: replacepkgs succeeded
+warning: /work/dist/rpm/forge-ref-1.0.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID cb2005bf: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.0.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.1.0-1                     ########################################
+PASSED downgrade: 1.1.0 -> 1.0.0
+warning: /work/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header V4 RSA/SHA256 Signature, key ID cb2005bf: NOKEY
+PASSED corrupted-package: corrupted RPM rejected
+warning: /etc/forge-ref/config.ini saved as /etc/forge-ref/config.ini.rpmsave
+PASSED remove: binary removed
+PASSED unrelated-files: sentinel preserved
+PASSED rpmdb-integrity: rpm database query succeeded
+PASSED suite-complete: rpm lifecycle finished

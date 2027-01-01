@@ -1,0 +1,17 @@
+image: <independent-qualification-workspace>/images/debian-12-genericcloud-amd64.qcow2
+file format: qcow2
+virtual size: 3 GiB (3221225472 bytes)
+disk size: 332 MiB
+cluster_size: 65536
+Format specific information:
+    compat: 1.1
+    compression type: zlib
+    lazy refcounts: false
+    refcount bits: 16
+    corrupt: false
+    extended l2: false
+Child node '/file':
+    filename: <independent-qualification-workspace>/images/debian-12-genericcloud-amd64.qcow2
+    protocol type: file
+    file length: 332 MiB (348323840 bytes)
+    disk size: 332 MiB

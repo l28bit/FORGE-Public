@@ -1,0 +1,8 @@
+f06a7adf586e5e8cd2adbf065143c311ef0ba21c19efaa620932ce804871a16e  dist/rpm/forge-ref-1.0.0-1.noarch.rpm
+ffcc6df6e90123610888316e33a3718004b7749fdb97870ee1330e7c96d54d56  dist/rpm/forge-ref-1.0.0-1.src.rpm
+8820bcb926d653436c8edf9af08a0868fbc03c930a8380c8a0fdd2bc13cf02c8  dist/rpm/forge-ref-1.1.0-1.noarch.rpm
+585b44fa83e55732693a80220509a40e276fa65893d3d5a59207063fa1c51d07  dist/rpm/forge-ref-1.1.0-1.src.rpm
+b57f94cfe42b7004abc594c7f470739e7b336139476ef15c59d67f39d5bef7f4  dist/deb/forge-ref_1.0.0-1_all.deb
+4ac8e86fbcca7cecb692de82aa686b1773280d13f948217344ec8625426c18a8  dist/deb/forge-ref_1.1.0-1_all.deb
+640c816409b96ff4215418e33e245967e0022d0ab64130ad7cb74b5be4737d4c  dist/sources/forge-ref-1.0.0.tar.gz
+632a6d2c61b1995ac6eed5db3d8c1edcde4b4e07b58687d8e086ea59bc665310  dist/sources/forge-ref-1.1.0.tar.gz

@@ -1,0 +1,59 @@
+=== the independent qualification host VM qualification 2026-12-31T21:05:08Z ===
+image: <independent-qualification-workspace>/images/Rocky-9-GenericCloud-Base.latest.x86_64.qcow2
+file format: qcow2
+virtual size: 10 GiB (10737418240 bytes)
+disk size: 619 MiB
+cluster_size: 65536
+Format specific information:
+    compat: 1.1
+    compression type: zlib
+    lazy refcounts: false
+    refcount bits: 16
+    corrupt: false
+    extended l2: false
+Child node '/file':
+    filename: <independent-qualification-workspace>/images/Rocky-9-GenericCloud-Base.latest.x86_64.qcow2
+    protocol type: file
+    file length: 619 MiB (649199616 bytes)
+    disk size: 619 MiB
+image: <independent-qualification-workspace>/images/noble-server-cloudimg-amd64.img
+file format: qcow2
+virtual size: 3.5 GiB (3758096384 bytes)
+disk size: 580 MiB
+cluster_size: 65536
+Format specific information:
+    compat: 1.1
+    compression type: zlib
+    lazy refcounts: false
+    refcount bits: 16
+    corrupt: false
+    extended l2: false
+Child node '/file':
+    filename: <independent-qualification-workspace>/images/noble-server-cloudimg-amd64.img
+    protocol type: file
+    file length: 580 MiB (607831552 bytes)
+    disk size: 580 MiB
+qemu-kvm: warning: Machine type 'pc-i440fx-rhel7.6.0' is deprecated: machines from the previous RHEL major release are subject to deletion in the next RHEL major release
+qemu-kvm: warning: Machine type 'pc-i440fx-rhel7.6.0' is deprecated: machines from the previous RHEL major release are subject to deletion in the next RHEL major release
+PASSED rocky-vm-ssh: cloud-init SSH ready
+PASSED ubuntu-vm-ssh: cloud-init SSH ready
+Warning: Permanently added '[127.0.0.1]:22221' (ED25519) to the list of known hosts.
+Linux forge-rocky 5.14.0-741.22.1.el9_9.x86_64 #1 SMP PREEMPT_DYNAMIC Thu Nov 12 15:18:14 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+NAME="Rocky Linux"
+VERSION="9.9 (Blue Onyx)"
+RELEASE_TYPE="stable"
+ID="rocky"
+Warning: Permanently added '[127.0.0.1]:22222' (ED25519) to the list of known hosts.
+Linux forge-ubuntu 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+Warning: Permanently added '[127.0.0.1]:22221' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:22221' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:22222' (ED25519) to the list of known hosts.
+Warning: Permanently added '[127.0.0.1]:22222' (ED25519) to the list of known hosts.
+PASSED rocky-vm-lifecycle: full RPM lifecycle in disposable Rocky VM
+PASSED ubuntu-vm-lifecycle: full DEB lifecycle in disposable Ubuntu VM
+PASSED suite-complete: the independent qualification host disposable VM qualification finished
+HOST_VM_OK

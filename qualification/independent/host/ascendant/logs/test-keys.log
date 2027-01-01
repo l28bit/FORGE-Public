@@ -1,0 +1,10 @@
+gpg: keybox '/var/tmp/forge-qualification-gnupg/pubring.kbx' created
+gpg: /var/tmp/forge-qualification-gnupg/trustdb.gpg: trustdb created
+gpg: key 563353A6CB2005BF marked as ultimately trusted
+gpg: directory '/var/tmp/forge-qualification-gnupg/openpgp-revocs.d' created
+gpg: revocation certificate stored as '/var/tmp/forge-qualification-gnupg/openpgp-revocs.d/29784449FD7AF142A8BC565B563353A6CB2005BF.rev'
+gpg: checking the trustdb
+gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+gpg: depth: 0  valid:   1  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 1u
+gpg: next trustdb check due at 2027-01-30
+[forge] generated ephemeral test signing key in <independent-qualification-workspace>/src-ascendant/keys

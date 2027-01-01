@@ -1,0 +1,35 @@
+{
+  "engine": "offline-deterministic",
+  "ai_used": false,
+  "findings": [
+    {
+      "path": "qualification/logs/container-debian-12.log",
+      "classes": [
+        "unclassified"
+      ],
+      "bytes": 729
+    },
+    {
+      "path": "qualification/logs/container-fedora-43.log",
+      "classes": [
+        "unclassified"
+      ],
+      "bytes": 2727
+    },
+    {
+      "path": "qualification/logs/container-rocky-9.log",
+      "classes": [
+        "unclassified"
+      ],
+      "bytes": 868
+    },
+    {
+      "path": "qualification/logs/container-ubuntu-24.04.log",
+      "classes": [
+        "unclassified"
+      ],
+      "bytes": 729
+    }
+  ],
+  "note": "Executable tests remain authoritative. This report only classifies logs."
+}

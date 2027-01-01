@@ -1,0 +1,5 @@
+{"suite": "rpm-repo", "name": "repo-install", "status": "PASSED", "detail": "installed 1.0.0 from local repo", "ts": 1798740583}
+{"suite": "rpm-repo", "name": "repo-upgrade", "status": "PASSED", "detail": "upgraded to 1.1.0 from local repo", "ts": 1798740587}
+{"suite": "rpm-repo", "name": "signed-metadata", "status": "PASSED", "detail": "repomd.xml signature verified", "ts": 1798740587}
+{"suite": "rpm-repo", "name": "invalid-signature", "status": "PASSED", "detail": "tampered metadata signature rejected", "ts": 1798740587}
+{"suite": "rpm-repo", "name": "suite-complete", "status": "PASSED", "detail": "rpm repo tests finished", "ts": 1798740588}

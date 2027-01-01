@@ -1,0 +1,6 @@
+dist/rpm/forge-ref-1.0.0-1.noarch.rpm:
+    Header V4 RSA/SHA256 Signature, key ID cb2005bf: NOKEY
+    Header SHA256 digest: OK
+    Header SHA1 digest: OK
+    Payload SHA256 digest: OK
+    MD5 digest: OK

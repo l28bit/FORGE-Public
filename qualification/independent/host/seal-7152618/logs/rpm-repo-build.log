@@ -1,0 +1,7 @@
+[forge] generating metadata with createrepo_c
+Directory walk started
+Directory walk done - 2 packages
+Temporary output repo path: <independent-qualification-workspace>/src-7152618/repos/rpm/.repodata/
+Pool started (with 5 workers)
+Pool finished
+[forge] RPM repository ready at <independent-qualification-workspace>/src-7152618/repos/rpm

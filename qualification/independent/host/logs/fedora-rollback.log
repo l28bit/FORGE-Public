@@ -1,0 +1,36 @@
+Updating and loading repositories:
+ Fedora 43 - x86_64 - Updates           100% |   5.1 MiB/s |  12.0 MiB |  00m02s
+ Fedora 43 openh264 (From Cisco) - x86_ 100% |   3.0 KiB/s |   5.8 KiB |  00m02s
+ Fedora 43 - x86_64                     100% |   2.9 MiB/s |  35.7 MiB |  00m12s
+Repositories loaded.
+Package "rpm-6.0.2-1.fc43.x86_64" is already installed.
+Package "dnf5-5.2.18.0-5.fc43.x86_64" is already installed.
+
+Total size of inbound packages is 11 MiB. Need to download 11 MiB.
+After this operation, 45 MiB extra will be used (install 45 MiB, remove 0 B).
+[1/6] python3-0:3.14.10-2.fc43.x86_64   100% | 151.4 KiB/s |  29.7 KiB |  00m00s
+[2/6] expat-0:2.9.0-1.fc43.x86_64       100% | 458.3 KiB/s | 131.1 KiB |  00m00s
+[3/6] mpdecimal-0:4.0.1-2.fc43.x86_64   100% | 574.6 KiB/s |  97.1 KiB |  00m00s
+[4/6] python-unversioned-command-0:3.14 100% | 231.9 KiB/s |  11.8 KiB |  00m00s
+[5/6] python-pip-wheel-0:25.1.1-19.fc43 100% |   4.3 MiB/s |   1.2 MiB |  00m00s
+[6/6] python3-libs-0:3.14.10-2.fc43.x86 100% |  15.5 MiB/s |   9.9 MiB |  00m01s
+--------------------------------------------------------------------------------
+[6/6] Total                             100% |  17.7 MiB/s |  11.4 MiB |  00m01s
+Running transaction
+[1/8] Verify package files              100% |  60.0   B/s |   6.0   B |  00m00s
+[2/8] Prepare transaction               100% | 109.0   B/s |   6.0   B |  00m00s
+[3/8] Installing python-pip-wheel-0:25. 100% | 249.2 MiB/s |   1.2 MiB |  00m00s
+[4/8] Installing mpdecimal-0:4.0.1-2.fc 100% |  71.2 MiB/s | 218.8 KiB |  00m00s
+[5/8] Installing expat-0:2.9.0-1.fc43.x 100% |  13.3 MiB/s | 339.6 KiB |  00m00s
+[6/8] Installing python3-libs-0:3.14.10 100% | 126.5 MiB/s |  44.0 MiB |  00m00s
+[7/8] Installing python3-0:3.14.10-2.fc 100% |   2.0 MiB/s |  30.4 KiB |  00m00s
+[8/8] Installing python-unversioned-com 100% |   9.9 KiB/s | 424.0   B |  00m00s
+Complete!
+warning: /work/dist/rpm/forge-ref-1.0.0-1.noarch.rpm: Header OpenPGP V4 RSA/SHA256 signature, key ID 76ef0f8f97be49e0: NOKEY
+PASSED state-before-upgrade-fault: forge-ref-1.0.0-1.noarch
+PASSED upgrade-failure-handling: state remained forge-ref-1.0.0-1.noarch
+warning: /work/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header OpenPGP V4 RSA/SHA256 signature, key ID 76ef0f8f97be49e0: NOKEY
+warning: /work/dist/rpm/forge-ref-1.0.0-1.noarch.rpm: Header OpenPGP V4 RSA/SHA256 signature, key ID 76ef0f8f97be49e0: NOKEY
+PASSED rollback: restored 1.0.0
+PASSED missing-dependency: resolution failed as expected
+PASSED suite-complete: fault recovery finished for rpm

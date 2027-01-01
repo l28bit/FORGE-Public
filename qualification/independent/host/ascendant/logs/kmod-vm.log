@@ -1,0 +1,73 @@
+Warning: Permanently added '[127.0.0.1]:22225' (ED25519) to the list of known hosts.
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+kernel=6.8.0-155-generic
+arch=x86_64
+secure_boot=unavailable
+tool_gcc=present
+tool_make=present
+kernel_headers=present
+kernel_headers_path=/lib/modules/6.8.0-155-generic/build
+dkms=present
+firmware=bios-or-unknown
+preflight=PASSED
+make -C /lib/modules/6.8.0-155-generic/build M=/tmp/forge-kmod modules
+make[1]: Entering directory '/usr/src/linux-headers-6.8.0-155-generic'
+warning: the compiler differs from the one used to build the kernel
+  The kernel was built by: x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+  You are using:           gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+  CC [M]  /tmp/forge-kmod/forge_refmod.o
+  MODPOST /tmp/forge-kmod/Module.symvers
+  CC [M]  /tmp/forge-kmod/forge_refmod.mod.o
+  LD [M]  /tmp/forge-kmod/forge_refmod.ko
+  BTF [M] /tmp/forge-kmod/forge_refmod.ko
+Skipping BTF generation for /tmp/forge-kmod/forge_refmod.ko due to unavailability of vmlinux
+make[1]: Leaving directory '/usr/src/linux-headers-6.8.0-155-generic'
+forge_refmod           12288  0
+Creating symlink /var/lib/dkms/forge-refmod/1.0.0/source -> /usr/src/forge-refmod-1.0.0
+Sign command: /usr/bin/kmodsign
+Certificate or key are missing, generating them using update-secureboot-policy...
+debconf: unable to initialize frontend: Dialog
+debconf: (Dialog frontend will not work on a dumb terminal, an emacs shell buffer, or without a controlling terminal.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+EFI variables are not supported on this system
+/sys/firmware/efi/efivars not found, aborting.
+Signing key: /var/lib/shim-signed/mok/MOK.priv
+Public certificate (MOK): /var/lib/shim-signed/mok/MOK.der
+
+Building module:
+Cleaning build area...
+make -j2 KERNELRELEASE=6.8.0-155-generic KDIR=/lib/modules/6.8.0-155-generic/build...
+Signing module /var/lib/dkms/forge-refmod/1.0.0/build/forge_refmod.ko
+Cleaning build area...
+
+forge_refmod.ko.zst:
+Running module version sanity check.
+ - Original module
+   - No original module exists within this kernel
+ - Installation
+   - Installing to /lib/modules/6.8.0-155-generic/updates/dkms/
+depmod...
+forge_refmod           12288  0
+Module forge-refmod-1.0.0 for kernel 6.8.0-155-generic (x86_64).
+Before uninstall, this module version was ACTIVE on this kernel.
+
+forge_refmod.ko.zst:
+ - Uninstallation
+   - Deleting from: /lib/modules/6.8.0-155-generic/updates/dkms/
+ - Original module
+   - No original module was found for this module on this kernel.
+   - Use the dkms install command to reinstall any previous module version.
+depmod...
+Deleting module forge-refmod-1.0.0 completely from the DKMS tree.

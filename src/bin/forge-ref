@@ -1,0 +1,23 @@
+#!/usr/bin/python3
+"""Installed entry point for forge-ref."""
+
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+# Support both installed layout and source-tree execution.
+_HERE = Path(__file__).resolve()
+_CANDIDATES = [
+    Path("/usr/share/forge-ref/lib"),
+    Path("/usr/lib/forge-ref"),
+    _HERE.parents[1],
+]
+for candidate in _CANDIDATES:
+    if (candidate / "forge_ref").is_dir() and str(candidate) not in sys.path:
+        sys.path.insert(0, str(candidate))
+
+from forge_ref.cli import main
+
+if __name__ == "__main__":
+    sys.exit(main())

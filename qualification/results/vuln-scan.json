@@ -1,0 +1,56 @@
+{
+  "tool": "osv-scanner",
+  "tool_version": "2.8.1",
+  "tool_commit": "1ee9155198d8701459969e99cf07c9520a7f2111",
+  "database": "OSV.dev",
+  "secondary_source": "GitHub Advisory Database",
+  "timestamp_utc": "2026-12-30T23:01:00Z",
+  "scanner_binary_sha256": "aa70d283726977941ff7a0f227601f763b359b68d81f24e8514e7fe7b90809af",
+  "database_available": true,
+  "scope": {
+    "native_source_scan": "repository tree; OSV-Scanner reported no supported lockfiles",
+    "custom_lockfile": [
+      "flake.lock nixpkgs commit 50ab793786d9de88ee30ec4e4c24fb4236fc2674",
+      "actions/checkout 4.2.2 and commit 11bd71901bbe5b1630ceea73d27597364c9af683",
+      "actions/checkout 7.0.1 and commit 3d3c42e5aac5ba805825da76410c181273ba90b1",
+      "cachix/install-nix-action v31 and commit 3dc140bfc76c49fbd4dd958429132e3746bcb086"
+    ],
+    "manifests_reviewed": [
+      "packaging/rpm/forge-ref.spec",
+      "packaging/deb/debian/control",
+      ".github/workflows/ci.yml",
+      ".github/workflows/release.yml",
+      "flake.lock"
+    ]
+  },
+  "osv_scanner_native_source_scan": {
+    "exit_code": 128,
+    "result": "No package sources found"
+  },
+  "osv_scanner_custom_lockfile": {
+    "packages_scanned": 7,
+    "affected_packages": 0,
+    "known_vulnerabilities": 0,
+    "ecosystems": ["GIT", "GitHub Actions"]
+  },
+  "osv_api_queries": [
+    {"query": "actions/checkout@4.2.2", "http_status": 200, "vulns": []},
+    {"query": "cachix/install-nix-action@31", "http_status": 200, "vulns": []},
+    {"query": "commit 11bd71901bbe5b1630ceea73d27597364c9af683", "http_status": 200, "vulns": []},
+    {"query": "commit 3dc140bfc76c49fbd4dd958429132e3746bcb086", "http_status": 200, "vulns": []},
+    {"query": "commit 3d3c42e5aac5ba805825da76410c181273ba90b1", "http_status": 200, "vulns": []},
+    {"query": "commit 50ab793786d9de88ee30ec4e4c24fb4236fc2674", "http_status": 200, "vulns": []}
+  ],
+  "github_advisory_queries": [
+    {"query": "actions/checkout@4.2.2", "advisory_count": 0},
+    {"query": "actions/checkout@7.0.1", "advisory_count": 0},
+    {"query": "cachix/install-nix-action", "advisory_count": 0}
+  ],
+  "findings": [],
+  "limitations": [
+    "OSV-Scanner 2.8.1 does not natively extract flake.lock, RPM specs, or Debian control files.",
+    "The nixpkgs revision was queried as a Git commit, not as the full transitive nixpkgs package closure.",
+    "RPM and DEB manifests declare distribution packages such as python3 >= 3.9 without pinning exact distro versions.",
+    "A zero-finding result applies only to the scanned package identifiers and the databases available at the recorded timestamp."
+  ]
+}

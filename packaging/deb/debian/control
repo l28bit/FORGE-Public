@@ -1,0 +1,19 @@
+Source: forge-ref
+Section: utils
+Priority: optional
+Maintainer: Christopher Jones <124682923+l28bit@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), python3, make
+Standards-Version: 4.6.2
+Homepage: https://github.com/l28bit/FORGE-Public
+Rules-Requires-Root: no
+
+Package: forge-ref
+Architecture: all
+Depends: ${misc:Depends}, python3 (>= 3.9)
+Conflicts: forge-ref-legacy
+Provides: forge-ref-cli
+Description: FORGE reference application for Linux packaging qualification
+ forge-ref is a self-contained command-line reference application used to
+ qualify DEB packaging, APT repository publication, upgrade, rollback, and
+ signature verification workflows. It reports version information, validates
+ configuration, and runs a deterministic health check.

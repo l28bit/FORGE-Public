@@ -1,0 +1,349 @@
+[forge] building RPM 1.0.0
+[forge] wrote <independent-qualification-workspace>/src-32f3582/dist/sources/forge-ref-1.0.0.tar.gz
+Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.bLT04b
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd /var/tmp/forge-rpmbuild/BUILD
++ rm -rf forge-ref-1.0.0
++ /usr/bin/gzip -dc /var/tmp/forge-rpmbuild/SOURCES/forge-ref-1.0.0.tar.gz
++ /usr/bin/tar -xof -
++ STATUS=0
++ '[' 0 -ne 0 ']'
++ cd forge-ref-1.0.0
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.vYQptb
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.0.0
++ make build PYTHON=python3
+python3 -m compileall -q src/forge_ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.mA6aTI
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ '[' /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64 '!=' / ']'
++ rm -rf /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64
+++ dirname /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64
++ mkdir -p /var/tmp/forge-rpmbuild/BUILDROOT
++ mkdir /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64
++ cd forge-ref-1.0.0
++ make install DESTDIR=/var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64 PREFIX=/usr SYSCONFDIR=/etc/forge-ref
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/bin
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/forge-ref/lib/forge_ref
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/forge-ref
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/man/man1
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/etc/forge-ref
+install -m 0755 src/bin/forge-ref /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/bin/forge-ref
+install -m 0644 src/forge_ref/__init__.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/__init__.py
+install -m 0644 src/forge_ref/cli.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/cli.py
+install -m 0644 src/forge_ref/config.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/config.py
+install -m 0644 src/forge_ref/health.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/health.py
+install -m 0644 src/forge_ref/version.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/version.py
+install -m 0644 VERSION /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/forge-ref/VERSION
+install -m 0644 man/forge-ref.1 /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/man/man1/forge-ref.1
+install -m 0644 config/config.ini /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/etc/forge-ref/config.ini
++ /usr/bin/find-debuginfo -j28 --strict-build-id -m -i --build-id-seed 1.0.0-1 --unique-debug-suffix -1.0.0-1.x86_64 --unique-debug-src-base forge-ref-1.0.0-1.x86_64 --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 --remove-section .gnu.build.attributes -S debugsourcefiles.list /var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0
++ /usr/lib/rpm/check-buildroot
++ /usr/lib/rpm/redhat/brp-ldconfig
++ /usr/lib/rpm/brp-compress
++ /usr/lib/rpm/redhat/brp-strip-lto /usr/bin/strip
++ /usr/lib/rpm/brp-strip-static-archive /usr/bin/strip
++ /usr/lib/rpm/redhat/brp-python-bytecompile '' 1 0
++ /usr/lib/rpm/brp-python-hardlink
++ /usr/lib/rpm/redhat/brp-mangle-shebangs
+Executing(%check): /bin/sh -e /var/tmp/rpm-tmp.QQKuhD
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.0.0
++ make check PYTHON=python3
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/src python3 src/bin/forge-ref version
+1.0.0
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/src python3 src/bin/forge-ref validate
+VALID: /var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/config/config.ini
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/src python3 src/bin/forge-ref health
+{
+  "application": "forge-ref",
+  "checks": [
+    {
+      "detail": "1.0.0",
+      "name": "version_present",
+      "ok": true
+    },
+    {
+      "detail": "/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/config/config.ini",
+      "name": "config_valid",
+      "ok": true
+    },
+    {
+      "detail": "/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/src/bin/forge-ref",
+      "name": "cli_present",
+      "ok": true
+    }
+  ],
+  "config_sha256": "463e135a7cfd56d82b4661caaaf6adc4015df3244948a00c200370f122da99f2",
+  "environment": "qualification",
+  "schema": 1,
+  "status": "healthy",
+  "version": "1.0.0"
+}
+PYTHONPATH=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/src python3 tests/unit/run_unit_tests.py
+INVALID: missing required keys: health_token, log_level
+INVALID: health_token does not match the expected qualification token
+PASS test_version_matches_version_file
+1.0.0
+PASS test_cli_version
+VALID: /var/tmp/forge-rpmbuild/BUILD/forge-ref-1.0.0/config/config.ini
+PASS test_validate_ok
+PASS test_health_is_deterministic
+PASS test_invalid_config
+PASS test_malformed_interpolation_is_config_error
+usage: forge-ref [-h] [--version] [--config CONFIG]
+                 {version,validate,health,self-test,show-config} ...
+
+FORGE reference application for Linux packaging qualification.
+
+positional arguments:
+  {version,validate,health,self-test,show-config}
+    version             print the application version
+    validate            validate configuration
+    health              run deterministic health checks
+    self-test           alias for health
+    show-config         print validated configuration as JSON
+
+options:
+  -h, --help            show this help message and exit
+  --version             print version and exit
+  --config CONFIG       configuration file path (default: /etc/forge-
+                        ref/config.ini)
+PASS test_missing_command_is_usage_error
+7 passed, 0 failed, 7 total
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Processing files: forge-ref-1.0.0-1.noarch
+Executing(%doc): /bin/sh -e /var/tmp/rpm-tmp.jECicl
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.0.0
++ DOCDIR=/var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/doc/forge-ref
++ export LC_ALL=C
++ LC_ALL=C
++ export DOCDIR
++ /usr/bin/mkdir -p /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/doc/forge-ref
++ cp -pr README.md /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/doc/forge-ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.EqfpbU
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.0.0
++ LICENSEDIR=/var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/licenses/forge-ref
++ export LC_ALL=C
++ LC_ALL=C
++ export LICENSEDIR
++ /usr/bin/mkdir -p /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/licenses/forge-ref
++ cp -pr LICENSE /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/licenses/forge-ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Provides: config(forge-ref) = 1.0.0-1 forge-ref = 1.0.0-1
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires: /usr/bin/python3
+Conflicts: forge-ref-legacy
+Checking for unpackaged file(s): /usr/lib/rpm/check-files /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64
+Wrote: /var/tmp/forge-rpmbuild/SRPMS/forge-ref-1.0.0-1.src.rpm
+Wrote: /var/tmp/forge-rpmbuild/RPMS/noarch/forge-ref-1.0.0-1.noarch.rpm
+Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.w3lRFt
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.0.0
++ /usr/bin/rm -rf /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.0.0-1.x86_64
++ RPM_EC=0
+++ jobs -p
++ exit 0
+[forge] building RPM 1.1.0
+[forge] wrote <independent-qualification-workspace>/src-32f3582/dist/sources/forge-ref-1.1.0.tar.gz
+Executing(%prep): /bin/sh -e /var/tmp/rpm-tmp.bp9mtf
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd /var/tmp/forge-rpmbuild/BUILD
++ rm -rf forge-ref-1.1.0
++ /usr/bin/gzip -dc /var/tmp/forge-rpmbuild/SOURCES/forge-ref-1.1.0.tar.gz
++ /usr/bin/tar -xof -
++ STATUS=0
++ '[' 0 -ne 0 ']'
++ cd forge-ref-1.1.0
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%build): /bin/sh -e /var/tmp/rpm-tmp.lfhpci
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.1.0
++ make build PYTHON=python3
+python3 -m compileall -q src/forge_ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%install): /bin/sh -e /var/tmp/rpm-tmp.g42cU7
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ '[' /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64 '!=' / ']'
++ rm -rf /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64
+++ dirname /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64
++ mkdir -p /var/tmp/forge-rpmbuild/BUILDROOT
++ mkdir /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64
++ cd forge-ref-1.1.0
++ make install DESTDIR=/var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64 PREFIX=/usr SYSCONFDIR=/etc/forge-ref
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/bin
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/forge-ref/lib/forge_ref
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/forge-ref
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/man/man1
+install -d /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/etc/forge-ref
+install -m 0755 src/bin/forge-ref /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/bin/forge-ref
+install -m 0644 src/forge_ref/__init__.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/__init__.py
+install -m 0644 src/forge_ref/cli.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/cli.py
+install -m 0644 src/forge_ref/config.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/config.py
+install -m 0644 src/forge_ref/health.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/health.py
+install -m 0644 src/forge_ref/version.py /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/forge-ref/lib/forge_ref/version.py
+install -m 0644 VERSION /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/forge-ref/VERSION
+install -m 0644 man/forge-ref.1 /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/man/man1/forge-ref.1
+install -m 0644 config/config.ini /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/etc/forge-ref/config.ini
++ /usr/bin/find-debuginfo -j28 --strict-build-id -m -i --build-id-seed 1.1.0-1 --unique-debug-suffix -1.1.0-1.x86_64 --unique-debug-src-base forge-ref-1.1.0-1.x86_64 --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 --remove-section .gnu.build.attributes -S debugsourcefiles.list /var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0
++ /usr/lib/rpm/check-buildroot
++ /usr/lib/rpm/redhat/brp-ldconfig
++ /usr/lib/rpm/brp-compress
++ /usr/lib/rpm/redhat/brp-strip-lto /usr/bin/strip
++ /usr/lib/rpm/brp-strip-static-archive /usr/bin/strip
++ /usr/lib/rpm/redhat/brp-python-bytecompile '' 1 0
++ /usr/lib/rpm/brp-python-hardlink
++ /usr/lib/rpm/redhat/brp-mangle-shebangs
+Executing(%check): /bin/sh -e /var/tmp/rpm-tmp.ONpI18
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.1.0
++ make check PYTHON=python3
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/src python3 src/bin/forge-ref version
+1.1.0
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/src python3 src/bin/forge-ref validate
+VALID: /var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/config/config.ini
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/src python3 src/bin/forge-ref health
+{
+  "application": "forge-ref",
+  "checks": [
+    {
+      "detail": "1.1.0",
+      "name": "version_present",
+      "ok": true
+    },
+    {
+      "detail": "/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/config/config.ini",
+      "name": "config_valid",
+      "ok": true
+    },
+    {
+      "detail": "/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/src/bin/forge-ref",
+      "name": "cli_present",
+      "ok": true
+    }
+  ],
+  "config_sha256": "463e135a7cfd56d82b4661caaaf6adc4015df3244948a00c200370f122da99f2",
+  "environment": "qualification",
+  "schema": 1,
+  "status": "healthy",
+  "version": "1.1.0"
+}
+PYTHONPATH=/var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/src python3 tests/unit/run_unit_tests.py
+INVALID: missing required keys: health_token, log_level
+INVALID: health_token does not match the expected qualification token
+PASS test_version_matches_version_file
+1.1.0
+PASS test_cli_version
+VALID: /var/tmp/forge-rpmbuild/BUILD/forge-ref-1.1.0/config/config.ini
+PASS test_validate_ok
+PASS test_health_is_deterministic
+PASS test_invalid_config
+PASS test_malformed_interpolation_is_config_error
+usage: forge-ref [-h] [--version] [--config CONFIG]
+                 {version,validate,health,self-test,show-config} ...
+
+FORGE reference application for Linux packaging qualification.
+
+positional arguments:
+  {version,validate,health,self-test,show-config}
+    version             print the application version
+    validate            validate configuration
+    health              run deterministic health checks
+    self-test           alias for health
+    show-config         print validated configuration as JSON
+
+options:
+  -h, --help            show this help message and exit
+  --version             print version and exit
+  --config CONFIG       configuration file path (default: /etc/forge-
+                        ref/config.ini)
+PASS test_missing_command_is_usage_error
+7 passed, 0 failed, 7 total
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Processing files: forge-ref-1.1.0-1.noarch
+Executing(%doc): /bin/sh -e /var/tmp/rpm-tmp.SvI3um
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.1.0
++ DOCDIR=/var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/doc/forge-ref
++ export LC_ALL=C
++ LC_ALL=C
++ export DOCDIR
++ /usr/bin/mkdir -p /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/doc/forge-ref
++ cp -pr README.md /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/doc/forge-ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Executing(%license): /bin/sh -e /var/tmp/rpm-tmp.hsrdH6
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.1.0
++ LICENSEDIR=/var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/licenses/forge-ref
++ export LC_ALL=C
++ LC_ALL=C
++ export LICENSEDIR
++ /usr/bin/mkdir -p /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/licenses/forge-ref
++ cp -pr LICENSE /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64/usr/share/licenses/forge-ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
+Provides: config(forge-ref) = 1.1.0-1 forge-ref = 1.1.0-1
+Requires(rpmlib): rpmlib(CompressedFileNames) <= 3.0.4-1 rpmlib(FileDigests) <= 4.6.0-1 rpmlib(PayloadFilesHavePrefix) <= 4.0-1
+Requires: /usr/bin/python3
+Conflicts: forge-ref-legacy
+Checking for unpackaged file(s): /usr/lib/rpm/check-files /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64
+Wrote: /var/tmp/forge-rpmbuild/SRPMS/forge-ref-1.1.0-1.src.rpm
+Wrote: /var/tmp/forge-rpmbuild/RPMS/noarch/forge-ref-1.1.0-1.noarch.rpm
+Executing(%clean): /bin/sh -e /var/tmp/rpm-tmp.vg7aGr
++ umask 022
++ cd /var/tmp/forge-rpmbuild/BUILD
++ cd forge-ref-1.1.0
++ /usr/bin/rm -rf /var/tmp/forge-rpmbuild/BUILDROOT/forge-ref-1.1.0-1.x86_64
++ RPM_EC=0
+++ jobs -p
++ exit 0
+[forge] RPM artifacts:
+<independent-qualification-workspace>/src-32f3582/dist/rpm/forge-ref-1.0.0-1.noarch.rpm
+<independent-qualification-workspace>/src-32f3582/dist/rpm/forge-ref-1.0.0-1.src.rpm
+<independent-qualification-workspace>/src-32f3582/dist/rpm/forge-ref-1.1.0-1.noarch.rpm
+<independent-qualification-workspace>/src-32f3582/dist/rpm/forge-ref-1.1.0-1.src.rpm

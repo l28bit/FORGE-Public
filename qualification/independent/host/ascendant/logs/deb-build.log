@@ -1,0 +1,311 @@
+Trying to pull docker.io/library/ubuntu:24.04...
+Getting image source signatures
+Copying blob sha256:973cd1c1109b3f09e66de7df94ff94586a69c1363c6fa3ceee2dc99f975cdd55
+Copying config sha256:6226d003cc97b3276d3822186efd8a17356b0c186e7210dd1fd8fc71d2ec1969
+Writing manifest to image destination
+debconf: delaying package configuration, since apt-utils is not installed
+[forge] building DEB 1.0.0
+[forge] wrote /work/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] using debhelper rules
+dpkg-buildpackage: info: source package forge-ref
+dpkg-buildpackage: info: source version 1.0.0-1
+dpkg-buildpackage: info: source distribution unstable
+dpkg-buildpackage: info: source changed by Christopher Jones <124682923+l28bit@users.noreply.github.com>
+dpkg-buildpackage: info: host architecture amd64
+ dpkg-source --before-build .
+ debian/rules clean
+dh clean
+   dh_auto_clean
+	make -j28 clean
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+rm -rf build dist out artifacts
+find . -name '__pycache__' -type d -prune -exec rm -rf {} +
+find . -name '*.pyc' -delete
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   dh_auto_configure
+   debian/rules override_dh_auto_build
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+make build PYTHON=python3
+make[2]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+python3 -m compileall -q src/forge_ref
+make[2]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+   debian/rules override_dh_auto_test
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+make check PYTHON=python3
+make[2]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-deb-work/forge-ref-1.0.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-deb-work/forge-ref-1.0.0/src python3 src/bin/forge-ref version
+1.0.0
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-deb-work/forge-ref-1.0.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-deb-work/forge-ref-1.0.0/src python3 src/bin/forge-ref validate
+VALID: /var/tmp/forge-deb-work/forge-ref-1.0.0/config/config.ini
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-deb-work/forge-ref-1.0.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-deb-work/forge-ref-1.0.0/src python3 src/bin/forge-ref health
+{
+  "application": "forge-ref",
+  "checks": [
+    {
+      "detail": "1.0.0",
+      "name": "version_present",
+      "ok": true
+    },
+    {
+      "detail": "/var/tmp/forge-deb-work/forge-ref-1.0.0/config/config.ini",
+      "name": "config_valid",
+      "ok": true
+    },
+    {
+      "detail": "/var/tmp/forge-deb-work/forge-ref-1.0.0/src/bin/forge-ref",
+      "name": "cli_present",
+      "ok": true
+    }
+  ],
+  "config_sha256": "7192e6f40b1dcd7cec48054799600c2a02768d10527102edb111f9ac5053452c",
+  "environment": "qualification",
+  "schema": 1,
+  "status": "healthy",
+  "version": "1.0.0"
+}
+PYTHONPATH=/var/tmp/forge-deb-work/forge-ref-1.0.0/src python3 tests/unit/run_unit_tests.py
+INVALID: missing required keys: health_token, log_level
+PASS test_version_matches_version_file
+1.0.0
+PASS test_cli_version
+VALID: /var/tmp/forge-deb-work/forge-ref-1.0.0/config/config.ini
+PASS test_validate_ok
+PASS test_health_is_deterministic
+PASS test_invalid_config
+usage: forge-ref [-h] [--version] [--config CONFIG]
+                 {version,validate,health,self-test,show-config} ...
+
+FORGE reference application for Linux packaging qualification.
+
+positional arguments:
+  {version,validate,health,self-test,show-config}
+    version             print the application version
+    validate            validate configuration
+    health              run deterministic health checks
+    self-test           alias for health
+    show-config         print validated configuration as JSON
+
+options:
+  -h, --help            show this help message and exit
+  --version             print version and exit
+  --config CONFIG       configuration file path (default: /etc/forge-
+                        ref/config.ini)
+PASS test_missing_command_is_usage_error
+6 passed, 0 failed, 6 total
+make[2]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   debian/rules override_dh_auto_install
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+make install DESTDIR=debian/forge-ref PREFIX=/usr SYSCONFDIR=/etc/forge-ref
+make[2]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+install -d debian/forge-ref/usr/bin
+install -d debian/forge-ref/usr/share/forge-ref/lib/forge_ref
+install -d debian/forge-ref/usr/share/forge-ref
+install -d debian/forge-ref/usr/share/man/man1
+install -d debian/forge-ref/etc/forge-ref
+install -m 0755 src/bin/forge-ref debian/forge-ref/usr/bin/forge-ref
+install -m 0644 src/forge_ref/__init__.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/__init__.py
+install -m 0644 src/forge_ref/cli.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/cli.py
+install -m 0644 src/forge_ref/config.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/config.py
+install -m 0644 src/forge_ref/health.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/health.py
+install -m 0644 src/forge_ref/version.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/version.py
+install -m 0644 VERSION debian/forge-ref/usr/share/forge-ref/VERSION
+install -m 0644 man/forge-ref.1 debian/forge-ref/usr/share/man/man1/forge-ref.1
+install -m 0644 config/config.ini debian/forge-ref/etc/forge-ref/config.ini
+make[2]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+   debian/rules override_dh_installdocs
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+dh_installdocs README.md
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+   dh_installchangelogs
+   dh_installman
+   dh_lintian
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   debian/rules override_dh_compress
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+dh_compress -X.py
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+   dh_fixperms
+   dh_missing
+   debian/rules override_dh_installdeb
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+dh_installdeb
+printf '%s\n' '/etc/forge-ref/config.ini' > debian/forge-ref/DEBIAN/conffiles
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.0.0'
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'forge-ref' in '../forge-ref_1.0.0-1_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../forge-ref_1.0.0-1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../forge-ref_1.0.0-1_amd64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: info: binary-only upload (no source included)
+[forge] building DEB 1.1.0
+[forge] wrote /work/dist/sources/forge-ref-1.1.0.tar.gz
+[forge] using debhelper rules
+dpkg-buildpackage: info: source package forge-ref
+dpkg-buildpackage: info: source version 1.1.0-1
+dpkg-buildpackage: info: source distribution unstable
+dpkg-buildpackage: info: source changed by Christopher Jones <124682923+l28bit@users.noreply.github.com>
+dpkg-buildpackage: info: host architecture amd64
+ dpkg-source --before-build .
+ debian/rules clean
+dh clean
+   dh_auto_clean
+	make -j28 clean
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+rm -rf build dist out artifacts
+find . -name '__pycache__' -type d -prune -exec rm -rf {} +
+find . -name '*.pyc' -delete
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+   dh_clean
+ debian/rules binary
+dh binary
+   dh_update_autotools_config
+   dh_autoreconf
+   dh_auto_configure
+   debian/rules override_dh_auto_build
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+make build PYTHON=python3
+make[2]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+python3 -m compileall -q src/forge_ref
+make[2]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+   debian/rules override_dh_auto_test
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+make check PYTHON=python3
+make[2]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-deb-work/forge-ref-1.1.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-deb-work/forge-ref-1.1.0/src python3 src/bin/forge-ref version
+1.1.0
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-deb-work/forge-ref-1.1.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-deb-work/forge-ref-1.1.0/src python3 src/bin/forge-ref validate
+VALID: /var/tmp/forge-deb-work/forge-ref-1.1.0/config/config.ini
+FORGE_REF_ALLOW_SOURCE=1 FORGE_REF_CONFIG=/var/tmp/forge-deb-work/forge-ref-1.1.0/config/config.ini \
+	PYTHONPATH=/var/tmp/forge-deb-work/forge-ref-1.1.0/src python3 src/bin/forge-ref health
+{
+  "application": "forge-ref",
+  "checks": [
+    {
+      "detail": "1.1.0",
+      "name": "version_present",
+      "ok": true
+    },
+    {
+      "detail": "/var/tmp/forge-deb-work/forge-ref-1.1.0/config/config.ini",
+      "name": "config_valid",
+      "ok": true
+    },
+    {
+      "detail": "/var/tmp/forge-deb-work/forge-ref-1.1.0/src/bin/forge-ref",
+      "name": "cli_present",
+      "ok": true
+    }
+  ],
+  "config_sha256": "7192e6f40b1dcd7cec48054799600c2a02768d10527102edb111f9ac5053452c",
+  "environment": "qualification",
+  "schema": 1,
+  "status": "healthy",
+  "version": "1.1.0"
+}
+PYTHONPATH=/var/tmp/forge-deb-work/forge-ref-1.1.0/src python3 tests/unit/run_unit_tests.py
+INVALID: missing required keys: health_token, log_level
+PASS test_version_matches_version_file
+1.1.0
+PASS test_cli_version
+VALID: /var/tmp/forge-deb-work/forge-ref-1.1.0/config/config.ini
+PASS test_validate_ok
+PASS test_health_is_deterministic
+PASS test_invalid_config
+usage: forge-ref [-h] [--version] [--config CONFIG]
+                 {version,validate,health,self-test,show-config} ...
+
+FORGE reference application for Linux packaging qualification.
+
+positional arguments:
+  {version,validate,health,self-test,show-config}
+    version             print the application version
+    validate            validate configuration
+    health              run deterministic health checks
+    self-test           alias for health
+    show-config         print validated configuration as JSON
+
+options:
+  -h, --help            show this help message and exit
+  --version             print version and exit
+  --config CONFIG       configuration file path (default: /etc/forge-
+                        ref/config.ini)
+PASS test_missing_command_is_usage_error
+6 passed, 0 failed, 6 total
+make[2]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+   create-stamp debian/debhelper-build-stamp
+   dh_prep
+   debian/rules override_dh_auto_install
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+make install DESTDIR=debian/forge-ref PREFIX=/usr SYSCONFDIR=/etc/forge-ref
+make[2]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+install -d debian/forge-ref/usr/bin
+install -d debian/forge-ref/usr/share/forge-ref/lib/forge_ref
+install -d debian/forge-ref/usr/share/forge-ref
+install -d debian/forge-ref/usr/share/man/man1
+install -d debian/forge-ref/etc/forge-ref
+install -m 0755 src/bin/forge-ref debian/forge-ref/usr/bin/forge-ref
+install -m 0644 src/forge_ref/__init__.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/__init__.py
+install -m 0644 src/forge_ref/cli.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/cli.py
+install -m 0644 src/forge_ref/config.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/config.py
+install -m 0644 src/forge_ref/health.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/health.py
+install -m 0644 src/forge_ref/version.py debian/forge-ref/usr/share/forge-ref/lib/forge_ref/version.py
+install -m 0644 VERSION debian/forge-ref/usr/share/forge-ref/VERSION
+install -m 0644 man/forge-ref.1 debian/forge-ref/usr/share/man/man1/forge-ref.1
+install -m 0644 config/config.ini debian/forge-ref/etc/forge-ref/config.ini
+make[2]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+   debian/rules override_dh_installdocs
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+dh_installdocs README.md
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+   dh_installchangelogs
+   dh_installman
+   dh_lintian
+   dh_perl
+   dh_link
+   dh_strip_nondeterminism
+   debian/rules override_dh_compress
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+dh_compress -X.py
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+   dh_fixperms
+   dh_missing
+   debian/rules override_dh_installdeb
+make[1]: Entering directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+dh_installdeb
+printf '%s\n' '/etc/forge-ref/config.ini' > debian/forge-ref/DEBIAN/conffiles
+make[1]: Leaving directory '/var/tmp/forge-deb-work/forge-ref-1.1.0'
+   dh_gencontrol
+   dh_md5sums
+   dh_builddeb
+dpkg-deb: building package 'forge-ref' in '../forge-ref_1.1.0-1_all.deb'.
+ dpkg-genbuildinfo --build=binary -O../forge-ref_1.1.0-1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../forge-ref_1.1.0-1_amd64.changes
+dpkg-genchanges: info: binary-only upload (no source code included)
+ dpkg-source --after-build .
+dpkg-buildpackage: info: binary-only upload (no source included)
+[forge] DEB artifacts:
+/work/dist/deb/forge-ref_1.0.0-1_all.deb
+/work/dist/deb/forge-ref_1.1.0-1_all.deb

@@ -1,0 +1,81 @@
+name: forge-ci
+
+on:
+  push:
+    branches: [master, main, "dev/**"]
+  pull_request:
+    branches: [master, main]
+
+permissions:
+  contents: read
+
+jobs:
+  static-analysis:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Unit tests
+        run: make check
+      - name: Shell strict-mode scan
+        run: ./scripts/security-scan.sh
+
+  rpm-build:
+    runs-on: ubuntu-24.04
+    container: fedora:43
+    steps:
+      - name: Install git for checkout
+        run: dnf -y install git
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install RPM toolchain
+        run: dnf -y install rpm-build rpm-sign createrepo_c rpmlint python3 make gnupg2 findutils tar gzip systemd-rpm-macros
+      - name: Build RPMs
+        run: ./scripts/build-rpm.sh 1.0.0 1.1.0
+      - name: RPM artifact selection regression
+        run: bash tests/unit/test-rpm-artifact-select.sh
+      - name: Lifecycle
+        run: ./tests/lifecycle/rpm-lifecycle.sh
+
+  deb-build:
+    runs-on: ubuntu-24.04
+    container: ubuntu:24.04
+    steps:
+      - name: Install git for checkout
+        run: apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y git
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install DEB toolchain
+        run: apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y debhelper dpkg-dev fakeroot python3 make lintian apt-utils gnupg
+      - name: Build DEBs
+        run: ./scripts/build-deb.sh 1.0.0 1.1.0
+      - name: Lifecycle
+        run: ./tests/lifecycle/deb-lifecycle.sh
+
+  nix:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31
+      - run: nix flake check --print-build-logs
+      - run: nix build .#default
+
+  release-assembly:
+    runs-on: ubuntu-24.04
+    needs: [rpm-build, deb-build]
+    if: github.event_name == 'push'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Publishing disabled
+        run: |
+          echo "Release publishing is disabled until explicit approval."
+          echo "This job assembles checksums only."
+          mkdir -p dist/release
+          echo "publishing=disabled" > dist/release/PUBLISHING_DISABLED

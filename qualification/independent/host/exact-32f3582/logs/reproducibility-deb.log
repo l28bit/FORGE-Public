@@ -1,0 +1,57 @@
+debconf: delaying package configuration, since apt-utils is not installed
+[forge] wrote /work/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] wrote /work/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] building DEB 1.0.0
+[forge] wrote /work/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] using debhelper rules
+ dpkg-source --before-build .
+ debian/rules clean
+ debian/rules binary
+INVALID: missing required keys: health_token, log_level
+INVALID: health_token does not match the expected qualification token
+ dpkg-genbuildinfo --build=binary -O../forge-ref_1.0.0-1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../forge-ref_1.0.0-1_amd64.changes
+ dpkg-source --after-build .
+[forge] DEB artifacts:
+[forge] building DEB 1.0.0
+[forge] wrote /work/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] using debhelper rules
+ dpkg-source --before-build .
+ debian/rules clean
+ debian/rules binary
+INVALID: missing required keys: health_token, log_level
+INVALID: health_token does not match the expected qualification token
+ dpkg-genbuildinfo --build=binary -O../forge-ref_1.0.0-1_amd64.buildinfo
+ dpkg-genchanges --build=binary -O../forge-ref_1.0.0-1_amd64.changes
+ dpkg-source --after-build .
+[forge] DEB artifacts:
+{
+  "recorded_at": "2026-12-31T21:36:15Z",
+  "source_date_epoch": 1700000000,
+  "unsigned": true,
+  "note": "These hashes are unsigned build outputs. Cryptographic signing mutates package bytes and is reported separately.",
+  "results": [
+    {
+      "format": "source-archive",
+      "status": "MATCH",
+      "build_a": "640c816409b96ff4215418e33e245967e0022d0ab64130ad7cb74b5be4737d4c",
+      "build_b": "640c816409b96ff4215418e33e245967e0022d0ab64130ad7cb74b5be4737d4c"
+    },
+    {
+      "format": "rpm-binary",
+      "status": "SKIPPED",
+      "reason": "toolchain not available on this host"
+    },
+    {
+      "format": "rpm-source",
+      "status": "SKIPPED",
+      "reason": "toolchain not available on this host"
+    },
+    {
+      "format": "deb",
+      "status": "MATCH",
+      "build_a": "b57f94cfe42b7004abc594c7f470739e7b336139476ef15c59d67f39d5bef7f4",
+      "build_b": "b57f94cfe42b7004abc594c7f470739e7b336139476ef15c59d67f39d5bef7f4"
+    }
+  ]
+}

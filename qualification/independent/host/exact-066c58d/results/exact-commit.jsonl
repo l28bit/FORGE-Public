@@ -1,0 +1,20 @@
+{"suite": "exact-commit", "name": "source-revision", "status": "PASSED", "detail": "066c58dd12bc77e66115d8895b3e5fe3b35aa945", "ts": 1798752426}
+{"suite": "exact-commit", "name": "unit-tests", "status": "PASSED", "detail": "6/6", "ts": 1798752427}
+{"suite": "exact-commit", "name": "rpm-build", "status": "PASSED", "detail": "built 1.0.0 and 1.1.0 RPMs", "ts": 1798752428}
+{"suite": "exact-commit", "name": "deb-build-lintian", "status": "PASSED", "detail": "DEB build and lintian executed", "ts": 1798752459}
+{"suite": "exact-commit", "name": "lintian", "status": "PASSED", "detail": "no lintian errors", "ts": 1798752459}
+{"suite": "exact-commit", "name": "reproducibility-rpm", "status": "PASSED", "detail": "unsigned RPM/source comparison matched", "ts": 1798752460}
+{"suite": "exact-commit", "name": "reproducibility-deb", "status": "PASSED", "detail": "unsigned DEB comparison matched", "ts": 1798752485}
+{"suite": "exact-commit", "name": "test-keys", "status": "PASSED", "detail": "qualification key present", "ts": 1798752485}
+{"suite": "exact-commit", "name": "sign-artifacts", "status": "PASSED", "detail": "signed artifacts", "ts": 1798752485}
+{"suite": "exact-commit", "name": "detached-signatures", "status": "PASSED", "detail": "9 good signatures including SHA256SUMS", "ts": 1798752485}
+{"suite": "exact-commit", "name": "rpmlint", "status": "PASSED", "detail": "rpmlint executed", "ts": 1798752513}
+{"suite": "exact-commit", "name": "rpm-repo-build", "status": "PASSED", "detail": "signed RPM repo", "ts": 1798752513}
+{"suite": "exact-commit", "name": "fedora-suite", "status": "PASSED", "detail": "RPM lifecycle, repo, gpgcheck, rollback, expanded faults", "ts": 1798752530}
+{"suite": "exact-commit", "name": "ubuntu-suite", "status": "PASSED", "detail": "DEB lifecycle, APT repo, rollback, expanded faults", "ts": 1798752554}
+{"suite": "exact-commit", "name": "rocky-lifecycle", "status": "PASSED", "detail": "Rocky RPM lifecycle", "ts": 1798752565}
+{"suite": "exact-commit", "name": "debian-lifecycle", "status": "PASSED", "detail": "Debian DEB lifecycle", "ts": 1798752574}
+{"suite": "exact-commit", "name": "trust-architecture", "status": "PASSED", "detail": "disposable trust architecture validation", "ts": 1798752575}
+{"suite": "exact-commit", "name": "nix-x86_64", "status": "PASSED", "detail": "flake check/build/runtime", "ts": 1798752592}
+{"suite": "exact-commit", "name": "native-arm64", "status": "BLOCKED", "detail": "The independent qualification host is x86_64; native ARM64 hardware is unavailable", "ts": 1798752592}
+{"suite": "exact-commit", "name": "suite-complete", "status": "PASSED", "detail": "exact-commit qualification finished for 066c58dd12bc77e66115d8895b3e5fe3b35aa945", "ts": 1798752592}

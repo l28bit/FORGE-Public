@@ -1,0 +1,53 @@
+Warning: Permanently added '[127.0.0.1]:22223' (ED25519) to the list of known hosts.
+Updating and loading repositories:
+ Fedora 43 openh264 (From Cisco) - x86_ 100% |   6.6 KiB/s |   5.8 KiB |  00m01s
+ Fedora 43 - x86_64 - Updates           100% |   5.6 MiB/s |  13.7 MiB |  00m02s
+ Fedora 43 - x86_64                     100% |  10.2 MiB/s |  35.4 MiB |  00m03s
+Repositories loaded.
+Package "python3-3.14.0-1.fc43.x86_64" is already installed.
+Package "rpm-6.0.0-1.fc43.x86_64" is already installed.
+
+warning: /tmp/forge/dist/rpm/forge-ref-1.0.0-1.noarch.rpm: Header OpenPGP V4 RSA/SHA256 signature, key ID 76ef0f8f97be49e0: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.0.0-1                     ########################################
+PASSED clean-install: installed /tmp/forge/dist/rpm/forge-ref-1.0.0-1.noarch.rpm
+PASSED cli-version: 1.0.0
+VALID: /etc/forge-ref/config.ini
+PASSED config-validate: config accepted
+PASSED cli-health: healthy
+PASSED file-ownership: root:root 755
+PASSED config-permissions: root:root 644
+warning: /tmp/forge/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header OpenPGP V4 RSA/SHA256 signature, key ID 76ef0f8f97be49e0: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.1.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.0.0-1                     ########################################
+PASSED upgrade: 1.0.0 -> 1.1.0
+PASSED config-preservation: noreplace kept local edit
+warning: /tmp/forge/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header OpenPGP V4 RSA/SHA256 signature, key ID 76ef0f8f97be49e0: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.1.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.1.0-1                     ########################################
+PASSED repeated-install: replacepkgs succeeded
+warning: /tmp/forge/dist/rpm/forge-ref-1.0.0-1.noarch.rpm: Header OpenPGP V4 RSA/SHA256 signature, key ID 76ef0f8f97be49e0: NOKEY
+Verifying...                          ########################################
+Preparing...                          ########################################
+Updating / installing...
+forge-ref-1.0.0-1                     ########################################
+Cleaning up / removing...
+forge-ref-1.1.0-1                     ########################################
+PASSED downgrade: 1.1.0 -> 1.0.0
+warning: /tmp/forge/dist/rpm/forge-ref-1.1.0-1.noarch.rpm: Header OpenPGP V4 RSA/SHA256 signature, key ID 76ef0f8f97be49e0: NOKEY
+PASSED corrupted-package: corrupted RPM rejected
+warning: /etc/forge-ref/config.ini saved as /etc/forge-ref/config.ini.rpmsave
+PASSED remove: binary removed
+PASSED unrelated-files: sentinel preserved
+PASSED rpmdb-integrity: rpm database query succeeded
+PASSED suite-complete: rpm lifecycle finished

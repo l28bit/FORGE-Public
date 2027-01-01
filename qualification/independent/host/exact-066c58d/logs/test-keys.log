@@ -1,0 +1,7 @@
+gpg: key 9F43E44228A106B8 marked as ultimately trusted
+gpg: revocation certificate stored as '/var/tmp/forge-qualification-gnupg/openpgp-revocs.d/111B576FEE6CE7E5615CB9D79F43E44228A106B8.rev'
+gpg: checking the trustdb
+gpg: marginals needed: 3  completes needed: 1  trust model: pgp
+gpg: depth: 0  valid:   4  signed:   0  trust: 0-, 0q, 0n, 0m, 0f, 4u
+gpg: next trustdb check due at 2027-01-30
+[forge] generated ephemeral test signing key in <independent-qualification-workspace>/src-066c58d/keys

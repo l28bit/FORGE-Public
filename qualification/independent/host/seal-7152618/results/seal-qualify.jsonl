@@ -1,0 +1,22 @@
+{"suite": "seal-qualify", "name": "source-revision", "status": "PASSED", "detail": "7152618eccaaa643919e41b59f5180c46f782731", "ts": 1798755854}
+{"suite": "seal-qualify", "name": "unit-tests", "status": "PASSED", "detail": "7/7", "ts": 1798755855}
+{"suite": "seal-qualify", "name": "rpm-build", "status": "PASSED", "detail": "built 1.0.0 and 1.1.0 RPMs", "ts": 1798755856}
+{"suite": "seal-qualify", "name": "deb-build-lintian", "status": "PASSED", "detail": "DEB build and lintian executed", "ts": 1798755891}
+{"suite": "seal-qualify", "name": "lintian", "status": "PASSED", "detail": "no lintian errors", "ts": 1798755891}
+{"suite": "seal-qualify", "name": "reproducibility-rpm", "status": "PASSED", "detail": "unsigned RPM/source comparison matched", "ts": 1798755892}
+{"suite": "seal-qualify", "name": "reproducibility-deb", "status": "PASSED", "detail": "unsigned DEB comparison matched", "ts": 1798755922}
+{"suite": "seal-qualify", "name": "test-keys", "status": "PASSED", "detail": "qualification key present", "ts": 1798755923}
+{"suite": "seal-qualify", "name": "sign-artifacts", "status": "PASSED", "detail": "signed artifacts", "ts": 1798755924}
+{"suite": "seal-qualify", "name": "rpmmacros-preserved", "status": "PASSED", "detail": "existing ~/.rpmmacros unchanged", "ts": 1798755924}
+{"suite": "seal-qualify", "name": "sign-missing-deb-dir", "status": "PASSED", "detail": "signing succeeded without dist/deb", "ts": 1798755924}
+{"suite": "seal-qualify", "name": "detached-signatures", "status": "PASSED", "detail": "9 good signatures including SHA256SUMS", "ts": 1798755924}
+{"suite": "seal-qualify", "name": "rpmlint", "status": "PASSED", "detail": "rpmlint executed", "ts": 1798755951}
+{"suite": "seal-qualify", "name": "rpm-repo-build", "status": "PASSED", "detail": "signed RPM repo", "ts": 1798755951}
+{"suite": "seal-qualify", "name": "fedora-suite", "status": "PASSED", "detail": "RPM lifecycle, repo, gpgcheck, rollback, expanded faults", "ts": 1798755968}
+{"suite": "seal-qualify", "name": "ubuntu-suite", "status": "PASSED", "detail": "DEB lifecycle, APT repo, rollback, expanded faults", "ts": 1798755993}
+{"suite": "seal-qualify", "name": "rocky-lifecycle", "status": "PASSED", "detail": "Rocky RPM lifecycle", "ts": 1798756004}
+{"suite": "seal-qualify", "name": "debian-lifecycle", "status": "PASSED", "detail": "Debian DEB lifecycle", "ts": 1798756012}
+{"suite": "seal-qualify", "name": "trust-architecture", "status": "PASSED", "detail": "disposable trust architecture validation", "ts": 1798756013}
+{"suite": "seal-qualify", "name": "nix-x86_64", "status": "PASSED", "detail": "flake check/build/runtime and two-build store path match", "ts": 1798756031}
+{"suite": "seal-qualify", "name": "native-arm64", "status": "BLOCKED", "detail": "The independent qualification host is x86_64; native ARM64 hardware is unavailable", "ts": 1798756031}
+{"suite": "seal-qualify", "name": "suite-complete", "status": "PASSED", "detail": "SEAL exact-commit qualification finished for 7152618eccaaa643919e41b59f5180c46f782731", "ts": 1798756031}

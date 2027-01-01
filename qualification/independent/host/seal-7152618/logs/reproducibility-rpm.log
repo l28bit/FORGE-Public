@@ -1,0 +1,195 @@
+[forge] wrote <independent-qualification-workspace>/src-7152618/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] wrote <independent-qualification-workspace>/src-7152618/dist/sources/forge-ref-1.0.0.tar.gz
+[forge] building RPM 1.0.0
+[forge] wrote <independent-qualification-workspace>/src-7152618/dist/sources/forge-ref-1.0.0.tar.gz
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ rm -rf forge-ref-1.0.0
++ /usr/bin/gzip -dc /var/tmp/forge-repro/rpm-top/SOURCES/forge-ref-1.0.0.tar.gz
++ /usr/bin/tar -xof -
++ STATUS=0
++ '[' 0 -ne 0 ']'
++ cd forge-ref-1.0.0
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ make build PYTHON=python3
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ '[' /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64 '!=' / ']'
++ rm -rf /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64
+++ dirname /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64
++ mkdir -p /var/tmp/forge-repro/rpm-top/BUILDROOT
++ mkdir /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64
++ cd forge-ref-1.0.0
++ make install DESTDIR=/var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64 PREFIX=/usr SYSCONFDIR=/etc/forge-ref
++ /usr/bin/find-debuginfo -j28 --strict-build-id -m -i --build-id-seed 1.0.0-1 --unique-debug-suffix -1.0.0-1.x86_64 --unique-debug-src-base forge-ref-1.0.0-1.x86_64 --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 --remove-section .gnu.build.attributes -S debugsourcefiles.list /var/tmp/forge-repro/rpm-top/BUILD/forge-ref-1.0.0
++ /usr/lib/rpm/check-buildroot
++ /usr/lib/rpm/redhat/brp-ldconfig
++ /usr/lib/rpm/brp-compress
++ /usr/lib/rpm/redhat/brp-strip-lto /usr/bin/strip
++ /usr/lib/rpm/brp-strip-static-archive /usr/bin/strip
++ /usr/lib/rpm/redhat/brp-python-bytecompile '' 1 0
++ /usr/lib/rpm/brp-python-hardlink
++ /usr/lib/rpm/redhat/brp-mangle-shebangs
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ make check PYTHON=python3
+INVALID: missing required keys: health_token, log_level
+INVALID: health_token does not match the expected qualification token
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ DOCDIR=/var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/doc/forge-ref
++ export LC_ALL=C
++ LC_ALL=C
++ export DOCDIR
++ /usr/bin/mkdir -p /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/doc/forge-ref
++ cp -pr README.md /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/doc/forge-ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ LICENSEDIR=/var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/licenses/forge-ref
++ export LC_ALL=C
++ LC_ALL=C
++ export LICENSEDIR
++ /usr/bin/mkdir -p /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/licenses/forge-ref
++ cp -pr LICENSE /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/licenses/forge-ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ /usr/bin/rm -rf /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64
++ RPM_EC=0
+++ jobs -p
++ exit 0
+[forge] RPM artifacts:
+[forge] building RPM 1.0.0
+[forge] wrote <independent-qualification-workspace>/src-7152618/dist/sources/forge-ref-1.0.0.tar.gz
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ rm -rf forge-ref-1.0.0
++ /usr/bin/gzip -dc /var/tmp/forge-repro/rpm-top/SOURCES/forge-ref-1.0.0.tar.gz
++ /usr/bin/tar -xof -
++ STATUS=0
++ '[' 0 -ne 0 ']'
++ cd forge-ref-1.0.0
++ /usr/bin/chmod -Rf a+rX,u+w,g-w,o-w .
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ make build PYTHON=python3
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ '[' /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64 '!=' / ']'
++ rm -rf /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64
+++ dirname /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64
++ mkdir -p /var/tmp/forge-repro/rpm-top/BUILDROOT
++ mkdir /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64
++ cd forge-ref-1.0.0
++ make install DESTDIR=/var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64 PREFIX=/usr SYSCONFDIR=/etc/forge-ref
++ /usr/bin/find-debuginfo -j28 --strict-build-id -m -i --build-id-seed 1.0.0-1 --unique-debug-suffix -1.0.0-1.x86_64 --unique-debug-src-base forge-ref-1.0.0-1.x86_64 --run-dwz --dwz-low-mem-die-limit 10000000 --dwz-max-die-limit 110000000 --remove-section .gnu.build.attributes -S debugsourcefiles.list /var/tmp/forge-repro/rpm-top/BUILD/forge-ref-1.0.0
++ /usr/lib/rpm/check-buildroot
++ /usr/lib/rpm/redhat/brp-ldconfig
++ /usr/lib/rpm/brp-compress
++ /usr/lib/rpm/redhat/brp-strip-lto /usr/bin/strip
++ /usr/lib/rpm/brp-strip-static-archive /usr/bin/strip
++ /usr/lib/rpm/redhat/brp-python-bytecompile '' 1 0
++ /usr/lib/rpm/brp-python-hardlink
++ /usr/lib/rpm/redhat/brp-mangle-shebangs
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ make check PYTHON=python3
+INVALID: missing required keys: health_token, log_level
+INVALID: health_token does not match the expected qualification token
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ DOCDIR=/var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/doc/forge-ref
++ export LC_ALL=C
++ LC_ALL=C
++ export DOCDIR
++ /usr/bin/mkdir -p /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/doc/forge-ref
++ cp -pr README.md /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/doc/forge-ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ LICENSEDIR=/var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/licenses/forge-ref
++ export LC_ALL=C
++ LC_ALL=C
++ export LICENSEDIR
++ /usr/bin/mkdir -p /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/licenses/forge-ref
++ cp -pr LICENSE /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64/usr/share/licenses/forge-ref
++ RPM_EC=0
+++ jobs -p
++ exit 0
++ umask 022
++ cd /var/tmp/forge-repro/rpm-top/BUILD
++ cd forge-ref-1.0.0
++ /usr/bin/rm -rf /var/tmp/forge-repro/rpm-top/BUILDROOT/forge-ref-1.0.0-1.x86_64
++ RPM_EC=0
+++ jobs -p
++ exit 0
+[forge] RPM artifacts:
+{
+  "recorded_at": "2026-12-31T22:24:52Z",
+  "source_date_epoch": 1700000000,
+  "unsigned": true,
+  "note": "These hashes are unsigned build outputs. Cryptographic signing mutates package bytes and is reported separately.",
+  "results": [
+    {
+      "format": "source-archive",
+      "status": "MATCH",
+      "build_a": "d110bc923d530c2246b52bbd50c5b0b70a5cb6453d54290ecb1a27f9a2befd59",
+      "build_b": "d110bc923d530c2246b52bbd50c5b0b70a5cb6453d54290ecb1a27f9a2befd59"
+    },
+    {
+      "format": "rpm-binary",
+      "status": "MATCH",
+      "build_a": "d9d4d58a4a5a9489675be1f1a7458a9f7f2ad0b40dab54cd93b290c30635b94f",
+      "build_b": "d9d4d58a4a5a9489675be1f1a7458a9f7f2ad0b40dab54cd93b290c30635b94f"
+    },
+    {
+      "format": "rpm-source",
+      "status": "MATCH",
+      "build_a": "76163861e04a60d80a9b4996aef694901653de42faa94570df9d288b03ecc009",
+      "build_b": "76163861e04a60d80a9b4996aef694901653de42faa94570df9d288b03ecc009"
+    },
+    {
+      "format": "deb",
+      "status": "SKIPPED",
+      "reason": "toolchain not available on this host"
+    }
+  ]
+}

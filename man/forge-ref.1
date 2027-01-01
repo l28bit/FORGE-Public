@@ -1,0 +1,49 @@
+.TH FORGE-REF 1 "2026-12-30" "forge-ref 1.0.0" "FORGE Manual"
+.SH NAME
+forge-ref \- FORGE reference application for Linux packaging qualification
+.SH SYNOPSIS
+.B forge-ref
+[\fB\-\-version\fR]
+[\fB\-\-config\fR \fIPATH\fR]
+.I command
+.SH DESCRIPTION
+.B forge-ref
+is a small, self-contained CLI used to qualify RPM, DEB, repository, and Nix
+installation workflows. It reports version information, validates configuration,
+and runs a deterministic health check.
+.SH COMMANDS
+.TP
+.B version
+Print the application version.
+.TP
+.B validate
+Validate the configuration file. Exit 0 on success, 3 on invalid configuration.
+.TP
+.B health
+Run deterministic health checks and print JSON. Exit 0 when healthy, 4 otherwise.
+.TP
+.B self-test
+Alias for
+.BR health .
+.TP
+.B show-config
+Print the validated configuration as JSON.
+.SH FILES
+.TP
+.I /etc/forge-ref/config.ini
+Default configuration file.
+.SH EXIT STATUS
+.TP
+.B 0
+Success.
+.TP
+.B 2
+Usage error.
+.TP
+.B 3
+Configuration invalid or missing.
+.TP
+.B 4
+Health check failed.
+.SH AUTHOR
+Christopher Jones. Independent engineering project for OPERATION FORGE.
