@@ -30,6 +30,16 @@ need_cmd() {
   command -v "$1" >/dev/null 2>&1 || die "required command not found: $1"
 }
 
+forge_file_url() {
+  python3 - "$1" <<'PY'
+from pathlib import Path
+from urllib.parse import quote
+import sys
+path = str(Path(sys.argv[1]).resolve())
+print("file://" + quote(path, safe="/"))
+PY
+}
+
 json_escape() {
   python3 -c 'import json,sys; print(json.dumps(sys.stdin.read()))' <<<"$1"
 }

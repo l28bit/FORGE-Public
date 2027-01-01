@@ -3,6 +3,8 @@
 
 set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source=scripts/lib.sh
+source "${SCRIPT_DIR}/../../scripts/lib.sh"
 ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 RESULT_DIR="${FORGE_RESULT_DIR:-${ROOT}/qualification/results}"
 mkdir -p "${RESULT_DIR}"
@@ -34,9 +36,9 @@ trap cleanup EXIT
 
 if [[ -f "${REPO}/forge-test-public.asc" ]]; then
   gpg --dearmor < "${REPO}/forge-test-public.asc" > "${KEYRING}"
-  echo "deb [signed-by=${KEYRING}] file:${REPO} stable main" > "${LIST}"
+  echo "deb [signed-by=${KEYRING}] $(forge_file_url "${REPO}") stable main" > "${LIST}"
 else
-  echo "deb [trusted=yes] file:${REPO} stable main" > "${LIST}"
+  echo "deb [trusted=yes] $(forge_file_url "${REPO}") stable main" > "${LIST}"
 fi
 
 # Isolate this client to the local repo plus existing system sources needed for python3.

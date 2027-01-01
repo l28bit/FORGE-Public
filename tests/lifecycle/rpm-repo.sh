@@ -3,6 +3,8 @@
 
 set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source=scripts/lib.sh
+source "${SCRIPT_DIR}/../../scripts/lib.sh"
 ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 RESULT_DIR="${FORGE_RESULT_DIR:-${ROOT}/qualification/results}"
 mkdir -p "${RESULT_DIR}"
@@ -30,11 +32,11 @@ rpm --import "${PUBKEY}"
 cat > "${REPOFILE}" <<EOF
 [forge-qualification]
 name=FORGE Qualification
-baseurl=file://${REPO}
+baseurl=$(forge_file_url "${REPO}")
 enabled=1
 gpgcheck=1
 repo_gpgcheck=1
-gpgkey=file://${PUBKEY}
+gpgkey=$(forge_file_url "${PUBKEY}")
 EOF
 
 rpm -e forge-ref >/dev/null 2>&1 || true

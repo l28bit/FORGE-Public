@@ -3,6 +3,8 @@
 
 set -euo pipefail
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+# shellcheck source=scripts/lib.sh
+source "${SCRIPT_DIR}/../../scripts/lib.sh"
 ROOT="$(cd "${SCRIPT_DIR}/../.." && pwd)"
 RESULT_DIR="${FORGE_RESULT_DIR:-${ROOT}/qualification/results}"
 mkdir -p "${RESULT_DIR}"
@@ -33,11 +35,11 @@ REPOFILE=/etc/yum.repos.d/forge-qualification-gpg.repo
 cat > "${REPOFILE}" <<EOF
 [forge-qualification-gpg]
 name=FORGE Qualification GPG
-baseurl=file://${REPO}
+baseurl=$(forge_file_url "${REPO}")
 enabled=1
 gpgcheck=1
 repo_gpgcheck=1
-gpgkey=file://${PUBKEY}
+gpgkey=$(forge_file_url "${PUBKEY}")
 EOF
 
 cleanup() {
