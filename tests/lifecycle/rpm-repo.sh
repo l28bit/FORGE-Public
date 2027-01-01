@@ -28,6 +28,10 @@ fail() { record "$1" "FAILED" "$2"; exit 1; }
 REPOFILE=/etc/yum.repos.d/forge-qualification.repo
 PUBKEY="${ROOT}/keys/forge-test-public.asc"
 [[ -f "${PUBKEY}" ]] || fail "public-key" "qualification public key missing"
+# DNF gpgkey retrieval does not reliably decode file:// URLs whose path contains spaces.
+KEYCOPY="/var/tmp/forge-qualification-public.asc"
+cp -f "${PUBKEY}" "${KEYCOPY}"
+chmod 0644 "${KEYCOPY}"
 rpm --import "${PUBKEY}"
 cat > "${REPOFILE}" <<EOF
 [forge-qualification]
@@ -36,7 +40,7 @@ baseurl=$(forge_file_url "${REPO}")
 enabled=1
 gpgcheck=1
 repo_gpgcheck=1
-gpgkey=$(forge_file_url "${PUBKEY}")
+gpgkey=$(forge_file_url "${KEYCOPY}")
 EOF
 
 rpm -e forge-ref >/dev/null 2>&1 || true
@@ -83,5 +87,5 @@ else
 fi
 
 dnf -y remove forge-ref >/dev/null
-rm -f "${REPOFILE}"
+rm -f "${REPOFILE}" "${KEYCOPY}"
 record "suite-complete" "PASSED" "rpm repo tests finished"

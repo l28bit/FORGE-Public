@@ -29,6 +29,10 @@ fail() { record "$1" "FAILED" "$2"; exit 1; }
 [[ -f "${REPO}/repodata/repomd.xml.asc" ]] || fail "signed-metadata" "repomd.xml.asc missing"
 
 : > "${RESULT_FILE}"
+# DNF gpgkey retrieval does not reliably decode file:// URLs whose path contains spaces.
+KEYCOPY="/var/tmp/forge-qualification-public.asc"
+cp -f "${PUBKEY}" "${KEYCOPY}"
+chmod 0644 "${KEYCOPY}"
 rpm --import "${PUBKEY}"
 
 REPOFILE=/etc/yum.repos.d/forge-qualification-gpg.repo
@@ -39,12 +43,12 @@ baseurl=$(forge_file_url "${REPO}")
 enabled=1
 gpgcheck=1
 repo_gpgcheck=1
-gpgkey=$(forge_file_url "${PUBKEY}")
+gpgkey=$(forge_file_url "${KEYCOPY}")
 EOF
 
 cleanup() {
   dnf -y remove forge-ref >/dev/null 2>&1 || true
-  rm -f "${REPOFILE}"
+  rm -f "${REPOFILE}" "${KEYCOPY}"
 }
 trap cleanup EXIT
 
