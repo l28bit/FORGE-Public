@@ -12,6 +12,7 @@ history was not copied.
 | Corrected private maintenance revision | `dc43c7447deee316c203a25b70c327978a961290` |
 | Initial sanitized public source revision | `dd850e6511d3cd941fcd6f6137c8c9a6979abe8c` |
 | Public qualification revision | `ad1d7ac58334978cb3e02c6dfac9739024744cd8` |
+| Public record revision | `975d6cfb65cf5a801a85d3723afb6cc090b3d481` |
 
 ## Material differences
 
