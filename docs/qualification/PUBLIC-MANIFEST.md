@@ -13,6 +13,8 @@ history was not copied.
 | Initial sanitized public source revision | `dd850e6511d3cd941fcd6f6137c8c9a6979abe8c` |
 | Public qualification revision | `ad1d7ac58334978cb3e02c6dfac9739024744cd8` |
 | Public record revision | `975d6cfb65cf5a801a85d3723afb6cc090b3d481` |
+| Public documentation revision | `b6a5dd599b8fd7bd4e1e3369c24dccc2e04ab5ca` |
+| Licensing candidate revision | `f0020c29240c1083232bba98210457ddd43afb41` |
 
 ## Material differences
 
@@ -35,5 +37,15 @@ From corrected maintenance revision to public qualification revision:
 - Local repository `file://` URLs encoded for spaced checkout paths
 - DNF qualification public key copied to an unspaced path before repo checks
 - Checkout credentials persistence disabled in GitHub Actions
+
+From public documentation revision to licensing candidate:
+
+- Apache License 2.0 applied to the original application portfolio
+- GPL-2.0-only retained for the reference kernel module
+- Historical MIT grant retained in `LICENSE.MIT`
+- SPDX identifiers, packaging metadata, and documentation updated consistently
+- Redundant `LICENSE.Apache-2.0` removed after `LICENSE` became Apache-2.0
+- Public README rewritten to present packaging, lifecycle, trust, and
+  qualification evidence on the first screen
 
 The original signed `v1.0.0` tag remains unmoved in the private repository.

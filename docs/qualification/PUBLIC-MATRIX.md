@@ -21,7 +21,10 @@ Original signed tag target: `aa76c7c6dbebfdedbd545bcad7e7e15be6d66528`
 ## Public candidate
 
 Public-candidate results are recorded in `docs/qualification/PUBLIC-CANDIDATE.md`
-after execution against the exact sanitized tree.
+after execution against the exact sanitized tree. The licensing candidate
+`f0020c29240c1083232bba98210457ddd43afb41` passed the mandatory public gates.
+The publication revision is requalified independently and is not assigned
+those earlier hashes.
 
 Required public-candidate checks:
 
