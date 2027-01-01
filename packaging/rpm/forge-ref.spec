@@ -8,7 +8,7 @@ Version:        %{forge_version}
 Release:        1%{?dist}
 Summary:        FORGE reference application for Linux packaging qualification
 
-License:        MIT
+License:        Apache-2.0
 URL:            https://github.com/l28bit/FORGE-Public
 Source0:        %{forge_name}-%{version}.tar.gz
 
@@ -42,7 +42,7 @@ make install DESTDIR=%{buildroot} PREFIX=%{_prefix} SYSCONFDIR=%{_sysconfdir}/fo
 
 %files
 %license LICENSE
-%doc README.md
+%doc README.md NOTICE
 %{_bindir}/forge-ref
 %dir %{_datadir}/forge-ref
 %{_datadir}/forge-ref/VERSION

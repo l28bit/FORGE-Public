@@ -32,6 +32,8 @@ install -m 0644 "${ROOT}/VERSION" "${DEST}/VERSION"
 # Stamp requested version into the archive without mutating the working tree.
 printf '%s\n' "${VERSION}" > "${DEST}/VERSION"
 install -m 0644 "${ROOT}/LICENSE" "${DEST}/LICENSE"
+install -m 0644 "${ROOT}/LICENSE.MIT" "${DEST}/LICENSE.MIT"
+install -m 0644 "${ROOT}/NOTICE" "${DEST}/NOTICE"
 install -m 0644 "${ROOT}/README.md" "${DEST}/README.md"
 install -m 0644 "${ROOT}/Makefile" "${DEST}/Makefile"
 copy_tree "${ROOT}/src" "${DEST}/src"

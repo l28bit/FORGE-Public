@@ -35,15 +35,14 @@ bash tests/unit/test-rpm-artifact-select.sh
 Public pull requests run GitHub-hosted CI only. Workflows triggered by
 untrusted pull requests must not receive repository secrets.
 
-By submitting a contribution under the currently declared MIT license, you
-agree that the contribution is your original work or that you have the right
-to submit it under that license. If Apache-2.0 is later approved as the
-application license, contribution terms will be updated in this file.
+By submitting a contribution, you agree that the contribution is your original
+work or that you have the right to submit it under the Apache License 2.0,
+except for changes to the reference kernel module, which remain GPL-2.0-only.
 
 ## Licensing
 
-- Application, packaging, scripts, tests, and documentation: MIT, with
-  Apache-2.0 prepared as a proposed replacement pending explicit approval
+- Application, packaging, scripts, tests, and documentation: Apache-2.0
+- Historical MIT grants: retained in `LICENSE.MIT`
 - Original reference kernel module: GPL-2.0-only
 
 Do not remove existing copyright or license notices.

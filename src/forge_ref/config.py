@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Christopher Jones
 """Configuration loading and validation for forge-ref."""
 
 from __future__ import annotations

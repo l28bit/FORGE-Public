@@ -16,7 +16,7 @@ Actual NVIDIA driver qualification requires:
 - legally redistributable driver source or installer inputs
 - a license review before any redistribution
 
-Those inputs were not available for this release. independent qualification host GPU drivers were left unchanged. The demonstration therefore uses an original GPL-2.0 reference module, `forge_refmod`, and records that distinction explicitly.
+Those inputs were not available for this release. GPU drivers on the independent qualification host were left unchanged. The demonstration therefore uses an original GPL-2.0-only reference module, `forge_refmod`, and records that distinction explicitly.
 
 ## What was implemented
 

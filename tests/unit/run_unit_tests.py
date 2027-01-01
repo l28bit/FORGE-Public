@@ -1,4 +1,6 @@
 #!/usr/bin/python3
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Christopher Jones
 """Dependency-free unit test runner used when pytest is unavailable."""
 
 from __future__ import annotations

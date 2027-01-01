@@ -37,7 +37,7 @@
             nativeBuildInputs = [ pkgs.makeWrapper ];
             meta = {
               description = "FORGE reference application for Linux packaging qualification";
-              license = pkgs.lib.licenses.mit;
+              license = pkgs.lib.licenses.asl20;
               platforms = pkgs.lib.platforms.linux;
               mainProgram = "forge-ref";
             };

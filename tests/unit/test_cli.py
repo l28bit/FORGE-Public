@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Christopher Jones
 """Unit tests for the FORGE reference application."""
 
 from __future__ import annotations

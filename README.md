@@ -1,30 +1,30 @@
 # FORGE
 
-Independent Linux packaging and release-engineering portfolio by Christopher Jones.
+Reproducible Linux software packaging and release engineering by Christopher Jones.
 
-FORGE builds, signs, publishes, installs, upgrades, and rolls back a small
-reference application, `forge-ref`, so package-manager behavior can be
-measured on real RPM, DEB, and Nix systems.
+FORGE qualifies cross-distribution packaging of a small reference application,
+`forge-ref`, through RPM, SRPM, DEB, and Nix. It measures install, upgrade,
+configuration preservation, rollback, signed repository trust, and
+deterministic unsigned rebuilds on real package-manager state.
 
-This repository is a sanitized public candidate derived from the private
-engineering repository `l28bit/FORGE`. It is not NVIDIA employment work
-product. NVIDIA does not sponsor or endorse FORGE.
+This public repository is a sanitized publication of the private engineering
+repository `l28bit/FORGE`. It is not NVIDIA employment work product. NVIDIA
+does not sponsor or endorse FORGE.
 
-## Engineering problems
+## Technical scope
 
-FORGE demonstrates:
-
-- Native RPM and DEB construction for a versioned CLI
-- Source RPM generation and binary-versus-source artifact selection
-- Local signed DNF/YUM and APT repositories
+- Cross-distribution packaging on Fedora 43, Rocky Linux 9, Ubuntu 24.04, and Debian 12
+- RPM, SRPM, DEB, and Nix packages
+- Deterministic unsigned builds under a fixed `SOURCE_DATE_EPOCH`
+- Package lifecycle engineering against live RPM and DPKG databases
 - Configuration preservation across upgrade
-- Install, upgrade, downgrade, remove, and rollback against live package databases
-- Detached signatures, signed repository metadata, and tampered-metadata rejection
-- Unsigned rebuild comparison under a fixed `SOURCE_DATE_EPOCH`
-- Independent container and disposable-VM qualification
-- A Nix flake for `x86_64-linux` and QEMU-backed `aarch64-linux`
+- Upgrade, downgrade, and rollback
+- Cryptographic repository trust with signed metadata and tamper rejection
+- Independent container, KVM, and QEMU-backed qualification
+- Supply-chain scanning evidence and SBOM records
+- Reproducible engineering evidence for external review
 
-## Qualified scope
+## Qualified platforms
 
 | Target | Architecture | Package format | Status |
 |---|---|---|---|
@@ -89,10 +89,13 @@ FORGE_SIGN_REPO=1 ./scripts/build-apt-repo.sh
 See `docs/REPRODUCIBILITY.md`, `docs/DEMONSTRATION.md`, and
 `docs/qualification/PUBLIC-MATRIX.md`.
 
-## What the evidence demonstrates
+## Evidence
 
-Original `v1.0.0` qualification, retained privately and represented here as
-sanitized public evidence, recorded:
+Public qualification of this source tree is recorded in
+`docs/qualification/PUBLIC-CANDIDATE.md`. Original private `v1.0.0`
+qualification is not transferred automatically onto this modified public tree.
+
+The public evidence demonstrates:
 
 - Four qualified x86_64 Linux distributions
 - RPM, SRPM, DEB, and Nix packages
@@ -100,13 +103,8 @@ sanitized public evidence, recorded:
 - Signed local repository metadata
 - Configuration preservation
 - Upgrade and rollback
-- Independent container and KVM qualification
+- Independent container and KVM qualification in the original private record
 - QEMU-backed ARM64 Nix execution
-- Verified archive restoration of the original release tree
-
-This public candidate is a modified source tree. Original `v1.0.0`
-qualification is not transferred automatically. Public-candidate
-qualification results are recorded in `docs/qualification/PUBLIC-CANDIDATE.md`.
 
 Evidence under `qualification/` is a labeled public representation of the
 original engineering records. Original logs remain private.
@@ -143,11 +141,12 @@ Installed layout:
 
 ## Licensing
 
-The currently declared application license is MIT. See `LICENSE`.
+The application, packaging, scripts, tests, and documentation are licensed
+under Apache License 2.0. See `LICENSE` and `NOTICE`.
 
-Apache License 2.0 is prepared as the proposed application license in
-`LICENSE.Apache-2.0`, contingent on explicit approval. Previous MIT grants
-are not revoked. See `NOTICE` and `LICENSE.MIT`.
+Historical MIT grants remain valid for copies received under MIT. The MIT
+text is retained in `LICENSE.MIT`. Apache-2.0 does not revoke those earlier
+grants.
 
 The original reference kernel module under `demo/kmod/` is GPL-2.0-only.
 

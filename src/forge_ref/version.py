@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright 2026 Christopher Jones
 """Version discovery for installed and source-tree execution."""
 
 from __future__ import annotations
